@@ -1,6 +1,6 @@
 # Embarquement
 
-Premier arc : des quais au départ. Il fixe les ressources de départ et pose les choix qui auront un écho plus tard (cuisinier, artificier, chargement, passagères).
+Premier arc : des quais au départ. Il fixe les ressources de départ et pose les choix qui auront un écho plus tard (cuisinier, artificier, chargement).
 
 ## Personnages propres à l'arc
 - **Maître Josse Daubigny**, l'armateur et beau-père du capitaine. Il remet les ordres et laisse entendre qu'il a un agent à bord (voir `notes/personnages.md`).
@@ -12,11 +12,10 @@ Premier arc : des quais au départ. Il fixe les ressources de départ et pose le
 3. **Le cuisinier** : Piquet ou Goupil.
 4. **L'artificier** : Vargas ou Mauduit.
 5. **Le chargement.** Cale limitée : vivres de l'équipage contre cargaison du comptoir (poudre, vin, outils, semences). Fixe `r.vivres`, `r.eau` et `r.cargaison`. Le dilemme reviendra : puiser dans la cargaison quand la faim ou la soif viendra ?
-6. **Les passagères.** Les accepter ou non.
-7. **Le départ.** Frère Côme bénit le navire ; premier présage ambigu. Pose `g.depart`.
+6. **Les passagères.** Elles montent à bord : Marguerite Lestang, digne, épouse du chef du comptoir ; Jeanne Rivière, jeune, mariée par procuration ; Catherine Ozanne, veuve remariée, ironique. Le capitaine les installe près de sa chambre ; l'équipage jase déjà.
+7. **Le départ.** Frère Côme bénit le navire ; premier présage ambigu. Passe `g.chapitre` à `"atlantique"`.
 
 ## Drapeaux `g.` posés
 - `g.cuisinier`, `g.artificier` : le candidat choisi.
-- `g.passageres` : les passagères sont à bord.
-- `g.depart` : fin de l'arc.
+- `g.chapitre` : posé à `"embarquement"` au premier événement, passé à `"atlantique"` au départ.
 - `g.humanite`, `g.influence_vernier` : initialisées ici.

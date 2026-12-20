@@ -53,7 +53,7 @@ The scouts come back at dusk. One of them is missing.
 - **`on_display`** operations run when the event is shown; action **`operations`** run when the action is picked. An action with nothing under it (`"[Continue]":`) just moves on.
 - To show what a choice does ("The whip cracks. The men look away."), give the action a **`text`**: it is displayed after the click, before the next event. No need for a follow-up event and a flag, unless the consequence offers new choices.
 - **An event without actions ends the story.**
-- When nothing matches at all, the engine sets `g.no_events_available` and tries again: the final event is usually `storylines/end/end.md` with `condition: g.no_events_available`.
+- A trigger without `condition` always matches. The final event is usually `storylines/end/end.md` with `weight: 0` and no condition: it is picked once nothing else matches. If nothing matches at all, the engine stops with "No more events available".
 - The text is Markdown. `--` becomes –, `...` becomes …, and for French (`fr_FR`) non-breaking spaces are added before `!?:;»` and after `«`: write plain spaces, never `&nbsp;`.
 - To show a value from the state, write `{{ r.gold }}` or `{{ sl.captain_name }}` in the text (only state accesses). To show text under a condition: `{% if sl.met AND r.gold > 10 %}`…`{% elif sl.met %}`…`{% else %}`…`{% endif %}`, with the same conditions as triggers. Prefer this to a near-duplicate event when only a sentence changes.
 
@@ -76,7 +76,7 @@ The scouts come back at dusk. One of them is missing.
 
 ## Cette histoire
 
-`README.md` est le pitch de l'histoire. Les notes d'écriture sont dans `notes/` : **lisez celles qui concernent ce que vous écrivez avant d'écrire.**
+`README.md` est le pitch de l'histoire. Les notes d'écriture sont dans `notes/` : **lis ce qui peut concerner la question en cours.**
 
 - `notes/personnages.md` : le capitaine, l'équipage, l'armateur, les passagères, et les **secrets** à ne pas révéler trop tôt.
 - `notes/navire.md` : la _Sainte Bénédicte d'Angers_ et le naufrage passé.
@@ -91,7 +91,6 @@ The scouts come back at dusk. One of them is missing.
 - En français, en vouvoyant le lecteur au singulier : le lecteur est le capitaine de la Pierre Grisse.
 - Grave et sobre : un drame humain, pas de cape et d'épée. L'histoire explore les côtés sombres de l'âme humaine, et la difficulté de survivre en restant humain, intrinsèquement bon.
 - La magie est ambiguë, jamais confirmée (voir `notes/monde.md`).
-- La traite négrière est volontairement absente de l'histoire.
 
 ### Personnages
 
@@ -116,14 +115,14 @@ Variable cachée : **`g.influence_vernier`**, l'emprise de Vernier sur l'équipa
 
 Une ligne par storyline : de quoi elle parle, quand elle commence, quels drapeaux `g.` elle pose.
 
-Arcs principaux, enchaînés par des drapeaux `g.` :
+Arcs principaux, enchaînés par `g.chapitre`, qui vaut le nom de l'arc en cours (`"embarquement"`, `"atlantique"`, `"detroit"`, `"cote_espagnole"`, `"comptoir"`, `"retour"`). Le premier événement de `embarquement` le pose à `"embarquement"` ; le dernier événement de chaque arc le passe à l'arc suivant. Un arc secondaire limité à une partie du voyage teste `g.chapitre == "atlantique"`. Les drapeaux `g.` restent réservés aux faits auxquels d'autres arcs réagissent (`g.or_charge`, `g.kerbrat_espagnol`…).
 
-- `embarquement` : choix du cuisinier, de l'artificier, des vivres, du nombre d'hommes. Commence l'histoire. Pose `g.cuisinier`, `g.artificier`, `g.passageres`, `g.depart` ; initialise `g.humanite` et `g.influence_vernier`.
-- `atlantique` : prise en main du navire, premières tensions, montée de Vernier. Commence avec `g.depart`. Pose `g.kerbrat_espagnol`, `g.secret_diner`, `g.detroit_atteint`.
-- `detroit` : le passage de Magellan, temps fort dangereux pour la coque et les hommes. Commence avec `g.detroit_atteint`. Pose `g.pacifique`.
-- `cote_espagnole` : remonter la côte en évitant la marine et les postes de garde ; le sort de Vernier s'y règle. Commence avec `g.pacifique`. Pose `g.comptoir_atteint`.
-- `comptoir` : arrivée, comptoir au bord de la mutinerie, révélation sur l'or, choix de le charger. Commence avec `g.comptoir_atteint`. Pose `g.or_charge`, `g.retour`.
-- `retour` : le voyage de retour, avec ou sans l'or, et ses conséquences. Commence avec `g.retour`.
+- `embarquement` : choix du cuisinier, de l'artificier, des vivres, du nombre d'hommes. Commence l'histoire. Pose `g.cuisinier`, `g.artificier` ; initialise `g.chapitre`, `g.humanite` et `g.influence_vernier`.
+- `atlantique` : prise en main du navire, premières tensions, montée de Vernier. Pose `g.kerbrat_espagnol`, `g.secret_diner`.
+- `detroit` : le passage de Magellan, temps fort dangereux pour la coque et les hommes. Aucun drapeau `g.` prévu.
+- `cote_espagnole` : remonter la côte en évitant la marine et les postes de garde ; le sort de Vernier s'y règle.
+- `comptoir` : arrivée, comptoir au bord de la mutinerie, révélation sur l'or, choix de le charger. Pose `g.or_charge`.
+- `retour` : le voyage de retour, avec ou sans l'or, et ses conséquences.
 - `end` : les fins.
 
 Fins prévues : l'équipage se mutine et le capitaine est tué ; le navire est détruit, équipage et capitaine meurent ; le navire dérive faute d'hommes (navire fantôme) ; l'équipage et le capitaine deviennent pirates ; le navire rentre en France sans rien, après une attaque ; le navire rentre en France, cales chargées.

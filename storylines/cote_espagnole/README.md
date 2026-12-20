@@ -1,6 +1,6 @@
 # Côte espagnole
 
-Quatrième arc : remonter la côte du Pérou en évitant la marine espagnole et les postes de garde. Commence avec `g.pacifique`, pose `g.comptoir_atteint`. Le sort de Vernier s'y règle.
+Quatrième arc : remonter la côte du Pérou en évitant la marine espagnole et les postes de garde. Commence avec `g.chapitre == "cote_espagnole"`, le passe à `"comptoir"`. Le sort de Vernier s'y règle.
 
 ## Étapes
 1. **La route.** Au large (l'eau et les vivres s'épuisent) ou le long de la côte (les postes de garde).
@@ -11,4 +11,4 @@ Quatrième arc : remonter la côte du Pérou en évitant la marine espagnole et 
     - faible : Vernier est démasqué, le capitaine choisit son sort (pendu, débarqué sur une côte hostile, aux fers jusqu'au comptoir) ;
     - moyenne : tentative de mutinerie, écrasée à un prix à définir ;
     - forte : la mutinerie réussit. **C'est une fin** : le capitaine est tué ou abandonné, en écho à son propre crime.
-6. **L'arrivée au comptoir**, une crique cachée. Pose `g.comptoir_atteint`.
+6. **L'arrivée au comptoir**, une crique cachée. Passe `g.chapitre` à `"comptoir"`.

@@ -1,6 +1,6 @@
 # Atlantique
 
-Deuxième arc : de la sortie du port à l'approche des côtes patagonnes. Prise en main du navire, installation des personnages, premières crises de ressources. Commence avec `g.depart`.
+Deuxième arc : de la sortie du port à l'approche des côtes patagonnes. Prise en main du navire, installation des personnages, premières crises de ressources. Commence avec `g.chapitre == "atlantique"`.
 
 ## Fil conducteur : Vernier
 Thibaut Vernier, « l'Avocat » (voir `notes/personnages.md`), est présent dans la plupart des étapes. Il monte peu à peu les hommes contre le capitaine en distillant ce qu'il sait (ou croit savoir) du naufrage passé. L'arc ne règle pas son sort : il reste l'antagoniste de tout le voyage aller, jusqu'à la fin de `cote_espagnole`.
@@ -18,10 +18,10 @@ Thibaut Vernier, « l'Avocat » (voir `notes/personnages.md`), est présent dans
 4. **Le passage de la Ligne.** Fête et baptême des novices : soulage le moral, mais dérape facilement (beuverie, passagères à bord). Vernier gagne les hommes.
 **Kerbrat** (entre deux étapes, de préférence avant le Pot-au-Noir). Le capitaine surprend Kerbrat à parler espagnol, ou trouve dans ses affaires un chapelet ou une lettre en espagnol. Interrogé, il avoue avoir servi sur un navire espagnol (prisonnier ? déserteur ?) et y avoir passé le détroit. Il reste évasif sur le reste. But : semer le doute sur sa loyauté (il fait partie des suspects pour l'agent de Daubigny) et préparer le choix du labyrinthe dans `detroit`. Pose `g.kerbrat_espagnol`.
 5. **Une voile au loin.** Pirate, espagnol, ou navire fantôme ? Fuir, approcher, se cacher. Premier présage fort. Vernier pousse à l'abordage.
-6. **L'approche des côtes patagonnes.** Le froid, une aiguade risquée. Pose `g.detroit_atteint`.
+6. **L'approche des côtes patagonnes.** Le froid, une aiguade risquée. Passe `g.chapitre` à `"detroit"`.
 
 ## Drapeaux `g.` posés
-- `g.detroit_atteint` : fin de l'arc.
+- `g.chapitre` : passé à `"detroit"` à la fin de l'arc.
 - `g.secret_diner` : le secret livré au dîner (`"naufrage"`, `"comptoir"` ou `"daubigny"`), repris plus tard par Vernier.
 - `g.kerbrat_espagnol` : le capitaine sait que Kerbrat a servi les Espagnols et passé le détroit.
 - `g.influence_vernier` : compteur caché, initialisé à l'embarquement. Monte quand le capitaine paraît faible, injuste ou échoue ; baisse quand il tient tête à Vernier avec justesse. Lu dans tout le voyage aller ; décide du sort de Vernier à la fin de `cote_espagnole`.
