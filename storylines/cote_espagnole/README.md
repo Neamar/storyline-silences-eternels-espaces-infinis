@@ -4,7 +4,7 @@ Quatrième arc : remonter la côte du Pérou en évitant la marine espagnole et 
 
 ## Étapes
 1. **La route.** Au large (l'eau et les vivres s'épuisent) ou le long de la côte (les postes de garde).
-2. **Le scorbut.** Gencives qui saignent, hommes qui tombent. Lhuillier réclame des vivres frais : aiguade risquée près d'une mission ou d'un poste espagnol.
+2. **Le scorbut.** Gencives qui saignent, hommes qui tombent. Lhuillier réclame des vivres frais : aiguade risquée près d'une mission ou d'un poste espagnol. Un mourant réclame l'extrême-onction : frère Côme vient trouver le capitaine, et sa réponse décide s'il avoue n'être pas prêtre (voir `notes/personnages.md`). S'il avoue, Vernier perd son levier juste avant son dénouement.
 3. **Les témoins.** Une barque de pêcheurs aperçoit le navire. Les laisser partir (risque d'alerte), les retenir, ou les tuer comme le suggère Vernier. Un des choix les plus durs pour `g.humanite`.
 4. **La patrouille espagnole.** Se cacher dans une crique, fuir, ou bluffer sous pavillon espagnol grâce à Kerbrat, s'il a gagné la confiance du capitaine (récompense de `g.kerbrat_espagnol`). Le choix de l'artificier compte en cas de combat.
 5. **Le dénouement avec Vernier**, selon `g.influence_vernier` :

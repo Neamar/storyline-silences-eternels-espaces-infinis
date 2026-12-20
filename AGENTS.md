@@ -94,7 +94,7 @@ The scouts come back at dusk. One of them is missing.
 
 ### Personnages
 
-Kerbrat (second), Ballu « la Bise » (bosco), Lhuillier (chirurgien), frère Côme (aumônier), Petit-Louis (mousse), le cuisinier (Piquet ou Goupil), l'artificier (Vargas ou Mauduit), Daubigny (armateur), les passagères Marguerite Lestang, Jeanne Rivière et Catherine Ozanne, Vernier « l'Avocat » (repris de justice, antagoniste du voyage aller). Détail et secrets dans `notes/personnages.md`.
+Kerbrat (second), Ballu « la Bise » (bosco), Lhuillier (chirurgien), frère Côme (aumônier), Petit-Louis (mousse), le cuisinier (Piquet ou Goupil), l'artificier (Vargas ou Mauduit), Daubigny (armateur), les passagères Marguerite Lestang, Jeanne Rivière et Solange Ozanne, Vernier « l'Avocat » (repris de justice, antagoniste du voyage aller). Détail et secrets dans `notes/personnages.md`.
 
 ### Ressources
 
@@ -134,7 +134,3 @@ Arcs secondaires, intercalés pendant les traversées : des événements dont la
 - `presages` : la magie ambiguë (sirène, feu Saint-Elme, talisman de frère Côme…).
 - `petit_louis` : le mousse, sa protection, son sacrifice éventuel.
 - `vie_a_bord` : petits événements répétables qui font vivre les ressources (rats, pêche, pluie, bagarre, maladie).
-
-### Répartition du travail
-
-À décider plus tard. D'abord, détailler chaque arc : ses étapes, ses tenants et aboutissants.
