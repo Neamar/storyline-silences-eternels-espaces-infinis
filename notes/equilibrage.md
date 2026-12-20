@@ -16,10 +16,10 @@ Toutes doivent être atteignables avant le comptoir.
 | **Mutinerie** | `r.moral <= 0`, ou `g.influence_vernier >= 7` à la fin de `cote_espagnole` | punitions, injustices, faim, présages ; faiblesse face à Vernier |
 | **Naufrage** | `r.coque <= 0` | forcer le détroit, mauvais chenal, combats, refus de réparer |
 | **Navire fantôme** | `r.equipage < 15` : plus assez d'hommes pour manœuvrer, le navire dérive (écho à la *Sainte Bénédicte* retrouvée vide) | scorbut, combats, homme à la mer, pendaisons… |
-| **Famine** | `r.vivres <= 0` : événement hard répétable | chaque issue coûte (cargaison, moral, hommes), jusqu'à l'une des fins ci-dessus |
+| **Famine** | `r.vivres <= 0` : événement d'interruption (poids ≥ 100) répétable | chaque issue coûte (cargaison, moral, hommes), jusqu'à l'une des fins ci-dessus |
 | **Soif** | `r.eau <= 0` : idem, plus brutal | idem |
 
-Famine et soif sont des événements hard **répétables**, sans drapeau de blocage : chaque action redonne des vivres ou de l'eau, ce qui fait sortir de l'événement. S'il n'y en a toujours pas assez à l'étape suivante, l'événement revient. Il n'y a pas d'option « ne rien faire ».
+Famine et soif sont des événements d'interruption (poids ≥ 100) **répétables**, sans drapeau de blocage : chaque action redonne des vivres ou de l'eau, ce qui fait sortir de l'événement. S'il n'y en a toujours pas assez à l'étape suivante, l'événement revient. Il n'y a pas d'option « ne rien faire ».
 
 **Famine** :
 - entamer la cargaison du comptoir : `r.cargaison -= 15`, vivres +30 (seulement si `r.cargaison >= 15`) ;
@@ -30,7 +30,7 @@ Famine et soif sont des événements hard **répétables**, sans drapeau de bloc
 - distiller l'eau de mer dans le chaudron du cuisinier (attesté chez Richard Hawkins, 1593), en brûlant cloisons et espars de rechange : eau +5, coque −10 ;
 - faire boire de l'eau de mer : eau +5, moral −10.
 
-**À régler** : la répétabilité des événements famine et soif (à chaque étape ? une fois sur deux ? combien de fois avant la fin ?). Attention aux boucles : un événement hard répétable dont la condition reste vraie se redéclenche aussitôt ; il faut qu'il fasse avancer quelque chose (temps, équipage) ou qu'il soit bloqué jusqu'à la prochaine étape.
+**À régler** : la répétabilité des événements famine et soif (à chaque étape ? une fois sur deux ? combien de fois avant la fin ?). Attention aux boucles : un événement répétable dont la condition reste vraie et qu'aucun poids plus fort ne devance se redéclenche aussitôt ; il faut qu'il fasse avancer quelque chose (temps, équipage) ou qu'il soit bloqué jusqu'à la prochaine étape.
 
 ## Échelles
 - **Moral** (0–100, départ 60) : ±5 petit choix, ±15 gros choix, −25 catastrophe (pendaison injuste, faim). Sous 20 : `g.influence_vernier += 1` à chaque étape.

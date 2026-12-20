@@ -1,8 +1,8 @@
 ---
-triggers:
-    hard:
-        # Le tout premier événement de l'histoire
-        condition: NOT sl.started
+trigger:
+    # Le tout premier événement de l'histoire
+    condition: NOT sl.started
+    weight: 101
 on_display:
     - sl.started = true
 actions:
