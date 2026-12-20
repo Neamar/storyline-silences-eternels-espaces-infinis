@@ -1,5 +1,5 @@
 {
-  "name": "storyline-silence-eternel-espaces-infinis",
+  "name": "storyline-silences-eternels-espaces-infinis",
   "version": "1.0.0",
   "private": true,
   "description": "L'histoire d'un capitaine au long cours, pour le moteur storylines",
@@ -11,6 +11,6 @@
     "build": "storylines build . site"
   },
   "devDependencies": {
-    "storylines": "^4.1.0"
+    "storylines": "^5.0.0"
   }
 }

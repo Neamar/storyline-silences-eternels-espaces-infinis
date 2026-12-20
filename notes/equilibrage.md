@@ -5,6 +5,9 @@ Chiffres provisoires, estimés à vue : à vérifier avec `npx storylines chart`
 ## Le temps
 Le moteur ne connaît pas le temps : chaque étape des arcs principaux a une **durée en jours**, retirée de `r.vivres` et `r.eau` dans son `on_display` (`r.vivres -= 10`, `r.eau -= 10`). Certains choix l'allongent (attendre le vent, réparer, faire escale).
 
+## Pas de hasard
+Le moteur ne tire rien au sort. Les « risques » (échouage, alerte, perte du canot…) dépendent de l'état : coque, choix de Kerbrat, artificier, moral, drapeaux. Chaque malheur est la conséquence d'une décision.
+
 ## Les défaites
 Toutes doivent être atteignables avant le comptoir.
 
