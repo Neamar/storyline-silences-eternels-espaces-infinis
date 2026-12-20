@@ -1,0 +1,80 @@
+# Équilibrage
+
+Chiffres provisoires, estimés à vue : à vérifier avec `npx storylines chart` une fois les arcs écrits, et à affiner arc par arc.
+
+## Le temps
+Le moteur ne connaît pas le temps : chaque étape des arcs principaux a une **durée en jours**, retirée de `r.vivres` et `r.eau` dans son `on_display` (`r.vivres -= 10`, `r.eau -= 10`). Certains choix l'allongent (attendre le vent, réparer, faire escale).
+
+## Les défaites
+Toutes doivent être atteignables avant le comptoir.
+
+| Défaite | Déclencheur | Ce qui y mène |
+|---|---|---|
+| **Mutinerie** | `r.moral <= 0`, ou `g.influence_vernier >= 7` à la fin de `cote_espagnole` | punitions, injustices, faim, présages ; faiblesse face à Vernier |
+| **Naufrage** | `r.coque <= 0` | forcer le détroit, mauvais chenal, combats, refus de réparer |
+| **Navire fantôme** | `r.equipage < 15` : plus assez d'hommes pour manœuvrer, le navire dérive (écho à la *Sainte Bénédicte* retrouvée vide) | scorbut, combats, homme à la mer, pendaisons… |
+| **Famine** | `r.vivres <= 0` : événement hard répétable | chaque issue coûte (cargaison, moral, hommes), jusqu'à l'une des fins ci-dessus |
+| **Soif** | `r.eau <= 0` : idem, plus brutal | idem |
+
+Famine et soif sont des événements hard **répétables**, sans drapeau de blocage : chaque action redonne des vivres ou de l'eau, ce qui fait sortir de l'événement. S'il n'y en a toujours pas assez à l'étape suivante, l'événement revient. Il n'y a pas d'option « ne rien faire ».
+
+**Famine** :
+- entamer la cargaison du comptoir : `r.cargaison -= 15`, vivres +30 (seulement si `r.cargaison >= 15`) ;
+- manger le cuir et les rats : vivres +5, moral −10, équipage −1.
+
+**Soif** :
+- boire le vin du comptoir : `r.cargaison -= 10`, eau +15, moral +5, mais ivresse et prise pour Vernier (seulement si `r.cargaison >= 10`) ;
+- distiller l'eau de mer dans le chaudron du cuisinier (attesté chez Richard Hawkins, 1593), en brûlant cloisons et espars de rechange : eau +5, coque −10 ;
+- faire boire de l'eau de mer : eau +5, moral −10.
+
+**À régler** : la répétabilité des événements famine et soif (à chaque étape ? une fois sur deux ? combien de fois avant la fin ?). Attention aux boucles : un événement hard répétable dont la condition reste vraie se redéclenche aussitôt ; il faut qu'il fasse avancer quelque chose (temps, équipage) ou qu'il soit bloqué jusqu'à la prochaine étape.
+
+## Échelles
+- **Moral** (0–100, départ 60) : ±5 petit choix, ±15 gros choix, −25 catastrophe (pendaison injuste, faim). Sous 20 : `g.influence_vernier += 1` à chaque étape.
+- **Coque** (0–100, départ 100) : −10 rafale, −20 combat, −30 échouage. Réparer : +20, coûte ~10 jours.
+- **Cargaison** (0–100) : part de ce que le comptoir attend. Fixée par le chargement ; chaque prélèvement se paiera au comptoir.
+- **Équipage** : −1 à −3 incident, −5 à −8 scorbut ou combat. Minimum pour manœuvrer : 15.
+- **`g.influence_vernier`** (0–10, départ 0) : +1/+2 par faiblesse ou échec, −1/−2 quand le capitaine lui tient tête avec justesse. 4–6 : mutinerie tentée ; 7+ : mutinerie réussie.
+
+**Cible** : un joueur prudent arrive au comptoir exsangue (~20 % de coque, ~20 jours de vivres, moral 20–30). Trois ou quatre mauvais choix tuent. Pas de chemin confortable.
+
+## Embarquement
+| Choix | Effet |
+|---|---|
+| 30 hommes compétents | `r.equipage = 30`, moral +10 |
+| 45 hommes, avec repris de justice | `r.equipage = 45`, moral −10, Vernier +2 |
+| Chargement : priorité équipage / équilibré / priorité comptoir | vivres 190 / 160 / 130 jours ; eau 130 / 110 / 90 jours ; cargaison 60 / 80 / 100 |
+| Piquet | moral +15, vivres −20 (et des vols plus tard) |
+| Goupil | moral −10, vivres +15 |
+
+## Atlantique (~85 jours)
+| Étape | Durée | Choix et effets indicatifs |
+|---|---|---|
+| Premiers jours | 10 | — |
+| Test d'autorité | 10 | fouet : moral −5, humanité −, Vernier −1 ; cale : moral −10 ; clémence : moral +5, Vernier +2 |
+| Kerbrat | 0 | — |
+| Dîner des officiers | 0 | moral des officiers, pas de l'équipage ; Vernier +1 quand il ressort le secret |
+| Pot-au-Noir | 20 | eau −15 en plus ; rationner : moral −10 ; rationner les passagères (Vernier) : moral +5, humanité −− |
+| Passage de la Ligne | 10 | autoriser la fête : moral +15, risque de dérapage ; l'interdire : moral −10, Vernier +1 |
+| Une voile au loin | 15 | fuir : — ; approcher : coque −20 si combat, équipage −3 ; se cacher : +5 jours |
+| Côtes patagonnes | 20 | aiguade : eau +60, risque équipage −3 ; caréner : coque +20, +10 jours |
+
+## Détroit (~30 jours)
+| Étape | Durée | Choix et effets indicatifs |
+|---|---|---|
+| Cap des Vierges | 5 | attendre : +10 jours ; forcer : coque −20 |
+| Gibet de San Julián | 5 | moral −5 (présage) |
+| Labyrinthe | 10 | suivre Kerbrat : sûr ; son instinct : risque d'échouage coque −30, +5 jours |
+| Feux sur la rive | 5 | troquer : vivres +20, eau +20 ; fuir : — ; razzier : vivres +30, équipage −2, humanité −−, Vernier −1 |
+| La rafale | 3 | canot : risque équipage −4 et du canot, humanité ++, moral +10 ; abandonner l'homme : équipage −1, moral −15, humanité −− |
+| Débouché sur le Pacifique | 2 | — |
+
+## Côte espagnole (~45 jours)
+| Étape | Durée | Choix et effets indicatifs |
+|---|---|---|
+| La route | 20 / 30 | côte : risque patrouille accru ; large : +10 jours |
+| Scorbut | 5 | équipage −5 à −8 ; aiguade : équipage −2 sur les survivants, vivres frais +15, risque d'alerte |
+| Témoins | 2 | laisser partir : risque d'alerte ; retenir : vivres −5 ; tuer : humanité −−−, Vernier −1 |
+| Patrouille espagnole | 5 | se cacher : +5 jours ; fuir : coque −10 ; bluffer (Kerbrat) : — ; combattre : coque −25, équipage −5 |
+| Dénouement Vernier | 3 | selon `g.influence_vernier` |
+| Arrivée au comptoir | 2 | — |

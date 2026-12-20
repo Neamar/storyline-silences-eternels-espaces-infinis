@@ -1,0 +1,16 @@
+{
+  "name": "storyline-silence-eternel-espaces-infinis",
+  "version": "1.0.0",
+  "private": true,
+  "description": "L'histoire d'un capitaine au long cours, pour le moteur storylines",
+  "scripts": {
+    "check": "storylines check .",
+    "play": "storylines play .",
+    "local": "storylines local .",
+    "chart": "storylines chart . /tmp/summary.json /tmp/chart.dot && dot -Tsvg -o /tmp/chart.svg /tmp/chart.dot",
+    "build": "storylines build . site"
+  },
+  "devDependencies": {
+    "storylines": "^4.1.0"
+  }
+}

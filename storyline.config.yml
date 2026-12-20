@@ -1,0 +1,40 @@
+---
+version: 1
+story_title: "Silences éternels, espaces infinis"
+locale: 'fr_FR'
+resources:
+    vivres:
+        description: "Jours de nourriture à bord"
+        format: "%s jours"
+        display_name: "Vivres"
+        default: 0
+    eau:
+        description: "Jours d'eau douce à bord"
+        format: "%s jours"
+        display_name: "Eau douce"
+        default: 0
+    moral:
+        description: "Humeur de l'équipage. À 0, c'est la mutinerie."
+        format: "%s %"
+        display_name: "Moral"
+        default: 60
+    coque:
+        description: "État du navire. À 0, c'est le naufrage."
+        format: "%s %"
+        display_name: "Coque"
+        default: 100
+    cargaison:
+        description: "Part de ce que le comptoir attend : poudre, vin, outils, semences"
+        format: "%s %"
+        display_name: "Cargaison"
+        default: 0
+    equipage:
+        description: "Nombre d'hommes à bord"
+        format: "%s hommes"
+        display_name: "Équipage"
+        default: 0
+---
+
+Embarqué sur les quais d'une France de la Renaissance, dans un univers aux légères touches de magie, vous partez pour un périple de plusieurs semaines vers l'Amérique.
+
+Mais la mer n'a pas encore donné son avis...

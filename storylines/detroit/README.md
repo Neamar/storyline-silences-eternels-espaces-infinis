@@ -1,0 +1,13 @@
+# Détroit
+
+Troisième arc : le passage du détroit de Magellan, temps fort dangereux pour la coque et les hommes. Commence avec `g.detroit_atteint`, pose `g.pacifique`.
+
+Chenaux en labyrinthe, rafales tombant des montagnes, froid, feux sur les rives (la « Terre de Feu »).
+
+## Étapes
+1. **L'entrée, au cap des Vierges.** Attendre un vent favorable (vivres) ou forcer (coque).
+2. **Le gibet de San Julián.** Escale dans la baie où Magellan a pendu ses mutins ; une potence pourrie s'y dresse encore. Présage ambigu : avertissement aux mutins, ou au capitaine ? Vernier le commente.
+3. **Le labyrinthe.** Brouillard, choix du chenal : se fier à Kerbrat, qui a déjà passé le détroit sur un navire espagnol (voir `atlantique`, étape « Kerbrat »), ou à son propre instinct. Risque d'échouage. Kerbrat est loyal : se fier à lui est le bon choix, mais le lecteur a des raisons d'en douter.
+4. **Les feux sur la rive.** Rencontre avec les habitants : troquer eau et viande, fuir, ou les razzier comme le réclame Vernier. Pèse lourd sur `g.humanite`.
+5. **La rafale.** Un homme à la mer. Le récupérer impose de mettre à l'eau l'unique canot, en écho direct au naufrage passé. Risquer des hommes pour un seul ? Y aller soi-même ? Un des grands moments de l'histoire.
+6. **Le débouché sur le Pacifique.** Une mer « pacifique », d'un calme ironique. Pose `g.pacifique`.
