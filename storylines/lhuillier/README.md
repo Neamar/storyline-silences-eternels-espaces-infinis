@@ -1,0 +1,33 @@
+# Lhuillier
+
+Arc d'intrigue : maître Ambroise Lhuillier, le chirurgien-barbier, sur tout le voyage. Voir sa fiche dans `notes/personnages.md`.
+
+## Jeanne et le haut mal
+
+Jeanne Rivière a le haut mal (l'épilepsie). Elle l'a caché : un mari épousé par procuration pourrait la répudier en l'apprenant. Les crises reviennent en mer ; Lhuillier la soigne au laudanum et garde son secret.
+
+- On le voit souvent entrer chez les passagères, et l'équipage jase.
+- Frère Côme y voit une possession et veut l'exorciser (voir `come`) ; l'équipage, un présage : une femme prise de convulsions sur un navire maudit, de préférence une nuit de signe, comme le feu Saint-Elme. Le capitaine arbitre. **Jamais tranché** : maladie ou démon, le texte ne le dit pas.
+- À force de fréquenter les passagères, Lhuillier devine la liaison de Solange avec Vernier. Il peut se taire ou s'en servir.
+
+## L'alcool
+
+Lhuillier boit en secret. Où il trouve son alcool dépend de l'embarquement, en cascade :
+
+- **Piquet** est à bord (`g.cuisinier`) : ils boivent ensemble, et les vivres fondent plus vite ;
+- sinon, **Vargas** est à bord (`g.artificier`) : ils distillent en cachette, avec un alambic dans la cale, trop près de la poudre ;
+- sinon : il boit sa propre pharmacie, l'eau-de-vie des blessures et le laudanum de Jeanne, et ne peut plus soigner personne quand viennent les blessés.
+
+## Son frère
+
+Le frère de Lhuillier faisait partie de l'équipage abandonné lors du naufrage passé ; le capitaine l'ignore. Lhuillier sait tout de ce naufrage, plus que Vernier. Révélé plus tard dans le voyage, jusqu'à la confrontation avec le capitaine.
+
+## Points ouverts
+
+- Où placer la première crise de Jeanne, et la découverte de l'alcool.
+- La scène de l'alambic avec Vargas : début d'incendie, ou le capitaine qui les surprend ?
+- Le moment et la forme de la confrontation sur le frère.
+
+## Drapeaux
+
+État en `sl.` ; aucun drapeau `g.` prévu.

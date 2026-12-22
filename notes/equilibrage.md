@@ -30,7 +30,7 @@ Famine et soif sont des événements d'interruption (poids ≥ 100) **répétabl
 - distiller l'eau de mer dans le chaudron du cuisinier (attesté chez Richard Hawkins, 1593), en brûlant cloisons et espars de rechange : eau +5, coque −10 ;
 - faire boire de l'eau de mer : eau +5, moral −10.
 
-**À régler** : la répétabilité des événements famine et soif (à chaque étape ? une fois sur deux ? combien de fois avant la fin ?). Attention aux boucles : un événement répétable dont la condition reste vraie et qu'aucun poids plus fort ne devance se redéclenche aussitôt ; il faut qu'il fasse avancer quelque chose (temps, équipage) ou qu'il soit bloqué jusqu'à la prochaine étape.
+**Répétabilité** : pas besoin de compteur de temps. Famine et soif sont écrites de façon assez générique pour être relues, et chacune de leurs actions redonne des vivres ou de l'eau : l'événement fait forcément sortir de la situation qui l'a déclenché, donc pas de boucle. Le rythme du reste se règle par les chapitres et les `weight`.
 
 ## Échelles
 - **Moral** (0–100, départ 60) : ±5 petit choix, ±15 gros choix, −25 catastrophe (pendaison injuste, faim). Sous 20 : `g.influence_vernier += 1` à chaque étape.

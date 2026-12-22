@@ -8,10 +8,10 @@ Il a épousé la fille de Daubigny, l'armateur. **Sa femme l'attend en France** 
 
 ## L'équipage
 
-- **Yves Kerbrat**, le second : Breton, la quarantaine, peu de mots. Loyal mais juge chaque décision ; le baromètre de la mutinerie. Il croit au capitaine… pour l'instant. Il a servi sur un navire espagnol et y a passé le détroit ; il reste évasif là-dessus, ce qui le rend suspect. Il est pourtant loyal.
-- **Maître Grégoire Ballu, dit « la Bise »**, le bosco : colosse normand, brutal, efficace, aimé des hommes. Frappe d'abord, mais partage sa ration avec les malades.
-- **Maître Ambroise Lhuillier**, le chirurgien-barbier : lettré, sceptique, boit en secret. Son frère faisait partie de l'équipage abandonné par le capitaine (ce que le capitaine ignore)
-- **Frère Côme**, l'aumônier : jeune franciscain fervent. La foi face aux superstitions ; voit des démons là où les marins voient des présages. Pas forcément un allié si les signes ne vont pas dans le bon sens...
+- **Yves Kerbrat**, le second : Breton, la quarantaine, peu de mots. Loyal mais juge chaque décision ; le baromètre de la mutinerie. Il croit au capitaine… pour l'instant. Il a servi sur un navire espagnol et y a passé le détroit ; il reste évasif là-dessus, ce qui le rend suspect. Il est pourtant loyal. **Ballu lui doit la vie** : vieux compagnons de bord, le taiseux breton et le colosse normand. Soupçonner Kerbrat, c'est risquer que Ballu, et les hommes avec lui, prennent son parti.
+- **Maître Grégoire Ballu, dit « la Bise »**, le bosco : colosse normand, brutal, efficace, aimé des hommes. Frappe d'abord, mais partage sa ration avec les malades. Doit la vie à Kerbrat, et se range de son côté quoi qu'il arrive. Protège Petit-Louis et le traite mieux que les autres, au point de faire jaser l'équipage : il voit en lui son petit frère mort (voir les secrets).
+- **Maître Ambroise Lhuillier**, le chirurgien-barbier : lettré, sceptique, boit en secret. Son frère faisait partie de l'équipage abandonné par le capitaine (ce que le capitaine ignore). Soigne Jeanne Rivière en secret ; face à frère Côme, la science contre la foi. Détail dans l'arc `lhuillier`.
+- **Frère Côme**, l'aumônier : jeune franciscain fervent. La foi face aux superstitions ; voit des démons là où les marins voient des présages. Pas forcément un allié si les signes ne vont pas dans le bon sens... Détail dans l'arc `come`.
 - **Petit-Louis**, le mousse : douze ans, orphelin, ne connaît pas son nom de famille. L'innocence à protéger... mais aussi une bouche à nourrir qui fait moins sa part à bord.
 - **Le cuisinier**, choisi à l'embarquement :
   - **Anselme Piquet**, ivrogne génial : le moral monte mais les vivres disparaissent ;
@@ -26,18 +26,15 @@ Il a épousé la fille de Daubigny, l'armateur. **Sa femme l'attend en France** 
 - **Maître Josse Daubigny**, l'armateur, beau-père du capitaine : marchand angevin, il a perdu une fortune lors du dernier voyage. Le comptoir est son investissement secret et illégal : s'il tombe, Daubigny tombera avec. Il méprise le capitaine mais a besoin de lui. Il laisse entendre qu'il a **un agent à bord**, sans dire qui.
 - **Les passagères** : trois femmes qui partent rejoindre leurs maris au comptoir, maintenant qu'il semble stable. Il ne l'est pas, mais elles ne le savent pas. À l'arrivée, certains maris seront morts, d'autres parmi les mutins, d'autres méconnaissables. L'équipage jase sur le capitaine et ces femmes, qui logent près de sa chambre.
   - **Marguerite Lestang** : la trentaine, épouse du chef du comptoir. Digne ; cache quelque chose sur les lettres de son mari.
-  - **Jeanne Rivière** : jeune, mariée par procuration à un homme qu'elle n'a jamais vu. Curieuse : c'est elle qui pose les questions au dîner.
+  - **Jeanne Rivière** : jeune, mariée par procuration à un homme qu'elle n'a jamais vu. Curieuse : c'est elle qui pose les questions au dîner. Cache un mal (voir les secrets).
   - **Solange Ozanne** : veuve remariée, lucide, ironique. Celle qu'on soupçonne le moins de céder à un repris de justice.
 
 ## Secrets (à révéler par petites touches)
 
 - **L'agent de Daubigny est Petit-Louis.** Daubigny lui a promis de lui révéler qui étaient ses parents, de lui rendre son nom. Le lecteur ne le soupçonne pas : à l'écriture, mettre le doute sur Kerbrat, Vargas (s'il est choisi) et Lhuillier.
+- **Ballu a laissé mourir son petit frère.** Mousses tous les deux, lors d'une disette en mer, il a mangé la part du petit, qui est mort de faim. Partager sa ration avec les malades est sa pénitence ; Petit-Louis lui rappelle son frère. En jeu : réduire la ration du mousse en temps de famine, c'est affronter Ballu ; Vernier exploite ce favoritisme auprès des hommes. Quand le secret de Petit-Louis éclate, Ballu découvre que l'enfant qu'il protège est l'espion de Daubigny.
 - **Le frère de Lhuillier** est mort lors du naufrage passé.
+- **Jeanne a le haut mal** (l'épilepsie), et l'a caché. Lhuillier la soigne ; Côme y voit une possession. Voir l'arc `lhuillier`.
 - **Le mari de Marguerite Lestang, chef du comptoir, est mort depuis des mois.** Quelqu'un d'autre écrit les lettres à sa place, pour que les livraisons continuent. Marguerite le soupçonne, mais se tait : dire la vérité, c'est perdre la raison du voyage, et en France sa situation n'est pas bonne, son beau-frère souhaitant un remariage.
 - **Vernier a une liaison avec Solange Ozanne.** Jamais dite explicitement : elle n'apparaît qu'en sous-entendus, de temps en temps. Pendant ce temps, l'équipage soupçonne le capitaine, pas Vernier. C'est par elle que Vernier apprend ce que le capitaine confie au dîner des officiers (voir `atlantique`).
-- **Frère Côme n'a jamais été ordonné.** Il a la foi, sincère et catholique, mais pas le sacrement : ses absolutions et ses bénédictions ne valent rien. Novice pendant les guerres de Religion, il a **renié sa foi pour sauver sa vie** quand des huguenots ont mis son couvent à sac : sommé de prouver que ce n'était que du pain, il a piétiné l'hostie consacrée ; ses frères sont morts, pas lui. L'hostie qu'il a profanée, il ne peut aujourd'hui pas la consacrer. Il se juge indigne de l'ordination, mais n'a jamais cessé de croire. Miroir du capitaine : Pierre reniant le Christ, le capitaine prenant le canot. Révélation en trois temps :
-  1. **Indices** (`atlantique`) : il ne dit jamais la messe (il ne peut pas consacrer l'hostie) et trouve des prétextes ; Lhuillier relève une erreur de latin au dîner ; il abrège les absolutions.
-  2. **Vernier en profite** : le faussaire reconnaît sur ses lettres d'ordination la main d'un autre faussaire (`atlantique`), et le fait chanter plutôt que de le dénoncer. Côme prêche dans son sens et ferme les yeux : le lecteur le voit au gibet de San Julián (`detroit`).
-  3. **L'extrême-onction** (scorbut, `cote_espagnole`) : un mourant réclame les derniers sacrements. Côme vient voir le capitaine, embarrassé, tergiverse, puis : « Il faudrait… il faudrait qu'un prêtre lui donne l'extrême-onction, pour le salut de son âme. » Deux réponses :
-     - « Quelle chance alors que nous vous ayons à bord pour cet office. » : Côme se tait et donne un sacrement qui ne vaut rien. Vernier garde son levier ;
-     - « Je pense voir où vous voulez en venir. » : la porte ouverte, Côme avoue. Vernier perd son levier juste avant son dénouement.
+- **Frère Côme n'a jamais été ordonné.** Pendant les guerres de Religion, il a renié sa foi pour sauver sa vie. Vernier le découvre et le fait chanter ; le scorbut peut l'amener à avouer. Voir l'arc `come`.

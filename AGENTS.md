@@ -78,6 +78,12 @@ The scouts come back at dusk. One of them is missing.
 
 `README.md` est le pitch de l'histoire. Les notes d'écriture sont dans `notes/` : **lis ce qui peut concerner la question en cours.**
 
+**Commence toute session par lire les notes et les README des arcs**, pour avoir le contexte minimal :
+
+```sh
+cat notes/*.md storylines/*/README.md
+```
+
 - `notes/personnages.md` : le capitaine, l'équipage, l'armateur, les passagères, et les **secrets** à ne pas révéler trop tôt.
 - `notes/navire.md` : la _Sainte Bénédicte d'Angers_ et le naufrage passé.
 - `notes/monde.md` : la magie, le voyage, le comptoir.
@@ -127,10 +133,15 @@ Arcs principaux, enchaînés par `g.chapitre`, qui vaut le nom de l'arc en cours
 
 Fins prévues : l'équipage se mutine et le capitaine est tué ; le navire est détruit, équipage et capitaine meurent ; le navire dérive faute d'hommes (navire fantôme) ; l'équipage et le capitaine deviennent pirates ; le navire rentre en France sans rien, après une attaque ; le navire rentre en France, cales chargées.
 
-Arcs secondaires, intercalés pendant les traversées : des événements dont la condition (étape de l'arc principal, état des ressources) et le `weight` décident quand ils passent devant le fil principal. **Pas nécessaires pour l'instant** : on écrit d'abord le fil principal, jouable de bout en bout.
+Arcs d'intrigue : chacun suit un personnage ou un fil à travers plusieurs chapitres. **Règle** : ce qui fait avancer le voyage (étapes obligatoires, consommation de ressources, passage de `g.chapitre`) reste dans le chapitre, qui peut adapter son texte à une intrigue (`{% if s.come.chantage %}`) ; les scènes propres à un personnage vont dans son arc, déclenchées par le chapitre et l'étape. Une scène qui appartient aux deux va dans l'arc si elle peut ne pas se produire. Le README de l'arc décrit tout le fil, y compris les scènes écrites dans les chapitres. Un état propre à l'intrigue reste en `sl.`, lu par les chapitres en `s.<arc>.` ; pas besoin de `g.`. On écrit d'abord le fil principal, jouable de bout en bout ; les intrigues s'y greffent ensuite.
 
-- `lhuillier` : le chirurgien et son frère mort lors du naufrage passé, révélé par étapes jusqu'à la confrontation.
+Les petits événements du quotidien (rats, tonneaux croupis, pluie, pêche, bagarre, maladie, frasques du cuisinier) sont uniques et s'écrivent **dans les chapitres**, intercalés entre les étapes par leur condition et leur `weight`. Seules la famine et la soif sont répétables (voir `notes/equilibrage.md`).
+
+- `come` : le secret de frère Côme (pas ordonné), le chantage de Vernier, l'extrême-onction.
+- `lhuillier` : le chirurgien, Jeanne et son haut mal, son alcool, et son frère mort lors du naufrage passé, jusqu'à la confrontation.
+
+Arcs secondaires envisagés, pas encore détaillés :
+
 - `naufrage_passe` : souvenirs et remords du capitaine, murmures de l'équipage, l'équipage disparu.
 - `presages` : la magie ambiguë (sirène, feu Saint-Elme, talisman de frère Côme…).
 - `petit_louis` : le mousse, sa protection, son sacrifice éventuel.
-- `vie_a_bord` : petits événements répétables qui font vivre les ressources (rats, pêche, pluie, bagarre, maladie).
