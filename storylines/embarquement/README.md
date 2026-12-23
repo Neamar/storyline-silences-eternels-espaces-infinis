@@ -24,7 +24,7 @@ Un galion chargé à plein passe mal les bancs de la Loire : on le charge à moi
 5. **Le chargement, au mouillage, de nuit.** Des barques apportent ce qu'on ne charge pas devant tout Nantes : la poudre, le vin et les outils du comptoir. Cale limitée : vivres de l'équipage contre cargaison du comptoir (poudre, vin, outils, semences). Daubigny a envoyé plus que la cale ne peut contenir : renvoyer des vivres (chargés au quai, dans `descente`) ou de la cargaison. Fixe `r.cargaison`, réduit `r.vivres` et `r.eau`. Le dilemme reviendra : puiser dans la cargaison quand la faim ou la soif viendra ?
 6. **Vernier**, livré par la dernière barque, aux fers. Premier contact avec l'antagoniste : il voit tout de suite la fausse particule de Daubigny, et laisse entendre qu'il sait des choses sur le navire. Le capitaine lui fait ôter ses fers ou les lui laisse.
 7. **Les passagères.** Elles arrivent par une barque et montent à bord : Marguerite Lestang, digne, épouse du chef du comptoir ; Jeanne Rivière, jeune, mariée par procuration ; Solange Ozanne, veuve remariée, ironique. Le capitaine les installe près de sa chambre ; l'équipage jase déjà.
-8. **Le départ**, le lendemain, avec le vent. Frère Côme bénit le navire ; premier présage ambigu. Passe `g.chapitre` à `"atlantique"`.
+8. **Le départ**, le lendemain, avec le vent. Frère Côme bénit le navire ; l'artificier choisi tire le coup de partance ; premier présage ambigu : la sainte repeinte « pleure » une traînée rouge. Si Vernier a gardé ses fers, on les lui ôte en mer. Passe `g.chapitre` à `"atlantique"`.
 
 ## Drapeaux `g.` posés
 

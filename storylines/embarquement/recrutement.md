@@ -19,6 +19,7 @@ actions:
       - r.equipage = 45
       - r.moral -= 10
       - g.influence_vernier += 2
+      - sl.repris_de_justice = true
     text: |
       Les sergents les amènent avant le soir, enchaînés deux par deux. Sur le quai, les marins regardent ceux avec qui ils partageront l'entrepont. Personne ne dit rien.
 

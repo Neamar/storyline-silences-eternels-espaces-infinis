@@ -15,6 +15,7 @@ actions:
   "Gardez-lui ses fers jusqu'à la mer.":
     operations:
       - g.humanite -= 1
+      - sl.vernier_aux_fers = true
     text: |
       Vernier ne proteste pas. Il tend les poignets à Ballu comme on tend la main à baiser.
 
@@ -23,11 +24,17 @@ actions:
       Les hommes le regardent descendre dans la cale, entre deux tonneaux de vin. Certains, je crois, le plaignent déjà.
 ---
 
-La dernière barque n'apporte pas de tonneaux. Entre deux sergents, un homme aux fers monte l'échelle sans aide, et sans hâte.
+Une barque n'apporte pas de tonneaux. Entre deux sergents, un homme aux fers monte l'échelle sans aide, et sans hâte.
 
 Thibaut Vernier a quarante ans, un manteau de drap élimé mais brossé, et des mains de clerc. Arrivé sur le tillac, il remercie les sergents comme on remercie des laquais, puis lève les yeux vers la mâture.
 
 > « Alors c'est elle. On en parle beaucoup, dans les prisons de Nantes. Vous seriez surpris de ce qu'on y raconte, capitaine. »
+
+{% if sl.repris_de_justice %}
+
+Dans l'ombre du gaillard, quelques-uns des hommes du prévôt se sont approchés. L'un d'eux le salue à mi-voix ; Vernier lui répond par son prénom, puis il les nomme tous, l'un après l'autre, comme on fait l'appel.
+
+{% endif %}
 
 Le commis de Daubigny passe près de lui, sa liste à la main. Vernier y jette un œil par-dessus son épaule, s'attarde sur la signature, et sourit.
 
