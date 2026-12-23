@@ -9,7 +9,9 @@ The complete reference is `node_modules/storylines/specs/backend.md` (how a stor
 After every change:
 
 1. `npx storylines check .`: compiles the story and reports mistakes the compiler can't see: variables read but never set (usually a typo), variables set but never read, unknown resources or storylines, `+=` on a variable never initialised, repeatable events that may loop. Fix every error. Warnings can be legitimate (a flag for content not written yet); say so when you leave one.
-2. `npx storylines play . 0 1 0`: plays the story in the terminal, choosing the first action, then the second, then the first. It prints each event's text and, at the end, the choices available. Use it to walk through what you wrote. The same choices always replay the same path. `--state` prints the final state, to check your flags.
+2. `npx storylines play . 0 1 0`: plays the story in the terminal, choosing the first action, then the second, then the first. It prints each event's text and, at the end, the choices available. Use it to walk through what you wrote. The same choices always replay the same path. After each choice, it prints what changed in the state (`r.vivres: 190 → 130`, `g.cuisinier: (unset) → "goupil"`), and under an event's title what its `on_display` changed. `--state` prints the whole final state.
+   - `--only-last` prints only the last event and the choices available; `--from storyline/event` starts printing at the first display of that event. No need to cut the output by hand.
+   - `--set` changes the initial state before playing, to try a variant of an event without replaying the whole path: `npx storylines play . --only-last --set g.chapitre=embarquement --set s.embarquement.etape=5 --set g.cuisinier=goupil --set r.vivres=190` jumps to the loading scene with Goupil aboard (set `g.chapitre` too, or the first event of the story matches again). Any operation works (`--set 'r.vivres += 10'`); a value that isn't a number, `true`, `false` or `null` is read as text. The variable's storyline must exist.
 3. `npx storylines chart . summary.json chart.dot` explores every path, and lists the endings reached and the events never reached. It can take minutes on a big story.
 
 Locally, `node_modules/storylines` is an `npm link` to `~/src/storylines`, the engine's repository: after changing the engine, run `npm run build` there. `npm install` replaces the link: run `npm link storylines` again afterwards. `package.json` still pins the published version, which the CI uses.
@@ -19,7 +21,7 @@ The author reads the story with `npx storylines local .` (http://localhost:3000/
 ## Files
 
 - `storyline.config.yml`: title, locale, description and resources (the values always shown to the reader).
-- `storylines/<storyline>/<event>.md`: one file per event, grouped by storyline (a narrative arc). Names are lowercase slugs: `olafur_missing/introduction_2.md`.
+- `storylines/<storyline>/<event>.md`: one file per event, grouped by storyline (a narrative arc). Names are lowercase slugs: `olafur_missing/introduction_2.md`. A numeric prefix orders files in the explorer without being part of the slug: `01-embarquement/02-recrutement.md` is the event `recrutement` of the storyline `embarquement`. Number events in reading order, with leading zeros.
 - `storylines/<storyline>/README.md`: notes about a storyline, ignored by the compiler (any file whose name isn't a slug is ignored).
 
 ## Event format
