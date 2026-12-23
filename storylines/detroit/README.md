@@ -5,6 +5,7 @@ Troisième arc : le passage du détroit de Magellan, temps fort dangereux pour l
 Chenaux en labyrinthe, rafales tombant des montagnes, froid, feux sur les rives (la « Terre de Feu »).
 
 ## Étapes
+
 1. **L'entrée, au cap des Vierges.** Attendre un vent favorable (vivres) ou forcer (coque).
 2. **Le gibet de San Julián.** Escale dans la baie où Magellan a pendu ses mutins ; une potence pourrie s'y dresse encore. Présage ambigu : avertissement aux mutins, ou au capitaine ? Vernier le commente. Frère Côme, qui parlait jusque-là contre les superstitions, prêche devant la potence une lecture qui sert Vernier : un châtiment pour les chefs qui trahissent. C'est le chantage qui parle (voir `come`), mais le lecteur ne le sait pas encore.
 3. **Le labyrinthe.** Brouillard, choix du chenal : se fier à Kerbrat, qui a déjà passé le détroit sur un navire espagnol (voir `atlantique`, étape « Kerbrat »), ou à son propre instinct. Risque d'échouage. Kerbrat est loyal : se fier à lui est le bon choix, mais le lecteur a des raisons d'en douter.

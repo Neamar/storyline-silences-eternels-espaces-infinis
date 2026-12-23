@@ -3,19 +3,24 @@
 Un **galion** d'environ 250 tonneaux et une trentaine de mètres, propriété de maître Josse Daubigny. Assez grand pour 30 à 45 hommes, des passagères et une cargaison ; assez petit pour que tout le monde vive les uns sur les autres.
 
 ## Le naufrage passé
+
 Lors du voyage précédent, sous le commandement du capitaine de la Pierre Grisse, le navire a été abandonné : le capitaine a fui dans l'unique canot avec deux couples de passagers, dont une femme enceinte, laissant l'équipage à une mort certaine.
 
 Le navire a ensuite été retrouvé dérivant au large, vide, sans un seul corps à bord ; nul ne sait ce qu'est devenu l'équipage. Remorqué au port avec une réputation de navire maudit, personne d'autre ne voulait le commander : Daubigny l'a rendu au capitaine, par cruauté ou comme ultime chance de rachat. Les marins le savent, et murmurent.
 
 ## Mâture
+
 De l'avant à l'arrière :
+
 - le **beaupré**, qui porte la **civadière** ;
 - le **mât de misaine** : **misaine** et **petit hunier** ;
 - le **grand mât** : **grand-voile** et **grand hunier**, avec la **grand-hune** (plate-forme de vigie) ;
 - le **mât d'artimon** : une **voile latine** (triangulaire).
 
 ## Ponts et volumes
+
 De haut en bas :
+
 - **La dunette** (château arrière) : la chambre du capitaine, le coffre aux ordres, la statue de sainte Bénédicte. Les **passagères** logent à côté : l'équipage jase sur le capitaine et ces femmes.
 - **Le gaillard d'avant** : le domaine des matelots, et le **potager** (le foyer de briques du cuisinier).
 - **Le tillac** (pont supérieur, à ciel ouvert) : la manœuvre, la cloche, **l'unique canot**.
@@ -24,9 +29,11 @@ De haut en bas :
 - **La cale** : tonneaux d'eau, biscuit, lard salé, cargaison du comptoir, lest.
 
 ## Armement
+
 Une douzaine de pièces : 4 **couleuvrines** sur le tillac, des **fauconneaux** et **perriers** sur les gaillards. Assez pour dissuader un pirate, pas pour affronter un galion espagnol.
 
 ## Vocabulaire
+
 Le vocabulaire doit **favoriser l'immersion sans devenir une conversation avec un marin** : quelques termes justes par scène, toujours compréhensibles par le contexte, jamais un cours de marine. La justesse historique cède devant la lisibilité : « bosco » est plus tardif que « maître d'équipage », mais plus parlant ; on le garde dans la bouche des marins.
 
 - **Orientation** : bâbord, tribord, la proue, la poupe, au vent, sous le vent.

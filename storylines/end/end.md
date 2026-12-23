@@ -1,6 +1,6 @@
 ---
 trigger:
-    weight: 0
+  weight: 0
 ---
 
 FIN.

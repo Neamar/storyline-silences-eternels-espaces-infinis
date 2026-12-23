@@ -78,11 +78,13 @@ The scouts come back at dusk. One of them is missing.
 
 `README.md` est le pitch de l'histoire. Les notes d'écriture sont dans `notes/` : **lis ce qui peut concerner la question en cours.**
 
-**Commence toute session par lire les notes et les README des arcs**, pour avoir le contexte minimal :
+**Commence toute session par lire les notes et les README des arcs, sans exception**, même si la question paraît générale ou sans rapport avec l'histoire : lance cette commande avant toute réponse.
 
 ```sh
-cat notes/*.md storylines/*/README.md
+tail -n +1 notes/*.md storylines/*/README.md
 ```
+
+La sortie dépasse la limite de l'outil : seul un aperçu s'affiche, et le reste est enregistré dans un fichier (« Output too large… saved to »). **Lis ce fichier en entier avant de répondre** : l'aperçu ne contient que le début de la première note.
 
 - `notes/personnages.md` : le capitaine, l'équipage, l'armateur, les passagères, et les **secrets** à ne pas révéler trop tôt.
 - `notes/navire.md` : la _Sainte Bénédicte d'Angers_ et le naufrage passé.
