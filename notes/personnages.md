@@ -24,6 +24,9 @@ Il a épousé la fille de Daubigny, l'armateur. **Sa femme l'attend en France** 
 ## À terre et en passagers
 
 - **Maître Josse Daubigny**, l'armateur, beau-père du capitaine : marchand angevin, il a perdu une fortune lors du dernier voyage. Le comptoir est son investissement secret et illégal : s'il tombe, Daubigny tombera avec. Il méprise le capitaine mais a besoin de lui. Il laisse entendre qu'il a **un agent à bord**, sans dire qui.
+  - **Vaniteux.** Il signe ses lettres « d'Aubigny », avec un paraphe appuyé, mais jamais ses actes notariés : changer de nom sans lettres du roi est interdit (ordonnance d'Amboise, 1555), usurper la noblesse puni d'amende. Il préfère « monsieur » à « maître », titre de bourgeois ; les marins disent « le père Daubigny ». Vernier, ancien clerc et faussaire, voit tout de suite la fausse particule.
+  - **Son ambition : devenir échevin d'Angers**, dont la mairie anoblit depuis Louis XI (1475, la « noblesse de cloche »). Le naufrage passé l'en a éloigné ; l'or du comptoir aiderait grandement.
+  - Il méprise le capitaine, mais lui a donné sa fille pour son nom, « de la Pierre Grisse ».
 - **Les passagères** : trois femmes qui partent rejoindre leurs maris au comptoir, maintenant qu'il semble stable. Il ne l'est pas, mais elles ne le savent pas. À l'arrivée, certains maris seront morts, d'autres parmi les mutins, d'autres méconnaissables. L'équipage jase sur le capitaine et ces femmes, qui logent près de sa chambre.
   - **Marguerite Lestang** : la trentaine, épouse du chef du comptoir. Digne ; cache quelque chose sur les lettres de son mari.
   - **Jeanne Rivière** : jeune, mariée par procuration à un homme qu'elle n'a jamais vu. Curieuse : c'est elle qui pose les questions au dîner. Cache un mal (voir les secrets).

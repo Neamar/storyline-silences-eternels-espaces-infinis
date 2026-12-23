@@ -1,6 +1,14 @@
 # Embarquement
 
-Premier arc : des quais au départ. Il fixe les ressources de départ et pose les choix qui auront un écho plus tard (cuisinier, artificier, chargement).
+Premier arc : du quai de la Fosse, à Nantes, au départ depuis l'estuaire de la Loire. Il fixe les ressources de départ et pose les choix qui auront un écho plus tard (cuisinier, artificier, chargement).
+
+## Lieux
+
+Un galion chargé à plein passe mal les bancs de la Loire : on le charge à moitié à Nantes, on finit au mouillage dans l'estuaire (vers Le Pellerin ou Paimbœuf). Nantes compte une colonie de marchands espagnols : la pire ville pour cacher un départ vers le Pérou. Ce qui trahirait la destination se charge donc de nuit, loin des quais.
+
+- **Le quai de la Fosse, à Nantes** (étapes 1 à 4) : en ville, sous les yeux de tous.
+- **La descente de la Loire** avec la marée, entre les étapes 4 et 5 : une transition dans le texte, pas une étape.
+- **Le mouillage dans l'estuaire, de nuit** (étapes 5 à 7) : des barques apportent le reste du chargement, les passagères, et Vernier.
 
 ## Personnages propres à l'arc
 
@@ -9,13 +17,13 @@ Premier arc : des quais au départ. Il fixe les ressources de départ et pose le
 
 ## Étapes
 
-1. **Les quais, à l'aube.** Daubigny remet les ordres scellés (position du comptoir, attentes) et sous-entend qu'il a un agent à bord. Premier rappel du passé : le navire « maudit », les regards en coin.
-2. **Le recrutement.** La réputation du navire fait fuir les bons marins : peu d'hommes compétents, ou compléter avec la lie du port (repris de justice cédés par le prévôt). Fixe `r.equipage`, pèse sur `r.moral`. Quoi qu'il décide, le prévôt impose Thibaut Vernier, prix de son silence.
+1. **Le quai de la Fosse, à l'aube.** Daubigny remet les ordres scellés, signés « d'Aubigny » (position du comptoir, attentes) et sous-entend qu'il a un agent à bord. Premier rappel du passé : le navire « maudit », les regards en coin.
+2. **Le recrutement.** La réputation du navire fait fuir les bons marins : peu d'hommes compétents, ou compléter avec la lie du port (repris de justice cédés par le prévôt). Fixe `r.equipage`, pèse sur `r.moral`. Quoi qu'il décide, le prévôt impose Thibaut Vernier, prix de son silence ; il sera livré au mouillage, par une barque, à la nuit.
 3. **Le cuisinier** : Piquet ou Goupil.
 4. **L'artificier** : Vargas ou Mauduit.
-5. **Le chargement.** Cale limitée : vivres de l'équipage contre cargaison du comptoir (poudre, vin, outils, semences). Fixe `r.vivres`, `r.eau` et `r.cargaison`. Le dilemme reviendra : puiser dans la cargaison quand la faim ou la soif viendra ?
-6. **Les passagères.** Elles montent à bord : Marguerite Lestang, digne, épouse du chef du comptoir ; Jeanne Rivière, jeune, mariée par procuration ; Solange Ozanne, veuve remariée, ironique. Le capitaine les installe près de sa chambre ; l'équipage jase déjà.
-7. **Le départ.** Frère Côme bénit le navire ; premier présage ambigu. Passe `g.chapitre` à `"atlantique"`.
+5. **Le chargement, au mouillage, de nuit.** Des barques apportent ce qu'on ne charge pas devant tout Nantes : la poudre, le vin et les outils du comptoir. Cale limitée : vivres de l'équipage contre cargaison du comptoir (poudre, vin, outils, semences). Fixe `r.vivres`, `r.eau` et `r.cargaison`. Le dilemme reviendra : puiser dans la cargaison quand la faim ou la soif viendra ?
+6. **Les passagères.** Elles arrivent par une barque et montent à bord : Marguerite Lestang, digne, épouse du chef du comptoir ; Jeanne Rivière, jeune, mariée par procuration ; Solange Ozanne, veuve remariée, ironique. Le capitaine les installe près de sa chambre ; l'équipage jase déjà.
+7. **Le départ**, le lendemain, avec le vent. Frère Côme bénit le navire ; premier présage ambigu. Passe `g.chapitre` à `"atlantique"`.
 
 ## Drapeaux `g.` posés
 

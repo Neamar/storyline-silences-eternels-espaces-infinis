@@ -2,6 +2,10 @@
 
 Un **galion** d'environ 250 tonneaux et une trentaine de mètres, propriété de maître Josse Daubigny. Assez grand pour 30 à 45 hommes, des passagères et une cargaison ; assez petit pour que tout le monde vive les uns sur les autres.
 
+**Port d'attache : Nantes**, débouché du commerce angevin par la Loire. Le navire porte pourtant le nom d'Angers, qui n'a pas de port de mer : vanité de Daubigny. Chargé à plein, il passe mal les bancs de la Loire : il charge à moitié au quai de la Fosse et finit au mouillage dans l'estuaire (Le Pellerin, Paimbœuf).
+
+Durées : Angers–Nantes, environ 90 km, deux à trois jours en descendant la Loire (deux à cheval, une semaine ou plus pour remonter) ; Nantes–la mer, environ 50 km d'estuaire, un à deux jours avec la marée, davantage si le vent manque.
+
 ## Le naufrage passé
 
 Lors du voyage précédent, sous le commandement du capitaine de la Pierre Grisse, le navire a été abandonné : le capitaine a fui dans l'unique canot avec deux couples de passagers, dont une femme enceinte, laissant l'équipage à une mort certaine.
