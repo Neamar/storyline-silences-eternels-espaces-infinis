@@ -1,7 +1,7 @@
 ---
 trigger:
   # Le tout premier événement de l'histoire
-  condition: NOT g.chapitre
+  condition: g.chapitre == null
 on_display:
   - g.chapitre = "embarquement"
   - g.humanite = 0
