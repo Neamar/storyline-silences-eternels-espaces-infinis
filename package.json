@@ -11,6 +11,6 @@
     "build": "storylines build . site"
   },
   "devDependencies": {
-    "storylines": "^6.0.1"
+    "storylines": "^9.0.0"
   }
 }
