@@ -1,0 +1,36 @@
+---
+trigger:
+  condition: sl.etape == 6
+on_display:
+  - sl.etape = 7
+actions:
+  "Ôtez-lui ses fers. À bord, il est un matelot comme les autres.":
+    operations:
+      - g.humanite += 1
+      - g.influence_vernier += 1
+    text: |
+      Ballu lui ôte ses fers. Vernier se frotte les poignets, me remercie d'une phrase si bien tournée que je jurerais qu'il l'a préparée, et descend dans l'entrepont.
+
+      Avant que j'aie regagné ma chambre, j'entends déjà sa voix, en bas, et des rires.
+  "Gardez-lui ses fers jusqu'à la mer.":
+    operations:
+      - g.humanite -= 1
+    text: |
+      Vernier ne proteste pas. Il tend les poignets à Ballu comme on tend la main à baiser.
+
+      > « Jusqu'à la mer. C'est noté, capitaine. »
+
+      Les hommes le regardent descendre dans la cale, entre deux tonneaux de vin. Certains, je crois, le plaignent déjà.
+---
+
+La dernière barque n'apporte pas de tonneaux. Entre deux sergents, un homme aux fers monte l'échelle sans aide, et sans hâte.
+
+Thibaut Vernier a quarante ans, un manteau de drap élimé mais brossé, et des mains de clerc. Arrivé sur le tillac, il remercie les sergents comme on remercie des laquais, puis lève les yeux vers la mâture.
+
+> « Alors c'est elle. On en parle beaucoup, dans les prisons de Nantes. Vous seriez surpris de ce qu'on y raconte, capitaine. »
+
+Le commis de Daubigny passe près de lui, sa liste à la main. Vernier y jette un œil par-dessus son épaule, s'attarde sur la signature, et sourit.
+
+> « “d'Aubigny”. Une bien jolie apostrophe. Dans mon ancien métier, nous les faisions plus discrètes. »
+
+Le commis replie sa liste et s'éloigne. Derrière moi, un matelot étouffe un rire.

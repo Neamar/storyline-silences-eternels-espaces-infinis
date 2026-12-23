@@ -54,7 +54,8 @@ Famine et soif sont des événements d'interruption (poids ≥ 100) **répétabl
 | -------------------------------------------------------------- | --------------------------------------------------------------------------------- |
 | 30 hommes compétents                                           | `r.equipage = 30`, moral +10                                                      |
 | 45 hommes, avec repris de justice                              | `r.equipage = 45`, moral −10, Vernier +2                                          |
-| Chargement : priorité équipage / équilibré / priorité comptoir | vivres 190 / 160 / 130 jours ; eau 130 / 110 / 90 jours ; cargaison 60 / 80 / 100 |
+| Vivres et eau chargés au quai (descente de la Loire)          | vivres +190, eau +130                                                             |
+| Chargement : priorité équipage / équilibré / priorité comptoir | vivres 0 / −30 / −60 ; eau 0 / −20 / −40 ; cargaison 60 / 80 / 100               |
 | Piquet                                                         | moral +15, vivres −20 (et des vols plus tard)                                     |
 | Goupil                                                         | moral −10, vivres +15                                                             |
 

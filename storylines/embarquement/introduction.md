@@ -27,7 +27,7 @@ La _Sainte Bénédicte d'Angers_ est amarrée au bout du quai, à moitié charg�
 
 Au pied de la passerelle se tient une femme voilée de noir. Elle était là hier. Elle sera là demain. Elle ne dit rien : elle me regarde. Je ne sais pas son nom, mais je connaissais sans doute celui de son mari.
 
-Monsieur Josse Daubigny arrive à pied, précédé d'un commis qui lui fraie sans ménagement un chemin parmi les portefaix. Manteau fourré, bagues aux doigts. Il ne lève pas les yeux vers son navire. Il me tend un pli scellé de cire rouge ; dessus, de sa main, « Au capitaine de la Pierre Grisse », et sa signature : « J. d'Aubigny », l'apostrophe subtilement appuyée.
+Monsieur Josse Daubigny arrive à pied, précédé d'un commis qui lui fraie sans ménagement un chemin parmi les portefaix. Manteau fourré, bagues aux doigts. Il ne lève pas les yeux vers son navire. Il me tend un pli scellé de cire rouge ; dessus, de sa main, « Au capitaine de la Pierre Grisse », et sa signature : « J. d'Aubigny ».
 
 > « Vous l'ouvrirez au large de Belle-Île, pas avant. Tout y est : où trouver le comptoir, ce qu'on y attend de vous, ce que vous m'en rapporterez. »
 

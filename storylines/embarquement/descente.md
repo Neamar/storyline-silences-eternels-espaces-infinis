@@ -3,6 +3,9 @@ trigger:
   condition: sl.etape == 4
 on_display:
   - sl.etape = 5
+  # Les vivres et l'eau chargés au quai ; le chargement en renverra une partie
+  - r.vivres += 190
+  - r.eau += 130
 actions:
   "Larguez les amarres.":
     text: |
