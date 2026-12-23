@@ -4,15 +4,6 @@ trigger:
 on_display:
   - sl.etape = 3
 actions:
-  "[Engager Piquet]":
-    operations:
-      - g.cuisinier = "piquet"
-      - r.moral += 15
-      - r.vivres -= 20
-    text: |
-      Piquet lève sa gourde à ma santé, et boit. Puis à la santé du navire. Et à la santé de sainte Bénédicte. Kerbrat inscrit son nom sans un mot.
-
-      Le soir, la nouvelle a fait le tour du quai : à bord de la _Sainte Bénédicte_, on mangera bien.
   "[Engager Goupil]":
     operations:
       - g.cuisinier = "goupil"
@@ -22,9 +13,18 @@ actions:
       Goupil s'incline, essuie sa cuillère et la range dans sa poche. Kerbrat inscrit son nom avec, me semble-t-il, un certain soulagement.
 
       Ballu, lui, vide la marmite de Piquet jusqu'à la dernière goutte avant de la rendre.
+  "[Engager Piquet]":
+    operations:
+      - g.cuisinier = "piquet"
+      - r.moral += 15
+      - r.vivres -= 20
+    text: |
+      Piquet lève sa gourde à ma santé, et boit. Puis à la santé du navire. Et à la santé de sainte Bénédicte. Kerbrat inscrit son nom sans un mot.
+
+      Le soir, la nouvelle a fait le tour du quai : à bord de la _Sainte Bénédicte_, on mangera bien.
 ---
 
-Il faut un cuisinier. Deux hommes se sont présentés ; Kerbrat les a fait venir à la taverne.
+Il faut un cuisinier pour l'expédition. Deux hommes se sont présentés ; Kerbrat les a fait venir à la taverne.
 
 Le premier est arrivé en avance. Noël Goupil est maigre, propre, le tablier plié sous le bras. Il a fait trois campagnes aux Terres-Neuves, et il récite ses rations comme un comptable : tant de biscuit par homme et par jour, tant de lard le dimanche, les fèves comptées.
 
@@ -34,7 +34,7 @@ Il nous a préparé un brouet de fèves et de lard. Ballu y goûte, repose sa cu
 
 > « Ni de plaisir, j'imagine. »
 
-L'autre arrive en retard, une marmite dans les bras, et l'haleine de quelqu'un qui commence la journée au vin. Anselme Piquet pose sa marmite sur la table et soulève le couvercle. L'odeur fait taire la taverne : poisson, oignon, beurre, une herbe que je ne reconnais pas. Le ventre de Ballu émet un gargouillis sonore. Kerbrat se penche malgré lui, reniflant un grand coup.
+L'autre arrive en retard, une marmite dans les bras, et l'haleine de quelqu'un qui commence la journée au vin. Anselme Piquet pose sa marmite sur la table et soulève le couvercle. L'odeur fait taire la taverne : poisson, oignon, beurre, une herbe aromatique que je ne reconnais pas. Le ventre de Ballu émet un gargouillis sonore. Kerbrat se penche presque malgré lui et renifle.
 
 Piquet sourit.
 

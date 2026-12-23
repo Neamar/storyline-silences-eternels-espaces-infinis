@@ -3,10 +3,10 @@ trigger:
   condition: sl.etape == 1
 on_display:
   - sl.etape = 2
+  - r.equipage = 30
 actions:
   "Gardez vos prisonniers. Je pars avec mes trente hommes.":
     operations:
-      - r.equipage = 30
       - r.moral += 10
     text: |
       Le prévôt hausse les épaules.
@@ -16,7 +16,7 @@ actions:
       Kerbrat referme le registre. Pour la première fois de la journée, Ballu sourit.
   "Envoyez-moi vos quinze hommes.":
     operations:
-      - r.equipage = 45
+      - r.equipage += 15
       - r.moral -= 10
       - g.influence_vernier += 2
       - sl.repris_de_justice = true
@@ -36,18 +36,18 @@ Debout derrière lui, maître Grégoire Ballu croise les bras. Mon bosco a la ca
 
 Un homme s'approche de la table, lit le nom du navire en tête du registre, et repart sans un mot.
 
-Kerbrat fait le compte.
+Kerbrat fait le compte des inscrits.
 
 > « Trente. Des bons. Mais si on en perd en route, on manœuvrera mal. »
 
 Une agitation soudaine : le prévôt de Nantes fend la foule, deux sergents sur les talons. Il s'arrête devant nous.
 
-> « Capitaine. J'ai quinze hommes dans mes prisons que la ville serait heureuse de voir partir loin. Voleurs, braconniers, mauvaises têtes. Ils tiennent une corde aussi bien que d'autres. Autant que ce soit par la main là-bas que par le cou ici. »
+> « Capitaine. J'ai quinze hommes dans mes prisons que la ville serait heureuse de voir partir loin. Voleurs, braconniers, mauvaises têtes... Ils tiennent une corde aussi bien que d'autres. Autant que ce soit par la main là-bas que par le cou ici. »
 
 Il laisse passer un temps.
 
-> « Et il y en a un seizième, Thibaut Vernier. Clerc de notaire, condamné pour faux : un homme instruit. Lui, vous le prendrez quoi que vous décidiez. Une barque vous le portera au mouillage, à la nuit. »
+> « Et il y en a un seizième, Thibaut Vernier. Clerc de notaire, condamné pour faux : un homme instruit. Une barque vous le portera au mouillage, à la nuit. »
 
 Il jette un œil vers les marchands espagnols, plus loin sur le quai.
 
-> « Le registre indique que vous partez pour les Antilles. Je le crois volontiers. Tant que je le crois, tout le monde le croira. »
+> « Le registre indique que vous partez pour les Antilles ? Je le crois volontiers. Tant que je le crois, tout le monde le croira. Ne refusez pas Vernier à votre bord. »

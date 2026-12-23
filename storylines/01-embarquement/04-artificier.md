@@ -20,7 +20,7 @@ actions:
       Vargas, lui, salue sans rancune, et s'en va vers l'autre bout du quai. Vers les marchands espagnols, me semble-t-il.
 ---
 
-Reste l'artificier. Je fais monter les deux candidats à bord, jusqu'à la Sainte-Barbe, sous la dunette : la soute à poudre est encore vide, la poudre ne viendra qu'au mouillage pour des raisons évidentes.
+Reste l'artificier. Je fais monter les deux candidats à bord, jusqu'à la Sainte-Barbe, sous la dunette : la soute à poudre est encore vide, la poudre ne viendra qu'au mouillage pour d'évidentes raisons.
 
 Lorenzo Vargas a trente ans, un pourpoint trop beau pour un navire et l'accent de Florence. Il fait le tour de la soute à pas comptés, frappe les cloisons, mesure du regard la distance jusqu'à ma chambre. Il parle des couleuvrines comme d'autres de leur maîtresse, cite un certain Tartaglia, trace une courbe dans la poussière du bout de sa botte.
 
