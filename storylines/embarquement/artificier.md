@@ -28,9 +28,9 @@ Lorenzo Vargas a trente ans, un pourpoint trop beau pour un navire et l'accent d
 
 Puis, comme en passant :
 
-> « Vous emportez beaucoup de poudre, pour les Antilles. »
+> « Vous comptez emporter beaucoup de poudre, pour les Antilles. »
 
-Pierre Mauduit, lui, n'a presque rien dit. Sa main gauche n'a que trois doigts : c'est un vieux soldat habitué aux sièges de ces guerres sans fin ; pour quel parti et quelle religion, il ne le dit pas. Il s'est agenouillé, a passé la paume sur le bordé, l'a portée à son nez.
+Pierre Mauduit, lui, n'a presque rien dit. Sa main gauche n'a que trois doigts : c'est un vieux soldat habitué aux sièges de ces guerres sans fin ; pour quel parti et quelle religion, il ne le dit pas. Il s'est agenouillé, a passé la paume sur le plancher, l'a portée à son nez.
 
 > « Sec. C'est bien. »
 

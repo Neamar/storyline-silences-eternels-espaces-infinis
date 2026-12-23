@@ -7,7 +7,7 @@ Premier arc : du quai de la Fosse, à Nantes, au départ depuis l'estuaire de la
 Un galion chargé à plein passe mal les bancs de la Loire : on le charge à moitié à Nantes, on finit au mouillage dans l'estuaire (vers Le Pellerin ou Paimbœuf). Nantes compte une colonie de marchands espagnols : la pire ville pour cacher un départ vers le Pérou. Ce qui trahirait la destination se charge donc de nuit, loin des quais.
 
 - **Le quai de la Fosse, à Nantes** (étapes 1 à 4) : en ville, sous les yeux de tous.
-- **La descente de la Loire** avec la marée, entre les étapes 4 et 5 : une transition dans le texte, pas une étape.
+- **La descente de la Loire** avec la marée, entre les étapes 4 et 5 : un événement de transition à choix unique (`descente`), qui présente Petit-Louis et frère Côme, et où le capitaine donne son premier ordre depuis le naufrage.
 - **Le mouillage dans l'estuaire, de nuit** (étapes 5 à 7) : des barques apportent le reste du chargement, les passagères, et Vernier.
 
 ## Personnages propres à l'arc
