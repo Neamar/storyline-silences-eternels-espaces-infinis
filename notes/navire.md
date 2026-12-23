@@ -25,7 +25,7 @@ De l'avant à l'arrière :
 
 De haut en bas :
 
-- **La dunette** (château arrière) : la chambre du capitaine, le coffre aux ordres, la statue de sainte Bénédicte. Les **passagères** logent à côté : l'équipage jase sur le capitaine et ces femmes.
+- **La dunette** (château arrière) : la chambre du capitaine, le coffre aux ordres, la statue de sainte Bénédicte, repeinte avant le départ (elle « pleure » une traînée rouge à la bénédiction). Les **passagères** logent à côté, dans les deux seules cabines qui ferment à clé : l'équipage jase sur le capitaine et ces femmes.
 - **Le gaillard d'avant** : le domaine des matelots, et le **potager** (le foyer de briques du cuisinier).
 - **Le tillac** (pont supérieur, à ciel ouvert) : la manœuvre, la cloche, **l'unique canot**.
 - **L'entrepont** : les hommes y dorment en **hamacs** (nouveauté prise aux Indiens d'Amérique), sans lumière, avec les rats. Le lieu des murmures, et de Vernier.

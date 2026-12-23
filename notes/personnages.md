@@ -9,17 +9,17 @@ Il a épousé la fille de Daubigny, l'armateur. **Sa femme l'attend en France** 
 ## L'équipage
 
 - **Yves Kerbrat**, le second : Breton, la quarantaine, peu de mots. Loyal mais juge chaque décision ; le baromètre de la mutinerie. Il croit au capitaine… pour l'instant. Il a servi sur un navire espagnol et y a passé le détroit ; il reste évasif là-dessus, ce qui le rend suspect. Il est pourtant loyal. **Ballu lui doit la vie** : vieux compagnons de bord, le taiseux breton et le colosse normand. Soupçonner Kerbrat, c'est risquer que Ballu, et les hommes avec lui, prennent son parti.
-- **Maître Grégoire Ballu, dit « la Bise »**, le bosco : colosse normand, brutal, efficace, aimé des hommes. Frappe d'abord, mais partage sa ration avec les malades. Doit la vie à Kerbrat, et se range de son côté quoi qu'il arrive. Protège Petit-Louis et le traite mieux que les autres, au point de faire jaser l'équipage : il voit en lui son petit frère mort (voir les secrets).
-- **Maître Ambroise Lhuillier**, le chirurgien-barbier : lettré, sceptique, boit en secret. Son frère faisait partie de l'équipage abandonné par le capitaine (ce que le capitaine ignore). Soigne Jeanne Rivière en secret ; face à frère Côme, la science contre la foi. Détail dans l'arc `lhuillier`.
+- **Maître Grégoire Ballu, dit « la Bise »**, le bosco : colosse normand, brutal, efficace, aimé des hommes. On l'appelle « la Bise » parce qu'on a froid dans le dos quand il passe. Frappe d'abord, mais partage sa ration avec les malades. Doit la vie à Kerbrat, et se range de son côté quoi qu'il arrive. Protège Petit-Louis et le traite mieux que les autres, au point de faire jaser l'équipage : il voit en lui son petit frère mort (voir les secrets).
+- **Maître Ambroise Lhuillier**, le chirurgien-barbier : la cinquantaine, lettré, sceptique, boit en secret. Son frère faisait partie de l'équipage abandonné par le capitaine (ce que le capitaine ignore). Soigne Jeanne Rivière en secret ; face à frère Côme, la science contre la foi. Détail dans l'arc `lhuillier`.
 - **Frère Côme**, l'aumônier : jeune franciscain fervent. La foi face aux superstitions ; voit des démons là où les marins voient des présages. Pas forcément un allié si les signes ne vont pas dans le bon sens... Détail dans l'arc `come`.
 - **Petit-Louis**, le mousse : douze ans, orphelin, ne connaît pas son nom de famille. L'innocence à protéger... mais aussi une bouche à nourrir qui fait moins sa part à bord.
 - **Le cuisinier**, choisi à l'embarquement :
-  - **Anselme Piquet**, ivrogne génial : le moral monte mais les vivres disparaissent ;
-  - **Noël Goupil**, honnête et économe mais cuisine infecte : les vivres durent, le moral s'effrite.
+  - **Anselme Piquet**, ivrogne génial : le moral monte mais les vivres disparaissent. Débarqué à La Rochelle l'an passé : le vin des hommes disparaissait ;
+  - **Noël Goupil**, honnête et économe mais cuisine infecte : les vivres durent, le moral s'effrite. Trois campagnes aux Terres-Neuves ; il compte trop bien pour croire aux Antilles.
 - **L'artificier**, choisi à l'embarquement :
-  - **Lorenzo Vargas**, Florentin brillant, étranger et peut-être espion ;
-  - **Pierre Mauduit**, vieux soldat prudent et fiable, lent et à moitié sourd.
-- **Thibaut Vernier, dit « l'Avocat »** : clerc de notaire condamné pour faux, imposé par le prévôt comme prix de son silence sur un départ vers un comptoir illégal. Il embarque quoi que décide le capitaine. Au contraire de Ballu, il parle bien, tout le temps. Il connaît, ou prétend connaître, l'histoire du naufrage passé, et la distille aux hommes par petites touches ; mais il ne sait pas tout, contrairement à Lhuillier. **L'antagoniste du voyage aller** : son sort se règle à la fin de `cote_espagnole`.
+  - **Lorenzo Vargas**, Florentin brillant, étranger et peut-être espion. Trente ans, beau pourpoint, cite Tartaglia. Son nom est espagnol, ce que Kerbrat relève ;
+  - **Pierre Mauduit**, vieux soldat prudent et fiable, lent et à moitié sourd (l'oreille droite). Trois doigts à la main gauche, trente ans de sièges pendant les guerres de Religion, sans dire pour quel parti.
+- **Thibaut Vernier, dit « l'Avocat »** : la quarantaine, clerc de notaire condamné pour faux, imposé par le prévôt comme prix de son silence sur un départ vers un comptoir illégal. Il embarque quoi que décide le capitaine. Au contraire de Ballu, il parle bien, tout le temps. Il connaît, ou prétend connaître, l'histoire du naufrage passé, et la distille aux hommes par petites touches ; mais il ne sait pas tout, contrairement à Lhuillier. **L'antagoniste du voyage aller** : son sort se règle à la fin de `cote_espagnole`.
 
 ## À terre et en passagers
 
@@ -32,9 +32,11 @@ Il a épousé la fille de Daubigny, l'armateur. **Sa femme l'attend en France** 
   - **Jeanne Rivière** : jeune, mariée par procuration à un homme qu'elle n'a jamais vu. Curieuse : c'est elle qui pose les questions au dîner. Cache un mal (voir les secrets).
   - **Solange Ozanne** : veuve remariée, lucide, ironique. Celle qu'on soupçonne le moins de céder à un repris de justice.
 
+- **À Nantes** : le **prévôt**, qui impose Vernier contre son silence sur la destination ; le **commis** de Daubigny, qui surveille le chargement ; **une femme voilée de noir**, au pied de la passerelle chaque jour, veuve d'un homme de l'équipage abandonné. Elle ne dit rien.
+
 ## Secrets (à révéler par petites touches)
 
-- **L'agent de Daubigny est Petit-Louis.** Daubigny lui a promis de lui révéler qui étaient ses parents, de lui rendre son nom. Le lecteur ne le soupçonne pas : à l'écriture, mettre le doute sur Kerbrat, Vargas (s'il est choisi) et Lhuillier.
+- **L'agent de Daubigny est Petit-Louis.** Daubigny lui a promis de lui révéler qui étaient ses parents, de lui rendre son nom. Il s'est présenté à Ballu sur le quai la veille du départ, et Ballu l'a inscrit sans demander. Le lecteur ne le soupçonne pas : à l'écriture, mettre le doute sur Kerbrat, Vargas (s'il est choisi) et Lhuillier.
 - **Ballu a laissé mourir son petit frère.** Mousses tous les deux, lors d'une disette en mer, il a mangé la part du petit, qui est mort de faim. Partager sa ration avec les malades est sa pénitence ; Petit-Louis lui rappelle son frère. En jeu : réduire la ration du mousse en temps de famine, c'est affronter Ballu ; Vernier exploite ce favoritisme auprès des hommes. Quand le secret de Petit-Louis éclate, Ballu découvre que l'enfant qu'il protège est l'espion de Daubigny.
 - **Le frère de Lhuillier** est mort lors du naufrage passé.
 - **Jeanne a le haut mal** (l'épilepsie), et l'a caché. Lhuillier la soigne ; Côme y voit une possession. Voir l'arc `lhuillier`.

@@ -10,7 +10,8 @@ Côme n'a jamais été ordonné. Il a la foi, sincère et catholique, mais pas l
 
 Chaque scène dit dans quel fichier elle s'écrit : dans l'événement d'un chapitre (une étape obligatoire du voyage, où Côme n'est qu'un détail du texte), ou dans un événement de cet arc.
 
-1. **Indices** (`atlantique`).
+1. **Indices** (`embarquement`, puis `atlantique`).
+   - Au départ, il bénit chaque cordage, chaque tonneau, chaque homme, « deux fois plutôt qu'une » (dans l'événement du départ d'`embarquement`).
    - Premier dimanche : il ne dit pas la messe, sous prétexte du roulis (dans l'événement « Les premiers jours » d'`atlantique`). Puis d'autres prétextes, des absolutions abrégées (événements de cet arc).
    - Au bénédicité du dîner des officiers, Lhuillier relève une erreur de latin ; Côme rougit (dans l'événement du dîner d'`atlantique`).
 2. **Vernier en profite** (`atlantique`, puis `detroit`).

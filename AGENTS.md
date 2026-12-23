@@ -89,6 +89,7 @@ La sortie dépasse la limite de l'outil : seul un aperçu s'affiche, et le reste
 - `notes/personnages.md` : le capitaine, l'équipage, l'armateur, les passagères, et les **secrets** à ne pas révéler trop tôt.
 - `notes/navire.md` : la _Sainte Bénédicte d'Angers_ et le naufrage passé.
 - `notes/monde.md` : la magie, le voyage, le comptoir.
+- `notes/style.md` : narration, ton, voix des personnages, format des événements. **À relire avant d'écrire.**
 - `notes/equilibrage.md` : durée des étapes, variations de ressources par choix, défaites. **À suivre pour tout chiffre.**
 - `storylines/<arc>/README.md` : le détail de chaque arc (étapes, personnages propres, drapeaux, points ouverts).
 

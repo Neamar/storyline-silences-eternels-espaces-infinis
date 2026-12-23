@@ -31,3 +31,9 @@ Un galion chargé à plein passe mal les bancs de la Loire : on le charge à moi
 - `g.cuisinier`, `g.artificier` : le candidat choisi.
 - `g.chapitre` : posé à `"embarquement"` au premier événement, passé à `"atlantique"` au départ.
 - `g.humanite`, `g.influence_vernier` : initialisées ici.
+
+## Drapeaux `sl.`
+
+- `sl.etape` : l'étape en cours (1 à 9), qui enchaîne les événements de l'arc.
+- `sl.repris_de_justice` : le capitaine a pris les quinze hommes du prévôt. À lire dans `atlantique` (`s.embarquement.repris_de_justice`) pour leur mal de mer.
+- `sl.vernier_aux_fers` : Vernier a gardé ses fers jusqu'à la mer.

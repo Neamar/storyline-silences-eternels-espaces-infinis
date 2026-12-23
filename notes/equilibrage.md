@@ -58,6 +58,7 @@ Famine et soif sont des événements d'interruption (poids ≥ 100) **répétabl
 | Chargement : priorité équipage / équilibré / priorité comptoir | vivres 0 / −30 / −60 ; eau 0 / −20 / −40 ; cargaison 60 / 80 / 100               |
 | Piquet                                                         | moral +15, vivres −20 (et des vols plus tard)                                     |
 | Goupil                                                         | moral −10, vivres +15                                                             |
+| Vernier : lui ôter ses fers / les lui garder jusqu'à la mer    | humanité +1, Vernier +1 / humanité −1                                             |
 
 ## Atlantique (~85 jours)
 
