@@ -96,7 +96,7 @@ La sortie dépasse la limite de l'outil : seul un aperçu s'affiche, et le reste
 
 ### Prémisse et ton
 
-- En français, en vouvoyant le lecteur au singulier : le lecteur est le capitaine de la Pierre Grisse.
+- En français, narré à la première personne, au présent : le narrateur est le capitaine de la Pierre Grisse, que le lecteur incarne. Les personnages le vouvoient.
 - Grave et sobre : un drame humain, pas de cape et d'épée. L'histoire explore les côtés sombres de l'âme humaine, et la difficulté de survivre en restant humain, intrinsèquement bon.
 - La magie est ambiguë, jamais confirmée (voir `notes/monde.md`).
 

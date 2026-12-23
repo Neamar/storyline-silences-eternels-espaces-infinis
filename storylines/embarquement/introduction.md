@@ -6,6 +6,7 @@ on_display:
   - g.chapitre = "embarquement"
   - g.humanite = 0
   - g.influence_vernier = 0
+  - sl.etape = 1
 actions:
   "Je vous ramènerai votre navire, monsieur.":
     text: Daubigny incline la tête, plus satisfait du « monsieur » que de la promesse. Il s'éloigne sans un regard pour la femme en noir.
@@ -24,13 +25,13 @@ Le jour se lève à peine et déjà les portefaix roulent les tonneaux sur les p
 
 La _Sainte Bénédicte d'Angers_ est amarrée au bout du quai, à moitié chargée, haute sur l'eau. Sa coque sent encore le goudron frais ; à la poupe, un échafaudage est en cours de démontage, la sainte vient d'être repeinte. L'allure rénovée ne trompe personne : ceux qui passent devant pressent le pas, un vieux calfat se signe. Plus loin sur le quai, deux marchands espagnols regardent charger, et parlent bas.
 
-Au pied de la passerelle se tient une femme voilée de noir. Elle était là hier. Elle sera là demain. Elle ne dit rien : elle vous regarde. Vous ne savez pas son nom, mais vous connaissiez sans doute celui de son mari.
+Au pied de la passerelle se tient une femme voilée de noir. Elle était là hier. Elle sera là demain. Elle ne dit rien : elle me regarde. Je ne sais pas son nom, mais je connaissais sans doute celui de son mari.
 
-Monsieur Josse Daubigny arrive à pied, précédé d'un commis qui lui fraie sans ménagement un chemin parmi les portefaix. Manteau fourré, bagues aux doigts. Il ne lève pas les yeux vers son navire. Il vous tend un pli scellé de cire rouge ; dessus, de sa main, « Au capitaine de la Pierre Grisse », et sa signature : « J. d'Aubigny », l'apostrophe subtilement appuyée.
+Monsieur Josse Daubigny arrive à pied, précédé d'un commis qui lui fraie sans ménagement un chemin parmi les portefaix. Manteau fourré, bagues aux doigts. Il ne lève pas les yeux vers son navire. Il me tend un pli scellé de cire rouge ; dessus, de sa main, « Au capitaine de la Pierre Grisse », et sa signature : « J. d'Aubigny », l'apostrophe subtilement appuyée.
 
 > « Vous l'ouvrirez au large de Belle-Île, pas avant. Tout y est : où trouver le comptoir, ce qu'on y attend de vous, ce que vous m'en rapporterez. »
 
-Il suit votre regard jusqu'à la femme en noir.
+Il suit mon regard jusqu'à la femme en noir.
 
 > « Ignorez-la. Ce navire m'a déjà coûté une fortune, mon gendre ; il ne m'en coûtera pas deux. Et ne vous croyez pas seul, là-bas. J'aurai des yeux à bord. Je saurai ce que vous faites, et ce que vous ne faites pas. »
 
