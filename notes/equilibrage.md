@@ -43,6 +43,7 @@ Famine et soif sont des événements d'interruption (poids ≥ 100) **répétabl
 - **Coque** (0–100, départ 100) : −10 rafale, −20 combat, −30 échouage. Réparer : +20, coûte ~10 jours.
 - **Cargaison** (0–100) : part de ce que le comptoir attend. Fixée par le chargement ; chaque prélèvement se paiera au comptoir.
 - **Équipage** : −1 à −3 incident, −5 à −8 scorbut ou combat. Minimum pour manœuvrer : 15.
+- **`g.humanite`** (départ 0, positive ou négative).
 - **`g.influence_vernier`** (0–10, départ 0) : +1/+2 par faiblesse ou échec, −1/−2 quand le capitaine lui tient tête avec justesse. 4–6 : mutinerie tentée ; 7+ : mutinerie réussie.
 
 **Cible** : un joueur prudent arrive au comptoir exsangue (~20 % de coque, ~20 jours de vivres, moral 20–30). Trois ou quatre mauvais choix tuent. Pas de chemin confortable.
