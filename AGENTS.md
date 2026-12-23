@@ -47,7 +47,7 @@ actions:
 
 The scouts come back at dusk. One of them is missing.
 
-> « Captain, there are others in this forest. »
+« Captain, there are others in this forest. »
 ```
 
 - **Trigger**: every event has one. Among the events whose condition is true, the highest `weight` wins (default 1); ties go to the first event in alphabetical storyline/event order. There is no randomness.
@@ -64,7 +64,7 @@ The scouts come back at dusk. One of them is missing.
 - Variables: `g.x` (global, shared by all storylines), `sl.x` (the current storyline), `s.other.x` (another storyline), `r.x` (resources, declared in the config).
 - Conditions: `sl.a AND (r.gold > 10 OR NOT g.b)`, `"Olrik" IN g.officers`. Comparisons: `== != > < >= <=`, `IN`, `NOT IN`. A variable on its own means `== true`.
 - Operations: `sl.a = true`, `r.gold -= 10`, `g.count ||= 0` (set only if missing), `"Olrik" APPEND TO g.officers`, `"Olrik" REMOVE FROM g.officers`.
-- A variable never set is "missing": `sl.a` is false and `NOT sl.a` is true, but `sl.a == null` is false. `+=` on a missing variable crashes: initialise it with `=` or `||=` first.
+- A variable never set is "missing": `sl.a` is false, `NOT sl.a` is true, and `sl.a == null` is true. To test that a text variable was never set, write `g.chapitre == null`, not `NOT g.chapitre` (a lone variable means `== true`, so `NOT g.chapitre` stays true once it holds a string). `+=` on a missing variable crashes: initialise it with `=` or `||=` first.
 - YAML reads the line first: a condition or operation **starting with a quote** must be quoted as a whole: `condition: '"Olrik" IN g.officers'`, `- '"Olrik" APPEND TO g.officers'`.
 
 ## Conventions
@@ -73,7 +73,7 @@ The scouts come back at dusk. One of them is missing.
 - Use `sl.` for what only matters to the storyline, and `g.` for facts other storylines react to (`g.has_church`). Document the `g.` flags a storyline sets or reads in its `README.md`.
 - Name flags after what happened, as booleans: `sl.scouts_sent`, `g.has_fortifications`.
 - Actions: **speech is plain text**, written as the character's words (`"We have no time for this."`); **physical actions go between brackets** (`"[Listen to their story]"`).
-- Dialogue goes in a blockquote: `> « … »`.
+- Dialogue is a plain paragraph between « », not a blockquote: keep `>` for quoted documents (letters, inscriptions).
 - Keep conditions on one line.
 
 ## Cette histoire
