@@ -17,7 +17,7 @@ actions:
     text: |
       Le « maître » a porté. Daubigny pince les lèvres.
 
-      > « Je garde ce qui m'appartient, capitaine. Ce navire en fait partie. Vous aussi. »
+      « Je garde ce qui m'appartient, capitaine. Ce navire en fait partie. Vous aussi. »
   "[Prendre le pli sans un mot]":
     text: Daubigny attend un remerciement qui ne vient pas, puis tourne les talons. Derrière lui, la femme en noir n'a pas bougé.
 ---
@@ -32,12 +32,12 @@ Au pied de la passerelle se tient une femme voilée de noir. Elle était là hie
 
 Monsieur Josse Daubigny arrive à pied, précédé d'un commis qui lui fraie sans ménagement un chemin parmi les portefaix. Manteau fourré, bagues aux doigts, il ne lève pas les yeux vers son navire. Il me tend un pli scellé de cire rouge ; dessus, de sa main, « Au capitaine de la Pierre Grisse », et sa signature : « J. d'Aubigny ».
 
-> « Vous l'ouvrirez au large de Belle-Île, pas avant. Tout y est : où trouver le comptoir, ce qu'on y attend de vous, ce que vous m'en rapporterez. »
+« Vous l'ouvrirez au large de Belle-Île, pas avant. Tout y est : où trouver le comptoir, ce qu'on y attend de vous, ce que vous m'en rapporterez. »
 
 Il suit mon regard jusqu'à la femme en noir.
 
-> « Ignorez-la, mon gendre. Ce navire m'a déjà coûté une fortune ; il ne m'en coûtera pas deux. Et ne vous croyez pas seul, là-bas. J'aurai des yeux à bord. Je saurai ce que vous faites, et ce que vous ne faites pas. »
+« Ignorez-la, mon gendre. Ce navire m'a déjà coûté une fortune ; il ne m'en coûtera pas deux. Et ne vous croyez pas seul, là-bas. J'aurai des yeux à bord. Je saurai ce que vous faites, et ce que vous ne faites pas. »
 
 Il ajuste ses gants blancs.
 
-> « Ma fille prie pour vous chaque soir. Faites en sorte que ses prières servent à quelque chose. »
+« Ma fille prie pour vous chaque soir. Faites en sorte que ses prières servent à quelque chose. »

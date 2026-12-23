@@ -19,7 +19,7 @@ actions:
     text: |
       Vernier ne proteste pas.  Il lève ses poignets enchaînés vers moi, comme en salutations :
 
-      > « Jusqu'à la mer. C'est noté, capitaine. »
+      « Jusqu'à la mer. C'est noté, capitaine. »
 
       Les hommes le regardent descendre dans la cale, entre deux tonneaux de vin. Certains, je crois, le plaignent déjà.
 ---
@@ -28,7 +28,7 @@ Une barque n'apporte pas de tonneaux. Entre deux sergents, un homme aux fers mon
 
 Thibaut Vernier a quarante ans, un manteau de drap élimé mais brossé, et des mains de clerc. Arrivé sur le tillac, il remercie les sergents comme on remercie des laquais, puis lève les yeux vers la mâture.
 
-> « Alors c'est elle. On en parle beaucoup, dans les prisons de Nantes. Vous seriez surpris de ce qu'on y raconte, capitaine. »
+« Alors c'est elle. On en parle beaucoup, dans les prisons de Nantes. Vous seriez surpris de ce qu'on y raconte, capitaine. »
 
 {% if sl.repris_de_justice %}
 
@@ -38,6 +38,6 @@ Dans l'ombre du gaillard, quelques-uns des hommes du prévôt se sont approchés
 
 Le commis de Daubigny passe près de lui, sa liste à la main. Vernier y jette un œil par-dessus son épaule, s'attarde sur la signature, et sourit.
 
-> « “d'Aubigny”. Une bien jolie apostrophe. Dans mon ancien métier, nous les faisions plus discrètes. »
+« “d'Aubigny”. Une bien jolie apostrophe. Dans mon ancien métier, nous les faisions plus discrètes. »
 
 Le commis replie sa liste et s'éloigne. Derrière moi, un matelot étouffe un rire.

@@ -13,7 +13,7 @@ actions:
 
       Quand la côte n'est plus qu'un trait, je fais monter Vernier de la cale. Ballu lui ôte ses fers. Vernier se frotte les poignets, et me sourit.
 
-      > « La mer, capitaine. Vous êtes un homme de parole. C'est rare, par les temps qui courent. »
+      « La mer, capitaine. Vous êtes un homme de parole. C'est rare, par les temps qui courent. »
 
       {% endif %}
 
@@ -46,10 +46,10 @@ Vernier, je le remarque, connaît les répons mieux que personne.
 
 Du coin de l'œil, je vois Petit-Louis tirer la manche de Ballu et montrer la poupe du doigt.
 
-> « Elle pleure, la dame ? »
+« Elle pleure, la dame ? »
 
 Sur la statue de sainte Bénédicte, repeinte de frais, une longue traînée rouge descend de l'œil jusqu'au menton. Les hommes se signent. Un murmure court d'un bout à l'autre du tillac.
 
-> « C'est la pluie de cette nuit, dit frère Côme d'une voix forte. La pluie, et la peinture fraîche. Rien d'autre. »
+« C'est la pluie de cette nuit, dit frère Côme d'une voix forte. La pluie, et la peinture fraîche. Rien d'autre. »
 
 Je veux bien le croire. Personne ne l'essuie, pourtant.

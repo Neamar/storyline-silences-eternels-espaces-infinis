@@ -10,7 +10,7 @@ actions:
 
       En repassant sur le tillac, j'entends un matelot, dans l'ombre du grand mât :
 
-      > « Trois femmes à côté de la chambre du capitaine. Le voyage sera moins long pour certains. »
+      « Trois femmes à côté de la chambre du capitaine. Le voyage sera moins long pour certains. »
 
       Kerbrat le fait taire d'un regard. Mais la phrase, je le sais, aura fait le tour de l'entrepont avant l'aube.
 ---
@@ -19,7 +19,7 @@ Il est près de minuit quand une barque de plus se range le long du bord. On y a
 
 L'homme monte le premier. Maître Ambroise Lhuillier, notre chirurgien-barbier : la cinquantaine, un col propre, un visage qui a beaucoup lu et peu dormi. Il surveille attentivement la montée de son coffre. À l'intérieur, quelque chose tinte.
 
-> « Doucement, c'est la pharmacie. »
+« Doucement, c'est la pharmacie. »
 
 Les femmes suivent, aidées par Ballu, qui les soulève une à une comme des sacs de plume.
 
@@ -29,6 +29,6 @@ Jeanne Rivière ensuite, presque une enfant. Mariée par procuration à un homme
 
 Solange Ozanne enfin, veuve et remariée, qui enjambe le bastingage sans l'aide de personne. Elle jette un regard sur le pont, les hommes, les tonneaux mal arrimés.
 
-> « On nous a dit qu'il y avait un repris de justice à bord, capitaine. Montrez-le-moi, que je sache de qui me méfier. »
+« On nous a dit qu'il y avait un repris de justice à bord, capitaine. Montrez-le-moi, que je sache de qui me méfier. »
 
 Elle le dit en souriant. Je ne saurais pas dire si elle plaisante.
