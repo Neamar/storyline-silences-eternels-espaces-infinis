@@ -27,6 +27,7 @@ actions:
   "Un peu de lard le jeudi aussi, maître Goupil.":
     condition: g.cuisinier == "goupil"
     operations:
+      - sl.lard_jeudi = true
       - r.vivres -= 10
       - r.moral += 5
     text: |
