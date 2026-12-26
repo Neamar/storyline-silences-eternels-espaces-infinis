@@ -23,12 +23,12 @@ Les scènes des fils d'intrigue (`notes/come.md`, `notes/lhuillier.md`) s'écriv
 - **`01-belle_ile`.** Au large de Belle-Île, le capitaine ouvre le pli de Daubigny : la position du comptoir, ce qu'on attend de lui. Choix : révéler aux hommes la vraie destination (le Pérou, par le détroit) ou garder le mensonge des Antilles. Vernier s'en servira dans les deux cas : « il vous mène chez les Espagnols » ou « il vous ment ». Pose `sl.destination_revelee`.
 - **`02-mal_de_mer`** (seulement si `s.embarquement.repris_de_justice`). Les hommes du prévôt vomissent par-dessus bord ; Ballu sans pitié. Vernier, lui, n'est pas malade, et parle.
 - **`02-premiere_soupe`.** Le cuisinier se révèle : Piquet fait des merveilles et le vin baisse ; Goupil sert une bouillie que les hommes grognent d'avaler.
-- **`03-superstitions`.** Un marin porte une amulette païenne ; frère Côme veut la jeter par-dessus bord. Le capitaine tranche.
+- **`03-superstitions`.** Frère Côme veut jeter à la mer la coiffe de Le Guen, un vieux gabier né coiffé (« un homme né coiffé ne se noie pas »). Le capitaine tranche : la laisser, la jeter, ou la faire bénir. Le Guen sera l'homme à la mer de la rafale, dans `detroit`.
 - **`04-premier_dimanche`.** Côme ne dit pas la messe, sous prétexte du roulis (premier indice de son secret, voir `notes/come.md`). Vernier se fait remarquer : il propose de lire l'office lui-même, puisqu'il connaît les répons.
 
 ### 2. Le test d'autorité (10 jours, dans `jugement`)
 
-- **`05-vol_de_vin`** (seulement si `g.cuisinier == "piquet"`). Le vin des hommes disparaît ; Piquet fait un suspect tout trouvé.
+- **`05-vol_de_vin`** (seulement si `g.cuisinier == "piquet"`). Le vin des hommes disparaît ; Piquet fait un suspect tout trouvé. Si Kerbrat garde la clé du vin (`sl.vin_sous_cle`, posé par `premiere_soupe`), le vin disparaît quand même : ce n'est pas Piquet, et le soupçon retombe sur celui qui tient la clé, juste avant `kerbrat_carte`.
 - **`05-bagarre`** (seulement si `g.cuisinier == "goupil"`). La cuisine est infecte, les rations comptées : deux hommes se battent pour un biscuit.
 - **`05-jugement`.** Punir : fouet, cale, ou clémence (`g.humanite`, `r.moral`). Vernier défend le coupable, et mérite enfin son surnom.
 
@@ -86,4 +86,6 @@ Le capitaine reçoit à sa table Kerbrat, Lhuillier, frère Côme et les passag�
 
 - `sl.etape` : l'étape en cours, qui enchaîne les événements de l'arc.
 - `sl.destination_revelee` : le capitaine a dit aux hommes où l'on va vraiment. Sinon, ils le découvrent aux Canaries (`canaries`).
+- `sl.coiffe_jetee` : le capitaine a jeté à la mer la coiffe de Le Guen (`superstitions`). Lu par `detroit` à la rafale, où Le Guen tombe à la mer.
+- `sl.vin_sous_cle` : Kerbrat garde la clé du vin (`premiere_soupe`, avec Piquet). Lu par `vol_de_vin`.
 - `sl.chantage` : Vernier fait chanter Côme. Lu par `detroit` au gibet (`s.atlantique.chantage`).
