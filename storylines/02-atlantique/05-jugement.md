@@ -23,7 +23,7 @@ actions:
       - g.humanite -= 2
       - g.influence_vernier += 1
     text: |
-      On passe une corde sous la coque, d'un bord à l'autre. On y attache Hamon par les poignets et les chevilles, on le hisse au bout de la vergue, et on le lâche. Ses gémissements s'arrête net lorsqu'il disparaît sous l'eau.
+      On passe une corde sous la coque, d'un bord à l'autre. On y attache Hamon par les poignets et les chevilles, on le hisse au bout de la vergue, et on le lâche. Ses gémissements s'arrêtent net lorsqu'il disparaît sous l'eau.
 
       Il disparaît d'un côté. Les hommes halent. Le temps d'un _Pater_, puis d'un autre. Sur le pont, pas un mot, rien que le souffle des matelots qui tirent la corde. Hamon reparaît de l'autre bord, le dos ouvert par les coquillages de la coque. Il ne bouge plus.
 
@@ -54,9 +54,9 @@ actions:
 
       « Pas moi, capitaine. »
 
-      Alors Kerbrat le fait lui-même. Il plaque la main de Hamon contre le grand mât et la cloue avec le couteau qu'il porte à sa ceinture depuis la veille. Le cri couvre le vent. Frère Côme murmure le _Miserere_, pour lui, trop vite. Solange Ozanne a détourné les yeux ; Jeanne Rivière, elle, semble sidérée et n'y parvient pas.
+      Alors Kerbrat le fait lui-même. Il plaque la main de Hamon contre le grand mât et la cloue avec le couteau qu'il porte à sa ceinture depuis la veille. Le cri couvre le vent. Frère Côme murmure le _Miserere_, pour lui, trop vite. Solange Ozanne a détourné les yeux ; Jeanne Rivière, sidérée, n'y parvient pas.
 
-      Hamon reste ainsi sanglotant jusqu'au coucher du soleil, à genoux, le bras levé. À la nuit tombée, à l'écart de tous, Lhuillier retire la lame et rince la plaie.
+      Hamon reste ainsi, sanglotant, jusqu'au coucher du soleil, à genoux, le bras levé. À la nuit tombée, à l'écart de tous, Lhuillier retire la lame et rince la plaie.
 
       Je sais que dorénavant, plus personne ne tirera le couteau à bord. Mais à quel prix…
 ---
