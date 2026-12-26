@@ -66,6 +66,7 @@ Famine et soif sont des événements d'interruption (poids ≥ 100) **répétabl
 | Étape               | Durée | Choix et effets indicatifs                                                                           |
 | ------------------- | ----- | ---------------------------------------------------------------------------------------------------- |
 | Premiers jours      | 10    | pli : révéler la destination : moral −10, humanité +1, Vernier +1 ; mentir : humanité −1             |
+| Mal de mer (repris) | 0     | les faire travailler : moral +5, humanité −1, Vernier +1 ; les laisser : moral −5, humanité +1       |
 | Test d'autorité     | 10    | fouet : moral −5, humanité −, Vernier −1 ; cale : moral −10 ; clémence : moral +5, Vernier +2        |
 | Canaries (mensonge) | 0     | les hommes découvrent la route : moral −10 à −15, Vernier +1 à +2 selon la réponse                   |
 | Kerbrat             | 0     | —                                                                                                    |

@@ -1,0 +1,58 @@
+---
+trigger:
+  # Conditionnel : ne fait pas avancer sl.etape, premiere_soupe suit
+  condition: sl.etape == 2 AND s.embarquement.repris_de_justice
+  weight: 2
+actions:
+  "Ballu a raison. Qu'ils montent.":
+    operations:
+      - r.moral += 5
+      - g.humanite -= 1
+      - g.influence_vernier += 1
+    text: |
+      Ballu les hisse par le col jusqu'au tillac, un par un. Ils tirent sur les cordages entre deux vomissements, et les anciens rient de les voir faire. Le soir, plus personne ne grogne contre les doubles quarts.
+
+      Vernier est monté avec eux, sans qu'on le lui demande. Il se place à côté des plus faibles et tire pour deux. Quand Jacquot lâche le cordage et s'effondre, c'est Vernier qui le relève, avant que Ballu n'arrive.
+
+      Dans l'entrepont, à la nuit, c'est à lui qu'ils gardent leur part de vin.
+  "Laissez-les jusqu'à ce que la mer se calme. Maître Lhuillier verra ce qu'il peut faire.":
+    operations:
+      - r.moral -= 5
+      - g.humanite += 1
+    text: |
+      Lhuillier descend avec son coffre et en sort un flacon. Avant de servir quiconque, il y goûte, les yeux mi-clos.
+
+      « Il faut s'assurer qu'il n'a pas tourné. »
+
+      Puis il verse à chacun un doigt d'un liquide brun. L'entrepont sent bientôt l'eau-de-vie.
+
+      « Un remède ancien : il ne guérit rien, mais on s'en soucie moins. »
+
+      Sur le tillac, ceux qui doublent les quarts grognent :
+
+      « Le gibier de potence se soûle, et nous on manœuvre… »
+---
+
+Golfe de Gascogne.
+
+Depuis trois jours, la houle vient de l'ouest, longue et grise, et le navire roule bord sur bord.
+
+Les hommes du prévôt n'avaient jamais vu que la Loire, et encore à travers les barreaux de leur prison. Ils gisent dans l'entrepont, entre les hamacs, dans l'odeur aigre du vomi. Certains appellent leur mère. L'un d'eux a juré qu'il se jetterait à l'eau si ça ne s'arrêtait pas ; un matelot lui a répondu en ricanant que c'était le meilleur remède.
+
+Ballu descend l'échelle, un seau d'eau de mer à la main, et le vide sur les corps.
+
+« Debout ! C'est la houle qui fait les marins. Les cordages ne se tirent pas tout seuls. »
+
+Quelques-uns se lèvent, verts, et se raccrochent aux hamacs.
+
+Un seul se tient droit : Vernier. Il passe de hamac en hamac, une écuelle d'eau à la main, soulève une tête, essuie une bouche, et parle, toujours.
+
+« Mâche ce biscuit, Jacquot. Le ventre vide, c'est pire. »
+
+Je lui demande comment il fait.
+
+« Trois ans au pain du roi, capitaine. Après ça, plus rien ne me retourne l'estomac. »
+
+Kerbrat me rejoint au pied de l'échelle.
+
+« Quinze hommes de moins à la manœuvre. Les autres doublent leurs quarts. Ils grognent. »
