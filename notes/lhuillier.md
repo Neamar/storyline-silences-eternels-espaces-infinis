@@ -1,6 +1,6 @@
 # Lhuillier
 
-Arc d'intrigue : maître Ambroise Lhuillier, le chirurgien-barbier, sur tout le voyage. Voir sa fiche dans `notes/personnages.md`.
+Fil d'intrigue : maître Ambroise Lhuillier, le chirurgien-barbier, sur tout le voyage. Voir sa fiche dans `notes/personnages.md`. Ses scènes s'écrivent dans les chapitres (voir `AGENTS.md`).
 
 ## Première apparition
 
@@ -11,7 +11,7 @@ Il monte à bord au mouillage, dans la barque des passagères, et surveille son 
 Jeanne Rivière a le haut mal (l'épilepsie). Elle l'a caché : un mari épousé par procuration pourrait la répudier en l'apprenant. Les crises reviennent en mer ; Lhuillier la soigne au laudanum et garde son secret. Premier signe dès l'embarquement : en montant à bord, son regard se vide un instant au milieu d'une phrase (événement des passagères).
 
 - On le voit souvent entrer chez les passagères, et l'équipage jase.
-- Frère Côme y voit une possession et veut l'exorciser (voir `come`) ; l'équipage, un présage : une femme prise de convulsions sur un navire maudit, de préférence une nuit de signe, comme le feu Saint-Elme. Le capitaine arbitre. **Jamais tranché** : maladie ou démon, le texte ne le dit pas.
+- Frère Côme y voit une possession et veut l'exorciser (voir `notes/come.md`) ; l'équipage, un présage : une femme prise de convulsions sur un navire maudit, de préférence une nuit de signe, comme le feu Saint-Elme. Le capitaine arbitre. **Jamais tranché** : maladie ou démon, le texte ne le dit pas.
 - À force de fréquenter les passagères, Lhuillier devine la liaison de Solange avec Vernier. Il peut se taire ou s'en servir.
 
 ## L'alcool
@@ -34,4 +34,4 @@ Le frère de Lhuillier faisait partie de l'équipage abandonné lors du naufrage
 
 ## Drapeaux
 
-État en `sl.` ; aucun drapeau `g.` prévu.
+État en `sl.` dans le chapitre où il naît, lu par les suivants en `s.<chapitre>.` ; aucun drapeau `g.` prévu.

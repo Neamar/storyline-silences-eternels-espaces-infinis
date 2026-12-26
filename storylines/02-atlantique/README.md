@@ -6,19 +6,70 @@ Deuxième arc : de la sortie du port à l'approche des côtes patagonnes. Prise 
 
 Thibaut Vernier, « l'Avocat » (voir `notes/personnages.md`), est présent dans la plupart des étapes. Il monte peu à peu les hommes contre le capitaine en distillant ce qu'il sait (ou croit savoir) du naufrage passé. L'arc ne règle pas son sort : il reste l'antagoniste de tout le voyage aller, jusqu'à la fin de `cote_espagnole`.
 
+## Structure
+
+Un fichier par événement, numéroté dans l'ordre de lecture, enchaînés par `sl.etape` comme dans `embarquement` : chaque événement toujours affiché se déclenche sur `sl.etape == N` et passe l'étape à N+1.
+
+Un événement **conditionnel** (`mal_de_mer`, `vol_de_vin`, `bagarre`, `derapage`) porte le numéro de l'événement qu'il précède : même étape, plus sa propre condition, `weight: 2`, et il **ne touche pas à `sl.etape`**. Affiché une seule fois, il laisse ensuite la place à l'événement normal de l'étape.
+
+Chaque étape consomme ses jours de vivres et d'eau (voir `notes/equilibrage.md`) dans l'`on_display` de son premier événement toujours affiché, indiqué ci-dessous.
+
+Les scènes des fils d'intrigue (`notes/come.md`, `notes/lhuillier.md`) s'écrivent ici, à l'étape indiquée par leur note.
+
 ## Étapes
 
-1.  **Les premiers jours.** Au large de Belle-Île, le capitaine ouvre le pli de Daubigny (la position du comptoir, ce qu'on attend de lui). Mal de mer chez les repris de justice (s'ils sont à bord : `s.embarquement.repris_de_justice`), le cuisinier choisi se révèle, frère Côme contre les superstitions des marins. Premier dimanche : il ne dit pas la messe, sous prétexte du roulis (premier indice de son secret, voir `come`). Vernier se fait remarquer.
-2.  **Le test d'autorité.** Une bagarre ou un vol de vin. Punir : fouet, cale, ou clémence (`g.humanite`, `r.moral`). Vernier défend le coupable.
-    **Le dîner des officiers** (après le test d'autorité, avant le Pot-au-Noir). Le capitaine reçoit à sa table Kerbrat, Lhuillier, frère Côme et les passagères. On y apprend ce qu'elles savent du comptoir (ce que leurs maris leur ont écrit) et la vie de ces hommes. Jeanne demande à Marguerite de lire un passage d'une lettre de son mari : un détail cloche (fait faux, tournure étrangère), et Marguerite se trouble. Graine du secret des lettres (voir `notes/personnages.md`), révélé au comptoir. Au bénédicité, Lhuillier relève une erreur de latin de frère Côme, qui rougit ; le lecteur peut le remarquer, ou non. Le vin aidant, le capitaine livre **forcément** un secret, au choix du lecteur parmi trois (`g.secret_diner`) : - `"naufrage"` : une part du naufrage (« je n'ai pas pu revenir les chercher »). Vernier en fera : « il les a laissés crever, et il recommencera » ; - `"comptoir"` : la nature illégale du comptoir, que les passagères ignorent. Vernier en fera : « on vous mène pendre chez les Espagnols » ; - `"daubigny"` : sa peur pour sa femme et la pression de Daubigny. Vernier en fera : « il nous sacrifiera pour plaire à son beau-père ».
+### 1. Les premiers jours (10 jours, dans `belle_ile`)
 
-        Vernier n'est pas à table, et pourtant il reprendra ce secret plus tard, devant le capitaine ou devant les hommes : il l'a appris de sa maîtresse (voir les secrets dans `notes/personnages.md`). Le lecteur peut faire le lien, ou non. Pose `g.secret_diner`.
+- **`01-belle_ile`.** Au large de Belle-Île, le capitaine ouvre le pli de Daubigny : la position du comptoir, ce qu'on attend de lui. Choix : révéler aux hommes la vraie destination (le Pérou, par le détroit) ou garder le mensonge des Antilles. Vernier s'en servira dans les deux cas : « il vous mène chez les Espagnols » ou « il vous ment ». Pose `sl.destination_revelee`.
+- **`02-mal_de_mer`** (seulement si `s.embarquement.repris_de_justice`). Les hommes du prévôt vomissent par-dessus bord ; Ballu sans pitié. Vernier, lui, n'est pas malade, et parle.
+- **`02-premiere_soupe`.** Le cuisinier se révèle : Piquet fait des merveilles et le vin baisse ; Goupil sert une bouillie que les hommes grognent d'avaler.
+- **`03-superstitions`.** Un marin porte une amulette païenne ; frère Côme veut la jeter par-dessus bord. Le capitaine tranche.
+- **`04-premier_dimanche`.** Côme ne dit pas la messe, sous prétexte du roulis (premier indice de son secret, voir `notes/come.md`). Vernier se fait remarquer : il propose de lire l'office lui-même, puisqu'il connaît les répons.
 
-3.  **Le Pot-au-Noir.** Plus de vent pendant des jours, l'eau croupit, les nerfs lâchent : première vraie crise de ressources. Vernier propose de rationner les passagères. **Vernier ressort ici le secret du dîner** (`g.secret_diner`), quand la soif rend les hommes réceptifs : son premier vrai coup, gros gain d'influence si le capitaine répond mal.
-4.  **Le passage de la Ligne.** Fête et baptême des novices : soulage le moral, mais dérape facilement (beuverie, passagères à bord). Vernier gagne les hommes. Dans le désordre de la fête, Vernier met la main sur les lettres d'ordination de frère Côme et reconnaît la main d'un faussaire. Il n'en dit rien : il en fera un levier (voir `come`).
-    **Kerbrat** (entre deux étapes, de préférence avant le Pot-au-Noir). Le capitaine surprend Kerbrat à parler espagnol, ou trouve dans ses affaires un chapelet ou une lettre en espagnol. Interrogé, il avoue avoir servi sur un navire espagnol (prisonnier ? déserteur ?) et y avoir passé le détroit. Il reste évasif sur le reste. But : semer le doute sur sa loyauté (il fait partie des suspects pour l'agent de Daubigny) et préparer le choix du labyrinthe dans `detroit`. Le traiter en suspect (le mettre aux fers, l'écarter du commandement) dresse Ballu contre le capitaine, qui lui doit la vie. Pose `g.kerbrat_espagnol`.
-5.  **Une voile au loin.** Pirate, espagnol, ou navire fantôme ? Fuir, approcher, se cacher. Premier présage fort. Vernier pousse à l'abordage.
-6.  **L'approche des côtes patagonnes.** Le froid, une aiguade risquée. Passe `g.chapitre` à `"detroit"`.
+### 2. Le test d'autorité (10 jours, dans `jugement`)
+
+- **`05-vol_de_vin`** (seulement si `g.cuisinier == "piquet"`). Le vin des hommes disparaît ; Piquet fait un suspect tout trouvé.
+- **`05-bagarre`** (seulement si `g.cuisinier == "goupil"`). La cuisine est infecte, les rations comptées : deux hommes se battent pour un biscuit.
+- **`05-jugement`.** Punir : fouet, cale, ou clémence (`g.humanite`, `r.moral`). Vernier défend le coupable, et mérite enfin son surnom.
+
+### Le dîner des officiers (0 jour)
+
+Le capitaine reçoit à sa table Kerbrat, Lhuillier, frère Côme et les passagères. On y apprend ce qu'elles savent du comptoir (ce que leurs maris leur ont écrit) et la vie de ces hommes.
+
+- **`06-diner_benedicite`.** L'arrivée à table, les questions de Jeanne. Au bénédicité, Lhuillier relève une erreur de latin de frère Côme, qui rougit ; le lecteur peut le remarquer, ou non.
+- **`07-diner_lettre`.** Jeanne demande à Marguerite de lire un passage d'une lettre de son mari : un détail cloche (fait faux, tournure étrangère), et Marguerite se trouble. Graine du secret des lettres (voir `notes/personnages.md`), révélé au comptoir.
+- **`08-diner_secret`.** Le vin aidant, le capitaine livre **forcément** un secret, au choix du lecteur parmi trois (`g.secret_diner`) :
+  - `"naufrage"` : une part du naufrage (« je n'ai pas pu revenir les chercher »). Vernier en fera : « il les a laissés crever, et il recommencera » ;
+  - `"comptoir"` : la nature illégale du comptoir, que les passagères ignorent. Vernier en fera : « on vous mène pendre chez les Espagnols » ;
+  - `"daubigny"` : sa peur pour sa femme et la pression de Daubigny. Vernier en fera : « il nous sacrifiera pour plaire à son beau-père ».
+
+  Vernier n'est pas à table, et pourtant il reprendra ce secret plus tard : il l'a appris de sa maîtresse (voir les secrets dans `notes/personnages.md`). Le lecteur peut faire le lien, ou non.
+
+### Kerbrat (0 jour)
+
+- **`09-kerbrat_carte`.** Petit-Louis apporte au capitaine un papier « tombé du coffre du second » : un routier espagnol du détroit, dessiné à la main, annoté en castillan (sondes, noms des chenaux). Anodin sur le moment ; le lecteur qui apprendra que Petit-Louis est l'agent de Daubigny comprendra qu'il fouillait les coffres. Interrogé, Kerbrat avoue avoir servi sur un navire espagnol (prisonnier ? déserteur ?) et y avoir passé le détroit ; il reste évasif sur le reste. But : semer le doute sur sa loyauté (il fait partie des suspects pour l'agent de Daubigny) et préparer le labyrinthe dans `detroit`. Le traiter en suspect (le mettre aux fers, l'écarter du commandement) dresse Ballu contre le capitaine, qui lui doit la vie. Pose `g.kerbrat_espagnol`.
+
+### 3. Le Pot-au-Noir (20 jours, dans `calme_plat`)
+
+- **`10-calme_plat`.** Plus de vent pendant des jours, la chaleur, les nerfs qui lâchent : première vraie crise de ressources. Rationner. Vernier propose de rationner les passagères.
+- **`11-eau_croupie`.** Le tonnelier ouvre un tonneau gâté.
+- **`12-vernier_parle`.** **Vernier ressort le secret du dîner** (`g.secret_diner`), quand la soif rend les hommes réceptifs : son premier vrai coup, gros gain d'influence si le capitaine répond mal.
+- **`13-grain`.** La pluie, enfin : de l'eau recueillie dans les voiles, et le vent revient.
+
+### 4. Le passage de la Ligne (10 jours, dans `ligne`)
+
+- **`14-ligne`.** Fête et baptême des novices : l'autoriser soulage le moral, l'interdire profite à Vernier.
+- **`15-derapage`** (seulement si la fête a lieu). Beuverie, passagères à bord. Vernier gagne les hommes. Dans le désordre, il met la main sur les lettres d'ordination de frère Côme et reconnaît la main d'un faussaire (si la fête est interdite, il les trouve dans `ligne`).
+- **`15-chantage`.** Vernier fait chanter Côme plutôt que de le dénoncer (voir `notes/come.md`).
+
+### 5. Une voile au loin (15 jours, dans `voile`)
+
+- **`16-voile`.** Pirate, espagnol, ou navire fantôme ? Fuir, approcher, se cacher. Premier présage fort. Vernier pousse à l'abordage. Les issues sans nouveau choix tiennent dans le `text` de l'action ; un événement de plus pour celles qui en offrent (le combat), à définir.
+
+### 6. L'approche des côtes patagonnes (20 jours, dans `froid`)
+
+- **`17-froid`.** Le froid, la coque fatiguée : caréner ou non.
+- **`18-aiguade`.** Une aiguade risquée. Passe `g.chapitre` à `"detroit"`.
 
 ## Drapeaux `g.` posés
 
@@ -26,3 +77,9 @@ Thibaut Vernier, « l'Avocat » (voir `notes/personnages.md`), est présent dans
 - `g.secret_diner` : le secret livré au dîner (`"naufrage"`, `"comptoir"` ou `"daubigny"`), repris plus tard par Vernier.
 - `g.kerbrat_espagnol` : le capitaine sait que Kerbrat a servi les Espagnols et passé le détroit.
 - `g.influence_vernier` : compteur caché, initialisé à l'embarquement. Monte quand le capitaine paraît faible, injuste ou échoue ; baisse quand il tient tête à Vernier avec justesse. Lu dans tout le voyage aller ; décide du sort de Vernier à la fin de `cote_espagnole`.
+
+## Drapeaux `sl.`
+
+- `sl.etape` : l'étape en cours, qui enchaîne les événements de l'arc.
+- `sl.destination_revelee` : le capitaine a dit aux hommes où l'on va vraiment.
+- `sl.chantage` : Vernier fait chanter Côme. Lu par `detroit` au gibet (`s.atlantique.chantage`).

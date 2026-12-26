@@ -93,6 +93,7 @@ La sortie dépasse la limite de l'outil : seul un aperçu s'affiche, et le reste
 - `notes/monde.md` : la magie, le voyage, le comptoir.
 - `notes/style.md` : narration, ton, voix des personnages, format des événements. **À relire avant d'écrire.**
 - `notes/equilibrage.md` : durée des étapes, variations de ressources par choix, défaites. **À suivre pour tout chiffre.**
+- `notes/come.md`, `notes/lhuillier.md` : les fils d'intrigue qui traversent les chapitres (voir plus bas).
 - `storylines/<arc>/README.md` : le détail de chaque arc (étapes, personnages propres, drapeaux, points ouverts).
 
 **Tant que les sections ci-dessous et les README des arcs sont incomplets, n'écrivez aucun événement.** Interrogez d'abord l'auteur pour les remplir, une ou deux questions à la fois, en proposant des réponses quand il hésite. Notez les réponses ici ou dans `notes/`.
@@ -126,7 +127,7 @@ Variable cachée : **`g.influence_vernier`**, l'emprise de Vernier sur l'équipa
 
 Une ligne par storyline : de quoi elle parle, quand elle commence, quels drapeaux `g.` elle pose.
 
-Arcs principaux, enchaînés par `g.chapitre`, qui vaut le nom de l'arc en cours (`"embarquement"`, `"atlantique"`, `"detroit"`, `"cote_espagnole"`, `"comptoir"`, `"retour"`). Le premier événement de `embarquement` le pose à `"embarquement"` ; le dernier événement de chaque arc le passe à l'arc suivant. Un arc secondaire limité à une partie du voyage teste `g.chapitre == "atlantique"`. Les drapeaux `g.` restent réservés aux faits auxquels d'autres arcs réagissent (`g.or_charge`, `g.kerbrat_espagnol`…).
+Arcs principaux, enchaînés par `g.chapitre`, qui vaut le nom de l'arc en cours (`"embarquement"`, `"atlantique"`, `"detroit"`, `"cote_espagnole"`, `"comptoir"`, `"retour"`). Le premier événement de `embarquement` le pose à `"embarquement"` ; le dernier événement de chaque arc le passe à l'arc suivant. Les drapeaux `g.` restent réservés aux faits auxquels d'autres arcs réagissent (`g.or_charge`, `g.kerbrat_espagnol`…).
 
 - `embarquement` : choix du cuisinier, de l'artificier, des vivres, du nombre d'hommes. Commence l'histoire. Pose `g.cuisinier`, `g.artificier` ; initialise `g.chapitre`, `g.humanite` et `g.influence_vernier`.
 - `atlantique` : prise en main du navire, premières tensions, montée de Vernier. Pose `g.kerbrat_espagnol`, `g.secret_diner`.
@@ -138,14 +139,14 @@ Arcs principaux, enchaînés par `g.chapitre`, qui vaut le nom de l'arc en cours
 
 Fins prévues : l'équipage se mutine et le capitaine est tué ; le navire est détruit, équipage et capitaine meurent ; le navire dérive faute d'hommes (navire fantôme) ; l'équipage et le capitaine deviennent pirates ; le navire rentre en France sans rien, après une attaque ; le navire rentre en France, cales chargées.
 
-Arcs d'intrigue : chacun suit un personnage ou un fil à travers plusieurs chapitres. **Règle** : ce qui fait avancer le voyage (étapes obligatoires, consommation de ressources, passage de `g.chapitre`) reste dans le chapitre, qui peut adapter son texte à une intrigue (`{% if s.come.chantage %}`) ; les scènes propres à un personnage vont dans son arc, déclenchées par le chapitre et l'étape. Une scène qui appartient aux deux va dans l'arc si elle peut ne pas se produire. Le README de l'arc décrit tout le fil, y compris les scènes écrites dans les chapitres. Un état propre à l'intrigue reste en `sl.`, lu par les chapitres en `s.<arc>.` ; pas besoin de `g.`. On écrit d'abord le fil principal, jouable de bout en bout ; les intrigues s'y greffent ensuite.
+Fils d'intrigue : chacun suit un personnage ou un fil à travers plusieurs chapitres. **Ils n'ont pas de storyline propre** : leurs scènes s'écrivent dans les chapitres, déclenchées par l'étape (`sl.etape`), et par une condition si elles peuvent ne pas se produire (`g.artificier == "vargas"`). Leur état reste en `sl.` dans le chapitre où il naît, lu par les chapitres suivants en `s.<chapitre>.` (`s.atlantique.chantage`) ; pas besoin de `g.`. Chaque fil est décrit de bout en bout dans `notes/<fil>.md`, qui dit dans quel chapitre et à quelle étape s'écrit chaque scène. On écrit d'abord le fil principal, jouable de bout en bout ; les intrigues s'y greffent ensuite.
 
 Les petits événements du quotidien (rats, tonneaux croupis, pluie, pêche, bagarre, maladie, frasques du cuisinier) sont uniques et s'écrivent **dans les chapitres**, intercalés entre les étapes par leur condition et leur `weight`. Seules la famine et la soif sont répétables (voir `notes/equilibrage.md`).
 
-- `come` : le secret de frère Côme (pas ordonné), le chantage de Vernier, l'extrême-onction.
-- `lhuillier` : le chirurgien, Jeanne et son haut mal, son alcool, et son frère mort lors du naufrage passé, jusqu'à la confrontation.
+- `notes/come.md` : le secret de frère Côme (pas ordonné), le chantage de Vernier, l'extrême-onction.
+- `notes/lhuillier.md` : le chirurgien, Jeanne et son haut mal, son alcool, et son frère mort lors du naufrage passé, jusqu'à la confrontation.
 
-Arcs secondaires envisagés, pas encore détaillés :
+Fils envisagés, pas encore détaillés :
 
 - `naufrage_passe` : souvenirs et remords du capitaine, murmures de l'équipage, l'équipage disparu.
 - `presages` : la magie ambiguë (sirène, feu Saint-Elme, talisman de frère Côme…).
