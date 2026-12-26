@@ -10,7 +10,7 @@ Thibaut Vernier, « l'Avocat » (voir `notes/personnages.md`), est présent dans
 
 Un fichier par événement, numéroté dans l'ordre de lecture, enchaînés par `sl.etape` comme dans `embarquement` : chaque événement toujours affiché se déclenche sur `sl.etape == N` et passe l'étape à N+1.
 
-Un événement **conditionnel** (`mal_de_mer`, `vol_de_vin`, `bagarre`, `derapage`) porte le numéro de l'événement qu'il précède : même étape, plus sa propre condition, `weight: 2`, et il **ne touche pas à `sl.etape`**. Affiché une seule fois, il laisse ensuite la place à l'événement normal de l'étape.
+Un événement **conditionnel** (`mal_de_mer`, `vol_de_vin`, `bagarre`, `canaries`, `derapage`) porte le numéro de l'événement qu'il précède : même étape, plus sa propre condition, `weight: 2`, et il **ne touche pas à `sl.etape`**. Affiché une seule fois, il laisse ensuite la place à l'événement normal de l'étape.
 
 Chaque étape consomme ses jours de vivres et d'eau (voir `notes/equilibrage.md`) dans l'`on_display` de son premier événement toujours affiché, indiqué ci-dessous.
 
@@ -31,6 +31,10 @@ Les scènes des fils d'intrigue (`notes/come.md`, `notes/lhuillier.md`) s'écriv
 - **`05-vol_de_vin`** (seulement si `g.cuisinier == "piquet"`). Le vin des hommes disparaît ; Piquet fait un suspect tout trouvé.
 - **`05-bagarre`** (seulement si `g.cuisinier == "goupil"`). La cuisine est infecte, les rations comptées : deux hommes se battent pour un biscuit.
 - **`05-jugement`.** Punir : fouet, cale, ou clémence (`g.humanite`, `r.moral`). Vernier défend le coupable, et mérite enfin son surnom.
+
+### Les Canaries (0 jour, seulement si le capitaine a menti)
+
+- **`06-canaries`** (seulement si `NOT sl.destination_revelee`). Jusqu'aux Canaries, la route des Antilles et celle du détroit sont les mêmes ; là, les navires des Antilles tournent vers l'ouest avec les vents. La _Sainte Bénédicte_ continue vers le sud, et les hommes comprennent. Vernier, qui savait, porte son coup : « il vous ment, et il vous mentira encore ». Gros coût en moral et en influence de Vernier, selon la réponse du capitaine. Les passagères, qui savent où sont leurs maris, ont pu parler avant.
 
 ### Le dîner des officiers (0 jour)
 
@@ -81,5 +85,5 @@ Le capitaine reçoit à sa table Kerbrat, Lhuillier, frère Côme et les passag�
 ## Drapeaux `sl.`
 
 - `sl.etape` : l'étape en cours, qui enchaîne les événements de l'arc.
-- `sl.destination_revelee` : le capitaine a dit aux hommes où l'on va vraiment.
+- `sl.destination_revelee` : le capitaine a dit aux hommes où l'on va vraiment. Sinon, ils le découvrent aux Canaries (`canaries`).
 - `sl.chantage` : Vernier fait chanter Côme. Lu par `detroit` au gibet (`s.atlantique.chantage`).
