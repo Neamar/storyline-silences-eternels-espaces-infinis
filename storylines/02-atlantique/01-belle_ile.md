@@ -65,7 +65,7 @@ Le paraphe occupe à lui seul le tiers de la page.
 
 {% endif %}
 
-Je fais appeler Kerbrat. Il lit la lettre debout, puis se penche sur la carte. Il ne cherche pas l'endroit : son doigt s'y pose tout de suite, et ses yeux sont hantés.
+Je fais appeler Kerbrat. Il lit la lettre debout, puis se penche sur la carte. Il ne cherche pas l'endroit : son doigt s'y pose tout de suite, et ses yeux voient au-delà de la carte.
 
 « Le détroit. »
 

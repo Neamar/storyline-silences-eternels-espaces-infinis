@@ -8,13 +8,17 @@ actions:
     operations:
       - r.moral += 5
       - g.humanite -= 1
-      - g.influence_vernier += 1
+      - g.influence_vernier -= 1
     text: |
-      Ballu les hisse par le col jusqu'au tillac, un par un. Ils tirent sur les cordages entre deux vomissements, et les anciens rient de les voir faire. Le soir, plus personne ne grogne contre les doubles quarts.
+      Ballu les hisse par le col jusqu'au tillac, un par un. Ils tirent sur les cordages entre deux vomissements, et les anciens rient de les voir faire. Au coucher du soleil, plus personne ne grogne contre les doubles quarts.
 
-      Vernier est monté avec eux, sans qu'on le lui demande. Il se place à côté des plus faibles et tire pour deux. Quand Jacquot lâche le cordage et s'effondre, c'est Vernier qui le relève, avant que Ballu n'arrive.
+      Vernier est monté avec eux, sans qu'on le lui demande. Il se place à côté des plus faibles et tire pour deux. Quand Jacquot lâche le cordage et s'effondre, Vernier se penche pour le relever. Ballu lui saisit le poignet.
 
-      Dans l'entrepont, à la nuit, c'est à lui qu'ils gardent leur part de vin.
+      « Laisse-le, l'Avocat. Il se relèvera tout seul. Celui qui tire pour deux, c'est celui qui veut qu'on lui doive quelque chose. »
+
+      Jacquot se relève, seul, et reprend son cordage. Les anciens l'applaudissent. Vernier sourit, s'incline, et retourne à sa place. Pour une fois, personne ne rit avec lui.
+
+      Dans l'entrepont, à la nuit, Jacquot raconte à qui veut l'entendre qu'il a tenu son quart. Il ne parle pas de Vernier.
   "Laissez-les jusqu'à ce que la mer se calme. Maître Lhuillier verra ce qu'il peut faire.":
     operations:
       - r.moral -= 5

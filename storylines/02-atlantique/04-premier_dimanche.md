@@ -4,15 +4,17 @@ trigger:
 on_display:
   - sl.etape = 5
 actions:
-  "Comme vous voudrez, mon frère. Nous prierons sans messe.":
+  "Merci, Vernier. Frère Côme suffira.":
     operations:
       - r.moral -= 5
+      - g.influence_vernier -= 1
     text: |
-      Frère Côme récite le _Pater_ et l'_Ave_, d'une voix forte, sans quitter des yeux son bréviaire. Les hommes répondent, de plus en plus bas.
+      Vernier s'incline, recule d'un pas, et se tait.
+      Frère Côme me jette un regard où il y a plus que de la reconnaissance. Il lit lui-même l'épître et l'évangile du jour, puis récite le _Pater_ et l'_Ave_, d'une voix forte, sans quitter des yeux son bréviaire. Les hommes répondent, de plus en plus bas.
 
       En se dispersant, l'un d'eux grommelle :
 
-      « Un navire maudit, et pas de messe. Pourquoi Dieu voudra-t-il nous protéger ? »
+      « Un navire maudit, et pas de messe. Pourquoi Dieu voudrait-il nous protéger ? »
   "La mer est calme, mon frère.":
     operations:
       - r.moral -= 5
@@ -23,7 +25,7 @@ actions:
 
       Il récite le _Pater_ et l'_Ave_ à la place, très vite. Les hommes répondent sans conviction.
 
-      Le soir, Petit-Louis me raconte, tout fier, qu'il a aidé frère Côme à porter ses affaires au départ. La boîte des hosties, il s'en souvient bien : il l'a rangée dans sa cabine, pas dans la cale.
+      En m'apportant mon souper, Petit-Louis me raconte, tout fier, qu'il a aidé frère Côme à porter ses affaires au départ. La boîte des hosties, il s'en souvient bien : il l'a rangée dans sa cabine, pas dans la cale.
   "Lisez donc, Vernier.":
     operations:
       - r.moral += 5
@@ -46,9 +48,9 @@ actions:
       « Non, mon frère, répond Vernier. Mais c'était celle qui convenait. »
 ---
 
-Premier dimanche en mer. Nous longeons au large les côtes de la Galice, invisibles sous l'horizon. La mer est grise, calme ; à peine un clapot contre la coque.
+Premier dimanche en mer. Nous passons au large des côtes de la Galice, invisibles sous l'horizon. La mer est grise, calme ; à peine un clapot contre la coque.
 
-Petit-Louis sonne la cloche. Les hommes se rassemblent sur le tillac en chemise propre, peignés à l'eau de mer. Les passagères sortent de leurs cabines pour la première fois depuis l'estuaire : Marguerite Lestang, très droite, son paquet de lettres serré contre elle ; Jeanne Rivière, pâle, accrochée au bras de Solange Ozanne.
+Petit-Louis sonne la cloche. Les hommes se rassemblent sur le tillac en chemise propre, peignés à l'eau de mer. Les passagères sortent de leurs cabines pour la première fois depuis l'estuaire : Marguerite Lestang, très droite, son paquet de lettres serré contre elle ; Jeanne Rivière, pâle, accrochée au bras de Solange Ozanne. Lhuillier, lui, n'est pas monté.
 
 On a dressé une table au pied du grand mât, avec un drap blanc. Frère Côme s'en approche, sans aube, sans étole. Il ne regarde pas la table.
 

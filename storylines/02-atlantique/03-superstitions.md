@@ -12,7 +12,7 @@ actions:
 
       Frère Côme me regarde longtemps, les lèvres serrées, puis s'éloigne vers la proue. Je l'entends prier, plus fort qu'il n'est nécessaire.
 
-      Ce soir-là, je remarque que les hommes touchent leur médaille quand je passe près d'eux.
+      Les jours suivants, je remarque que les hommes touchent leur médaille quand je passe près d'eux.
   "[Jeter la coiffe par-dessus bord]":
     operations:
       - r.moral -= 10
@@ -23,7 +23,7 @@ actions:
 
       Le Guen ne dit rien. Il reste longtemps au bastingage, à regarder l'endroit où il a coulé.
 
-      Le soir, à la cloche, aucun gabier ne veut prendre son quart dans la mâture avec lui.
+      À la relève, aucun gabier ne veut prendre son quart dans la mâture avec lui.
   "Bénissez-la, mon frère, et qu'on n'en parle plus.":
     operations:
       - r.moral += 3

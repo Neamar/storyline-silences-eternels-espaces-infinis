@@ -34,7 +34,7 @@ Les scènes des fils d'intrigue (`notes/come.md`, `notes/lhuillier.md`) s'écriv
 
 ### Les Canaries (0 jour, seulement si le capitaine a menti)
 
-- **`06-canaries`** (seulement si `NOT sl.destination_revelee`). Jusqu'aux Canaries, la route des Antilles et celle du détroit sont les mêmes ; là, les navires des Antilles tournent vers l'ouest avec les vents. La _Sainte Bénédicte_ continue vers le sud, et les hommes comprennent. Vernier, qui savait, porte son coup : « il vous ment, et il vous mentira encore ». Gros coût en moral et en influence de Vernier, selon la réponse du capitaine. Les passagères, qui savent où sont leurs maris, ont pu parler avant.
+- **`06-canaries`** (seulement si `NOT sl.destination_revelee`). Jusqu'aux Canaries, la route des Antilles et celle du détroit sont les mêmes ; là, les navires des Antilles tournent vers l'ouest avec les vents. La _Sainte Bénédicte_ continue vers le sud, et les hommes comprennent. Vernier, qui savait, porte son coup : « il vous ment, et il vous mentira encore ». Gros coût en moral et en influence de Vernier, selon la réponse du capitaine. Les passagères, qui savent où sont leurs maris, ont pu parler avant. Si Goupil est à bord, il a fait ses comptes pour les Antilles (`premiere_soupe`) : il doit réduire les rations sur-le-champ, et les hommes en veulent d'autant plus au capitaine.
 
 ### Le dîner des officiers (0 jour)
 
