@@ -89,4 +89,5 @@ Le capitaine reçoit à sa table Kerbrat, Lhuillier, frère Côme et les passag�
 - `sl.coiffe_jetee` : le capitaine a jeté à la mer la coiffe de Le Guen (`superstitions`). Lu par `detroit` à la rafale, où Le Guen tombe à la mer.
 - `sl.vin_sous_cle` : Kerbrat garde la clé du vin (`premiere_soupe`, avec Piquet). Lu par `vol_de_vin`.
 - `sl.lard_jeudi` : le capitaine a accordé du lard le jeudi (`premiere_soupe`, avec Goupil). Lu par `bagarre`.
+- `sl.punition_hamon` : la punition choisie au `jugement` : `"fouet"`, `"cale"`, `"clemence"` ou `"main"` (main clouée au mât, avec Goupil seulement). Pas encore lu.
 - `sl.chantage` : Vernier fait chanter Côme. Lu par `detroit` au gibet (`s.atlantique.chantage`).

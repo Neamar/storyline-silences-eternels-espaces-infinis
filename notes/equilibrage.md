@@ -70,7 +70,7 @@ Famine et soif sont des événements d'interruption (poids ≥ 100) **répétabl
 | Première soupe      | 0     | Piquet : clé du vin : moral −5 ; trinquer : moral +5, vivres −5 · Goupil : lard : moral +5, vivres −10 ; ses comptes : moral −5 |
 | Superstitions       | 0     | laisser la coiffe : moral +5 ; la jeter : moral −10, Vernier +1 ; la faire bénir : moral +3           |
 | Premier dimanche    | 0     | prier sans messe : moral −5, Vernier −1 ; insister : moral −5 (second prétexte) ; Vernier lit : moral +5, Vernier +1 |
-| Test d'autorité     | 10    | fouet : moral −5, humanité −, Vernier −1 ; cale : moral −10 ; clémence : moral +5, Vernier +2        |
+| Test d'autorité     | 10    | fouet : moral −5, humanité −1, Vernier −1 ; cale : moral −10, humanité −2, Vernier +1 ; clémence : moral +5, humanité +1, Vernier +2 · Goupil : main clouée au mât : moral −15, humanité −3, Vernier +1 |
 | Canaries (mensonge) | 0     | les hommes découvrent la route : moral −10 à −15, Vernier +1 à +2 selon la réponse                   |
 | Kerbrat             | 0     | —                                                                                                    |
 | Dîner des officiers | 0     | moral des officiers, pas de l'équipage ; Vernier +1 quand il ressort le secret                       |
