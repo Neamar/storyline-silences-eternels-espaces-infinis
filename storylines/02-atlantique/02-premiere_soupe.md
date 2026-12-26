@@ -51,6 +51,8 @@ actions:
 
 La houle est tombée avec le vent du nord. Pour la première fois depuis Paimbœuf, le foyer de briques est allumé, et les hommes mangent chaud. Je descends au gaillard d'avant goûter ce que mange mon équipage.
 
+Dans un coin, Petit-Louis fait courir une fève sous trois gobelets d'étain, si vite que les matelots perdent leur biscuit à chaque coup. Ballu, qui vient de perdre le sien, rit plus fort que les autres. Frère Côme fronce les sourcils.
+
 {% if g.cuisinier == "piquet" %}
 
 On sent la soupe de Piquet depuis la dunette : ail, lard fumé, un fond de vin. Les hommes font la queue devant le foyer, l'écuelle tendue, et Piquet sert en parlant fort.

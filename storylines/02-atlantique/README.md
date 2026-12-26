@@ -28,7 +28,7 @@ Les scènes des fils d'intrigue (`notes/come.md`, `notes/lhuillier.md`) s'écriv
 
 ### 2. Le test d'autorité (10 jours, dans `jugement`)
 
-- **`05-vol_de_vin`** (seulement si `g.cuisinier == "piquet"`). Le vin des hommes disparaît ; Piquet fait un suspect tout trouvé. Si Kerbrat garde la clé du vin (`sl.vin_sous_cle`, posé par `premiere_soupe`), le vin disparaît quand même : ce n'est pas Piquet, et le soupçon retombe sur celui qui tient la clé, juste avant `kerbrat_carte`.
+- **`05-vol_de_vin`** (seulement si `g.cuisinier == "piquet"`). Le vin des hommes disparaît ; Piquet fait un suspect tout trouvé. Si Kerbrat garde la clé du vin (`sl.vin_sous_cle`, posé par `premiere_soupe`), le vin disparaît quand même : ce n'est pas Piquet, et le soupçon retombe sur celui qui tient la clé, juste avant `kerbrat_carte`. Jamais dit : c'est Petit-Louis, dans tous les cas. L'agent de Daubigny fouille méthodiquement tout le navire, la nuit, comme Daubigny le lui a demandé ; ce soir-là, c'est le tour de la soute : dans le noir, il arrache la cannelle du tonneau et s'enfuit. Si la soute est fermée, il a subtilisé la clé de Kerbrat et l'a remise en place (ses doigts habiles sont montrés dans `premiere_soupe`, au jeu des gobelets). Les suspects visibles : Piquet, Kerbrat s'il tient la clé, Lhuillier (monté tout habillé). Hamon dit vrai, le tonneau « coulait tout seul » : il n'a fait que profiter du vin répandu ; il est l'accusé du `jugement`, comme dans `bagarre`.
 - **`05-bagarre`** (seulement si `g.cuisinier == "goupil"`). La cuisine est infecte, les rations comptées : deux hommes se battent pour un biscuit.
 - **`05-jugement`.** Punir : fouet, cale, ou clémence (`g.humanite`, `r.moral`). Vernier défend le coupable, et mérite enfin son surnom.
 
