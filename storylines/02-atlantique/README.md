@@ -41,7 +41,7 @@ Les scènes des fils d'intrigue (`notes/come.md`, `notes/lhuillier.md`) s'écriv
 Le capitaine reçoit à sa table Kerbrat, Lhuillier, frère Côme et les passagères. On y apprend ce qu'elles savent du comptoir (ce que leurs maris leur ont écrit) et la vie de ces hommes.
 
 - **`06-diner_benedicite`.** L'arrivée à table, les questions de Jeanne. Au bénédicité, Lhuillier relève une erreur de latin de frère Côme, qui rougit ; le lecteur peut le remarquer, ou non.
-- **`07-diner_lettre`.** Jeanne demande à Marguerite de lire un passage d'une lettre de son mari : un détail cloche (fait faux, tournure étrangère), et Marguerite se trouble. Graine du secret des lettres (voir `notes/personnages.md`), révélé au comptoir.
+- **`07-diner_lettre`.** Petit-Louis, qui sert à table, laisse échapper qu'il a vu les lettres de Marguerite dans sa cabine : une gaffe d'espion, puisqu'il fouille tout le navire pour Daubigny (jamais dit). Le capitaine, qui ne sait rien du comptoir, lui demande d'en lire une : un détail cloche (fait faux, tournure étrangère), et Marguerite se trouble. Graine du secret des lettres (voir `notes/personnages.md`), révélé au comptoir.
 - **`08-diner_secret`.** Le vin aidant, le capitaine livre **forcément** un secret, au choix du lecteur parmi trois (`g.secret_diner`) :
   - `"naufrage"` : une part du naufrage (« je n'ai pas pu revenir les chercher »). Vernier en fera : « il les a laissés crever, et il recommencera » ;
   - `"comptoir"` : la nature illégale du comptoir, que les passagères ignorent. Vernier en fera : « on vous mène pendre chez les Espagnols » ;
