@@ -22,6 +22,8 @@ actions:
     text: Daubigny attend un remerciement qui ne vient pas, puis tourne les talons. Derrière lui, la femme en noir n'a pas bougé.
 ---
 
+**Cette histoire est en cours d'écriture. Ô lecteur, tu peux lire si tu veux mais sache que tout s'arrêtera en queue de poisson. Fais-moi tes retours quand même par message :)**
+
 Quai de la Fosse, Nantes.
 
 Le jour se lève à peine et déjà les portefaix roulent les tonneaux sur les pavés ; l'air sent la vase et le goudron. Le soleil n'est qu'une tache pâle sans chaleur dans la brume dont il ne sortira sans doute pas de la journée.
