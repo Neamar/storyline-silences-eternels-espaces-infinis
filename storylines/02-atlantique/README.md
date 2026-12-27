@@ -53,27 +53,31 @@ Le capitaine reçoit à sa table Kerbrat, Lhuillier, frère Côme et les passag�
 
 - **`09-kerbrat_carte`.** Petit-Louis apporte au capitaine un papier « tombé du coffre du second » : un routier espagnol du détroit, dessiné à la main, annoté en castillan (sondes, noms des chenaux). Anodin sur le moment ; le lecteur qui apprendra que Petit-Louis est l'agent de Daubigny comprendra qu'il fouillait les coffres. Interrogé, Kerbrat avoue avoir servi sur un navire espagnol (prisonnier ? déserteur ?) et y avoir passé le détroit ; il reste évasif sur le reste. But : semer le doute sur sa loyauté (il fait partie des suspects pour l'agent de Daubigny) et préparer le labyrinthe dans `detroit`. Le traiter en suspect (le mettre aux fers, l'écarter du commandement) dresse Ballu contre le capitaine, qui lui doit la vie. Pose `g.kerbrat_espagnol`.
 
+### La fête (0 jour)
+
+- **`10-fete`.** Juste avant le Pot-au-Noir, on propose au capitaine une fête : vin, musique, double ration. L'accorder fait remonter le moral en flèche, contre des vivres ; la refuser ne coûte rien sur le moment. À distinguer de la fête de la Ligne (`ligne`), qui vient plus tard : celle-ci n'a pas de rite, c'est une soupape.
+
 ### 3. Le Pot-au-Noir (20 jours, dans `calme_plat`)
 
-- **`10-calme_plat`.** Plus de vent pendant des jours, la chaleur, les nerfs qui lâchent : première vraie crise de ressources. Rationner. Vernier propose de rationner les passagères.
-- **`11-eau_croupie`.** Le tonnelier ouvre un tonneau gâté.
-- **`12-vernier_parle`.** **Vernier ressort le secret du dîner** (`g.secret_diner`), quand la soif rend les hommes réceptifs : son premier vrai coup, gros gain d'influence si le capitaine répond mal.
-- **`13-grain`.** La pluie, enfin : de l'eau recueillie dans les voiles, et le vent revient.
+- **`11-calme_plat`.** Plus de vent pendant des jours, la chaleur, les nerfs qui lâchent : première vraie crise de ressources. Rationner. Vernier propose de rationner les passagères.
+- **`12-eau_croupie`.** Le tonnelier ouvre un tonneau gâté.
+- **`13-vernier_parle`.** **Vernier ressort le secret du dîner** (`g.secret_diner`), quand la soif rend les hommes réceptifs : son premier vrai coup, gros gain d'influence si le capitaine répond mal.
+- **`14-grain`.** La pluie, enfin : de l'eau recueillie dans les voiles, et le vent revient.
 
 ### 4. Le passage de la Ligne (10 jours, dans `ligne`)
 
-- **`14-ligne`.** Fête et baptême des novices : l'autoriser soulage le moral, l'interdire profite à Vernier.
-- **`15-derapage`** (seulement si la fête a lieu). Beuverie, passagères à bord. Vernier gagne les hommes. Dans le désordre, il met la main sur les lettres d'ordination de frère Côme et reconnaît la main d'un faussaire (si la fête est interdite, il les trouve dans `ligne`).
-- **`15-chantage`.** Vernier fait chanter Côme plutôt que de le dénoncer (voir `notes/come.md`).
+- **`15-ligne`.** Fête et baptême des novices : l'autoriser soulage le moral, l'interdire profite à Vernier.
+- **`16-derapage`** (seulement si la fête a lieu). Beuverie, passagères à bord. Vernier gagne les hommes. Dans le désordre, il met la main sur les lettres d'ordination de frère Côme et reconnaît la main d'un faussaire (si la fête est interdite, il les trouve dans `ligne`).
+- **`16-chantage`.** Vernier fait chanter Côme plutôt que de le dénoncer (voir `notes/come.md`).
 
 ### 5. Une voile au loin (15 jours, dans `voile`)
 
-- **`16-voile`.** Pirate, espagnol, ou navire fantôme ? Fuir, approcher, se cacher. Premier présage fort. Vernier pousse à l'abordage. Les issues sans nouveau choix tiennent dans le `text` de l'action ; un événement de plus pour celles qui en offrent (le combat), à définir.
+- **`17-voile`.** Pirate, espagnol, ou navire fantôme ? Fuir, approcher, se cacher. Premier présage fort. Vernier pousse à l'abordage. Les issues sans nouveau choix tiennent dans le `text` de l'action ; un événement de plus pour celles qui en offrent (le combat), à définir.
 
 ### 6. L'approche des côtes patagonnes (20 jours, dans `froid`)
 
-- **`17-froid`.** Le froid, la coque fatiguée : caréner ou non.
-- **`18-aiguade`.** Une aiguade risquée. Passe `g.chapitre` à `"detroit"`.
+- **`18-froid`.** Le froid, la coque fatiguée : caréner ou non.
+- **`19-aiguade`.** Une aiguade risquée. Passe `g.chapitre` à `"detroit"`.
 
 ## Drapeaux `g.` posés
 

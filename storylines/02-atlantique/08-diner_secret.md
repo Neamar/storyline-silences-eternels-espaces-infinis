@@ -19,7 +19,7 @@ actions:
       « Vous devriez dormir, capitaine. »
 
       Par le sabord, j'entends son pas sur le tillac. Il me semble qu'il dépasse sa cabine. Mais j'ai trop bu pour en être sûr.
-  "Votre comptoir n'existe pour aucun roi, madame. Si les Espagnols nous trouvent, ils nous pendent, et vos maris avec nous.":
+  "Votre comptoir n'existe pour aucun roi, madame. Encore moins pour celui de France. Si l'on nous prend, personne ne viendra nous réclamer.":
     operations:
       - g.secret_diner = "comptoir"
     text: |
@@ -38,7 +38,7 @@ actions:
     text: |
       « Ma fille se porte bien. » Je revois le paraphe de Daubigny, qui mange le tiers de la page. Je ne sais pas si c'était une nouvelle, ou une menace.
 
-      Solange me regarde longtemps.
+      Solange ne répond pas tout de suite.
 
       « Elle a de la chance, capitaine. Mon premier mari ne comptait pas les jours. »
 

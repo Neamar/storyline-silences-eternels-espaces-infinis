@@ -16,7 +16,7 @@ Toutes doivent être atteignables avant le comptoir.
 
 | Défaite            | Déclencheur                                                                                                            | Ce qui y mène                                                                   |
 | ------------------ | ---------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------- |
-| **Mutinerie**      | `r.moral <= 0`, ou `g.influence_vernier >= 7` à la fin de `cote_espagnole`                                             | punitions, injustices, faim, présages ; faiblesse face à Vernier                |
+| **Mutinerie**      | `r.moral <= 0`, ou `g.influence_vernier >= 10` à la fin de `cote_espagnole`                                             | punitions, injustices, faim, présages ; faiblesse face à Vernier                |
 | **Naufrage**       | `r.coque <= 0`                                                                                                         | forcer le détroit, mauvais chenal, combats, refus de réparer                    |
 | **Navire fantôme** | `r.equipage < 15` : plus assez d'hommes pour manœuvrer, le navire dérive (écho à la _Sainte Bénédicte_ retrouvée vide) | scorbut, combats, homme à la mer, pendaisons…                                   |
 | **Famine**         | `r.vivres <= 0` : événement d'interruption (poids ≥ 100) répétable                                                     | chaque issue coûte (cargaison, moral, hommes), jusqu'à l'une des fins ci-dessus |
@@ -44,7 +44,7 @@ Famine et soif sont des événements d'interruption (poids ≥ 100) **répétabl
 - **Cargaison** (0–100) : part de ce que le comptoir attend. Fixée par le chargement ; chaque prélèvement se paiera au comptoir.
 - **Équipage** : −1 à −3 incident, −5 à −8 scorbut ou combat. Minimum pour manœuvrer : 15.
 - **`g.humanite`** (départ 0, positive ou négative).
-- **`g.influence_vernier`** (0–10, départ 0) : +1/+2 par faiblesse ou échec, −1/−2 quand le capitaine lui tient tête avec justesse. 4–6 : mutinerie tentée ; 7+ : mutinerie réussie.
+- **`g.influence_vernier`** (0–15, départ 0) : +1/+2 par faiblesse ou échec, −1/−2 quand le capitaine lui tient tête avec justesse. 6–9 : mutinerie tentée ; 10+ : mutinerie réussie. Au milieu de `atlantique`, un joueur qui choisit toujours ce qui sert Vernier peut déjà atteindre 9 : la mutinerie reste impossible à ce stade, mais il faudra des occasions de faire redescendre l'influence (voir `atlantique`).
 
 **Cible** : un joueur prudent arrive au comptoir exsangue (~20 % de coque, ~20 jours de vivres, moral 20–30). Trois ou quatre mauvais choix tuent. Pas de chemin confortable.
 
@@ -73,6 +73,7 @@ Famine et soif sont des événements d'interruption (poids ≥ 100) **répétabl
 | Test d'autorité     | 10    | fouet : moral −5, humanité −1, Vernier −1 ; cale : moral −10, humanité −2, Vernier +1 ; clémence : moral +5, humanité +1, Vernier +2 · Goupil : main clouée au mât : moral −15, humanité −3, Vernier +1 |
 | Canaries (mensonge) | 0     | avouer : moral −10, humanité +1, Vernier +1 ; montrer la lettre : moral −5, Vernier +2 ; « à vos postes » : moral −15, humanité −1, Vernier +1 |
 | Kerbrat             | 0     | —                                                                                                    |
+| Fête                | 0     | l'accorder : moral +15, vivres −15 ; la refuser : —                                                 |
 | Dîner des officiers | 0     | moral des officiers, pas de l'équipage ; Vernier +1 quand il ressort le secret                       |
 | Pot-au-Noir         | 20    | eau −15 en plus ; rationner : moral −10 ; rationner les passagères (Vernier) : moral +5, humanité −− |
 | Passage de la Ligne | 10    | autoriser la fête : moral +15, risque de dérapage ; l'interdire : moral −10, Vernier +1              |

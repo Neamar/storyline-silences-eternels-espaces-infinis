@@ -41,7 +41,7 @@ actions:
 
       Kerbrat ne dit rien. Il retourne à la barre, et ne m'adresse plus la parole de la journée.
 
-      Le soir, au gaillard d'avant, on parle de la clémence du capitaine. Et du talent de celui qu'ils surnomment l'Avocat.
+      Au gaillard d'avant, on parle de la clémence du capitaine mais aussi du talent de celui qu'ils surnomment l'Avocat.
   "La coutume, Kerbrat. La main au mât.":
     condition: g.cuisinier == "goupil"
     operations:
@@ -77,6 +77,12 @@ Kerbrat énonce la faute, sans hausser la voix.
 
 Avant que je puisse parler, Vernier fait un pas hors du rang.
 
+{% if s.embarquement.repris_de_justice %}
+
+Derrière lui, les hommes du prévôt se sont rangés en bloc. Ils ne rient pas. Quinze hommes sortis des geôles de Nantes, qui n'ont rien à perdre : je me surprends à compter ceux qui portent un couteau à la ceinture.
+
+{% endif %}
+
 « Le capitaine permet-il qu'un homme parle pour lui ? À terre, même un faussaire a droit à un avocat. J'en sais quelque chose. »
 
 Quelques rires. Je n'ai pas le temps de répondre ; il a déjà commencé.
@@ -97,7 +103,7 @@ Il me regarde droit dans les yeux. Les hommes, eux, se tournent vers Piquet, qui
 
 « Couteau tiré, soit. Mais qui l'a fait tirer ? Ce garçon a faim. Nous avons tous faim. Les comptes de maître Goupil sont justes, je n'en doute pas ; mais nos ventres ne peuvent pas tous avoir tort. »
 
-Goupil serre sa tablette contre sa poitrine. Les hommes ne rient pas, cette fois. Ils hochent la tête.
+Goupil serre sa tablette contre lui. Les hommes ne rient pas, cette fois. Ils hochent la tête.
 
 {% endif %}
 

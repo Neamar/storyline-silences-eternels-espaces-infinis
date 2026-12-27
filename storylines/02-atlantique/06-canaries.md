@@ -16,7 +16,7 @@ actions:
 
       « Les Antilles sont par là. À la nage. »
 
-      Les hommes regagnent leurs postes, lentement. Vernier reste un moment près du grand mât, les bras croisés. Son sourire navré est une fausse sollicitude qui m'est insupportable.
+      Les hommes regagnent leurs postes, lentement. Vernier reste un moment en arrière, les bras croisés. Son sourire navré est une fausse sollicitude qui m'est insupportable.
 
       « Une vérité, capitaine. C'est un début. »
   "[Montrer la lettre de l'armateur]":
@@ -41,7 +41,7 @@ actions:
     text: |
       Ballu fait un pas à mes côtés, et les hommes se dispersent devant lui. Personne ne discute.
 
-      Mais à la relève, le quart monte en silence. Et le soir, à l'avant, on ne chante pas.
+      Mais à la relève, le quart monte en silence. Et au gaillard d'avant, plus personne ne chante.
 ---
 
 Archipel des Canaries.
@@ -60,7 +60,7 @@ Les hommes se sont approchés. Ils ne disent rien, mais ils sont là, de plus en
 
 C'est Vernier qui répond pour moi.
 
-« Parce que nous n'allons pas aux Antilles, mes amis. Nous allons à la mer du Sud, par le détroit de Magellan, là où les Espagnols pendent les Français à leurs vergues. Six mois de mer, si Dieu le veut. Le capitaine le sait depuis Belle-Île. »
+« Parce que nous n'allons pas aux Antilles, mes amis. Nous allons à la mer du Sud, par le détroit de Magellan, là où les Espagnols pendent les Français à leurs vergues. Six mois de mer, si Dieu le veut. Le capitaine le sait depuis Nantes. »
 
 {% if NOT s.embarquement.repris_de_justice %}
 
@@ -78,7 +78,7 @@ Sur la dunette, Solange Ozanne regarde la mer.
 
 {% if g.cuisinier == "goupil" %}
 
-Goupil se fraie un chemin jusqu'à moi, sa tablette contre la poitrine. Il est pâle.
+Goupil se fraie un chemin jusqu'à moi, sa tablette sous le bras. Il est pâle.
 
 « Mes comptes sont faits pour les Antilles, capitaine. Si c'est le détroit, il faut réduire la ration. Dès ce soir. »
 

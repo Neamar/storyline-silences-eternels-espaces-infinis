@@ -9,7 +9,7 @@ actions:
       Ballu traîne Hamon jusqu'aux fers, au pied du grand mât. Tanguy crache un peu de sang par-dessus le bord, et retourne mastiquer son biscuit.
 ---
 
-Midi. Goupil distribue le biscuit au pied du grand mât, une galette par homme, et coche chaque nom sur sa tablette. Le biscuit est dur comme une brique, et les charançons y ont creusé leurs galeries ; les hommes le cognent contre le plat-bord avant d'y mordre.
+Midi. Goupil distribue le biscuit sur le tillac, une galette par homme, et coche chaque nom sur sa tablette. Le biscuit est dur comme une brique, et les charançons y ont creusé leurs galeries ; les hommes le cognent contre le plat-bord avant d'y mordre.
 
 Des cris éclatent à l'avant. Le temps que j'arrive, deux hommes roulent sur le pont : Hamon, un jeune matelot de Saint-Malo, et Tanguy, un gabier de Paimpol. Hamon a le dessus. Une lame brille dans son poing.
 

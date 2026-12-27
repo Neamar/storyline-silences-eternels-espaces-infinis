@@ -27,7 +27,7 @@ Petit-Louis a dressé la table dans ma chambre : une nappe, les gobelets d'étai
 
 {% if NOT sl.destination_revelee %}
 
-Depuis Tenerife, je revois les visages des hommes au pied du grand mât, quand Vernier a parlé à ma place.
+Depuis Tenerife, je revois les visages des hommes sur le tillac, quand Vernier a parlé à ma place.
 
 {% elif sl.punition_hamon == "fouet" %}
 

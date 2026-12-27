@@ -51,6 +51,8 @@ Elle s'arrête, si brièvement que je crois l'avoir rêvé. Puis elle reprend, d
 >
 > Fait au comptoir, le trois de mars.
 
+À la dernière ligne, Kerbrat lève les yeux. Il les baisse aussitôt.
+
 « Margot ! s'écrie Jeanne. Comme il vous aime. »
 
 « Oui. Il est très tendre, dans ses lettres. »
@@ -58,5 +60,3 @@ Elle s'arrête, si brièvement que je crois l'avoir rêvé. Puis elle reprend, d
 Marguerite replie la lettre et renoue le ruban. Ses doigts s'y reprennent à deux fois.
 
 « Au centuple, dit Lhuillier. On l'écrivait aussi de la Floride, avant que les Espagnols ne nous y massacrent. »
-
-Kerbrat a levé les yeux à la dernière ligne. Il les a baissés aussitôt.

@@ -21,7 +21,7 @@ actions:
     text: |
       Je prends le sachet des mains de frère Côme et le lance moi-même. Il flotte un instant dans le sillage, puis disparaît.
 
-      Le Guen ne dit rien. Il reste longtemps au bastingage, à regarder l'endroit où il a coulé.
+      Le Guen ne dit rien. Il reste au bastingage jusqu'à la relève, à regarder l'endroit où il a coulé.
 
       À la relève, aucun gabier ne veut prendre son quart dans la mâture avec lui.
   "Bénissez-la, mon frère, et qu'on n'en parle plus.":

@@ -10,6 +10,8 @@ Durées : Angers–Nantes, environ 90 km, deux à trois jours en descendant la L
 
 Lors du voyage précédent, sous le commandement du capitaine de la Pierre Grisse, le navire a été abandonné : le capitaine a fui dans l'unique canot avec deux couples de passagers, dont une femme enceinte, laissant l'équipage à une mort certaine.
 
+Ce voyage n'allait pas au comptoir : sa destination reste à définir.
+
 Le navire a ensuite été retrouvé dérivant au large, vide, sans un seul corps à bord ; nul ne sait ce qu'est devenu l'équipage. Remorqué au port avec une réputation de navire maudit, personne d'autre ne voulait le commander : Daubigny l'a rendu au capitaine, par cruauté ou comme ultime chance de rachat. Les marins le savent, et murmurent.
 
 ## Mâture
