@@ -24,6 +24,7 @@ Les scènes des fils d'intrigue (`notes/come.md`, `notes/lhuillier.md`) s'écriv
 - **`02-mal_de_mer`** (seulement si `s.embarquement.repris_de_justice`). Les hommes du prévôt vomissent par-dessus bord ; Ballu sans pitié. Vernier, lui, n'est pas malade, et parle.
 - **`02-premiere_soupe`.** Le cuisinier se révèle : Piquet fait des merveilles et le vin baisse ; Goupil sert une bouillie que les hommes grognent d'avaler.
 - **`03-superstitions`.** Frère Côme veut jeter à la mer la coiffe de Le Guen, un vieux gabier né coiffé (« un homme né coiffé ne se noie pas »). Le capitaine tranche : la laisser, la jeter, ou la faire bénir. Le Guen sera l'homme à la mer de la rafale, dans `detroit`.
+- **`04-exercice`** (toujours affiché, mais sans faire avancer `sl.etape`, comme un conditionnel). L'artificier forme les hommes au service des pièces : la vie à bord, et l'artificier choisi enfin à l'écran. Vargas en fait un spectacle (il donne aux couleuvrines des noms de Florentines, cite Tartaglia) ; Mauduit fait répéter les gestes cent fois, et n'entend pas un « Feu ! » crié à sa droite. Sans les repris, trente hommes ne suffisent pas à servir les pièces et tenir la manœuvre. Petit choix : tirer pour de bon (un peu de poudre, du moral) ou rester à vide.
 - **`04-premier_dimanche`.** Côme ne dit pas la messe, sous prétexte du roulis (premier indice de son secret, voir `notes/come.md`). Vernier se fait remarquer : il propose de lire l'office lui-même, puisqu'il connaît les répons.
 
 ### 2. Le test d'autorité (10 jours, dans `jugement`)
@@ -53,15 +54,23 @@ Le capitaine reçoit à sa table Kerbrat, Lhuillier, frère Côme et les passag�
 
 - **`09-kerbrat_carte`.** Petit-Louis apporte au capitaine un papier « tombé du coffre du second » : un routier espagnol du détroit, dessiné à la main, annoté en castillan (sondes, noms des chenaux). Anodin sur le moment ; le lecteur qui apprendra que Petit-Louis est l'agent de Daubigny comprendra qu'il fouillait les coffres. Interrogé, Kerbrat avoue avoir servi sur un navire espagnol (prisonnier ? déserteur ?) et y avoir passé le détroit ; il reste évasif sur le reste. But : semer le doute sur sa loyauté (il fait partie des suspects pour l'agent de Daubigny) et préparer le labyrinthe dans `detroit`. Le traiter en suspect (le mettre aux fers, l'écarter du commandement) dresse Ballu contre le capitaine, qui lui doit la vie. Pose `g.kerbrat_espagnol`.
 
-### La fête (0 jour)
+### Les poissons volants (0 jour)
 
-- **`10-fete`.** Juste avant le Pot-au-Noir, on propose au capitaine une fête : vin, musique, double ration. L'accorder fait remonter le moral en flèche, contre des vivres ; la refuser ne coûte rien sur le moment. À distinguer de la fête de la Ligne (`ligne`), qui vient plus tard : celle-ci n'a pas de rite, c'est une soupape.
+- **`10-poissons_volants`.** Juste avant le Pot-au-Noir, une éclaircie. La nuit, attirés par les fanaux, des poissons volants s'abattent sur le pont, certains par les sabords ; au matin, les hommes les ramassent en riant, et y voient un présage heureux. Derrière eux, un banc de bonites, trop profond pour les lignes. L'artificier propose d'y employer la poudre du comptoir :
+  - **Mauduit** : une charge lestée, jetée au milieu du banc ; l'explosion sourde fait remonter le poisson assommé. « Trois livres de poudre. Deux cents livres de poisson. »
+  - **Vargas** : des feux d'artifice tirés au ras de l'eau, pour rabattre le banc vers les filets. Plus beau, les passagères applaudissent ; il cite Tartaglia, et Kerbrat grince.
+
+  Puiser dans la cargaison pour l'ordinaire du bord, ou se contenter des poissons volants : le dilemme de la cargaison en petit, sans la pression de la famine. Donne enfin un rôle à l'artificier.
 
 ### 3. Le Pot-au-Noir (20 jours, dans `calme_plat`)
 
 - **`11-calme_plat`.** Plus de vent pendant des jours, la chaleur, les nerfs qui lâchent : première vraie crise de ressources. Rationner. Vernier propose de rationner les passagères.
+- **`12-poudre_humide`** (seulement si `g.artificier == "vargas"`). L'humidité du Pot-au-Noir a gâté une partie de la poudre. Vargas veut l'étaler au soleil, sur le pont, à quinze pas du foyer du cuisinier. Le laisser faire (une étincelle prend : coque), l'interdire (la poudre est perdue : cargaison), ou le laisser faire en éteignant le foyer (pas de repas chaud : moral). Mauduit, lui, retourne ses barils depuis Nantes : sa poudre est saine, ce que `calme_plat` peut rappeler d'une phrase.
 - **`12-eau_croupie`.** Le tonnelier ouvre un tonneau gâté.
 - **`13-vernier_parle`.** **Vernier ressort le secret du dîner** (`g.secret_diner`), quand la soif rend les hommes réceptifs : son premier vrai coup, gros gain d'influence si le capitaine répond mal.
+  - **La remontée possible.** Parmi les réponses du capitaine, deux actions muettes : **[Regarder Solange Ozanne]** et **[Regarder Lhuillier]**, les deux seuls présents quand le capitaine a parlé (Lhuillier somnolait dans son fauteuil : fausse piste). Même procédé que **[Regarder Kerbrat]** au `diner_lettre`.
+  - **Solange** : sur la dunette, elle baisse les yeux, et Vernier le voit. Il comprend que le capitaine sait, perd le fil, finit plus vite qu'il ne voulait ; les hommes sentent qu'il a reculé. Grosse baisse d'influence (−3). Rien n'est dit : seuls le capitaine, Vernier et le lecteur comprennent. Récompense le lecteur qui a relevé les indices (le regard de Solange au premier dimanche et aux Canaries, son pas qui dépasse sa cabine). Pose `sl.liaison_devinee`, lu au dénouement de Vernier dans `cote_espagnole`.
+  - **Lhuillier** : il lève son gobelet, surpris. Vernier suit le regard du capitaine, et sourit : « C'est le chirurgien que vous soupçonnez, capitaine ? Il dormait. » Rires, influence +1 : le capitaine est ridiculisé.
 - **`14-grain`.** La pluie, enfin : de l'eau recueillie dans les voiles, et le vent revient.
 
 ### 4. Le passage de la Ligne (10 jours, dans `ligne`)
@@ -94,4 +103,5 @@ Le capitaine reçoit à sa table Kerbrat, Lhuillier, frère Côme et les passag�
 - `sl.vin_sous_cle` : Kerbrat garde la clé du vin (`premiere_soupe`, avec Piquet). Lu par `vol_de_vin`.
 - `sl.lard_jeudi` : le capitaine a accordé du lard le jeudi (`premiere_soupe`, avec Goupil). Lu par `bagarre`.
 - `sl.punition_hamon` : la punition choisie au `jugement` : `"fouet"`, `"cale"`, `"clemence"` ou `"main"` (main clouée au mât, avec Goupil seulement). Pas encore lu.
+- `sl.liaison_devinee` : le capitaine a compris, d'un regard, que Solange renseigne Vernier (`vernier_parle`). Lu au dénouement de Vernier (`s.atlantique.liaison_devinee`).
 - `sl.chantage` : Vernier fait chanter Côme. Lu par `detroit` au gibet (`s.atlantique.chantage`).

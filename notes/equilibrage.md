@@ -69,13 +69,15 @@ Famine et soif sont des événements d'interruption (poids ≥ 100) **répétabl
 | Mal de mer (repris) | 0     | les faire travailler : moral +5, humanité −1, Vernier −1 ; les laisser : moral −5, humanité +1       |
 | Première soupe      | 0     | Piquet : clé du vin : moral −5 ; trinquer : moral +5, vivres −5 · Goupil : lard : moral +5, vivres −10 ; ses comptes : moral −5 |
 | Superstitions       | 0     | laisser la coiffe : moral +5 ; la jeter : moral −10, Vernier +1 ; la faire bénir : moral +3           |
+| Exercice du canon   | 0     | tirer pour de bon : cargaison −3, moral +10 ; rester à vide : —                                       |
 | Premier dimanche    | 0     | prier sans messe : moral −5, Vernier −1 ; insister : moral −5 (second prétexte) ; Vernier lit : moral +5, Vernier +1 |
 | Test d'autorité     | 10    | fouet : moral −5, humanité −1, Vernier −1 ; cale : moral −10, humanité −2, Vernier +1 ; clémence : moral +5, humanité +1, Vernier +2 · Goupil : main clouée au mât : moral −15, humanité −3, Vernier +1 |
 | Canaries (mensonge) | 0     | avouer : moral −10, humanité +1, Vernier +1 ; montrer la lettre : moral −5, Vernier +2 ; « à vos postes » : moral −15, humanité −1, Vernier +1 |
 | Kerbrat             | 0     | —                                                                                                    |
-| Fête                | 0     | l'accorder : moral +15, vivres −15 ; la refuser : —                                                 |
+| Poissons volants    | 0     | la poudre de l'artificier : cargaison −5, vivres +20, moral +10 ; les poissons volants seuls : vivres +5, moral +5 |
 | Dîner des officiers | 0     | moral des officiers, pas de l'équipage ; Vernier +1 quand il ressort le secret                       |
 | Pot-au-Noir         | 20    | eau −15 en plus ; rationner : moral −10 ; rationner les passagères (Vernier) : moral +5, humanité −− |
+| Poudre humide (Vargas) | 0  | le laisser faire : coque −10 ; l'interdire : cargaison −10 ; éteindre le foyer : moral −5           |
 | Passage de la Ligne | 10    | autoriser la fête : moral +15, risque de dérapage ; l'interdire : moral −10, Vernier +1              |
 | Une voile au loin   | 15    | fuir : — ; approcher : coque −20 si combat, équipage −3 ; se cacher : +5 jours                       |
 | Côtes patagonnes    | 20    | aiguade : eau +60, risque équipage −3 ; caréner : coque +20, +10 jours                               |
