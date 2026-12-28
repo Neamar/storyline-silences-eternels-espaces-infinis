@@ -15,18 +15,10 @@ actions:
       Nous approchons sous le vent, dans l'odeur. Des hommes nouent un linge sur leur visage. Les requins s'écartent à peine pour nous laisser passer.
   "Passez au large.":
     operations:
-      - g.humanite -= 2
+      - g.humanite -= 1
       - g.influence_vernier += 1
     text: |
-      Kerbrat fait virer sans un mot. Le navire reste à l'horizon jusqu'au soir, de plus en plus petit, avec ses requins.
-
-      L'odeur nous suit longtemps après qu'il a disparu. Personne ne parle à l'avant. Frère Côme prie à la proue, seul.
-
-      Vernier, lui, n'a pas besoin de parler fort.
-
-      « Des hommes qu'on laisse derrière soi. Le capitaine a l'habitude. »
-
-      Cette nuit, je ne cherche pas le sommeil. Je sais déjà de quoi je rêverai.
+      Kerbrat fait virer sans un mot. L'odeur nous suit longtemps. Personne ne parle à l'avant. Frère Côme prie à la proue, seul.
 ---
 
 Atlantique Sud.
