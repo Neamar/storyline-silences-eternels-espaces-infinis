@@ -76,7 +76,7 @@ Famine et soif sont des événements d'interruption (poids ≥ 100) **répétabl
 | Kerbrat             | 0     | rendre la carte : — ; la garder : — ; l'écarter du commandement : moral −10, humanité −1, Vernier +2 |
 | Poissons volants    | 0     | toujours : vivres +5, moral +5 ; en plus, la poudre de l'artificier : Mauduit cargaison −3, vivres +15, moral +5 ; Vargas cargaison −8, vivres +15, moral +10 |
 | Dîner des officiers | 0     | moral des officiers, pas de l'équipage ; Vernier +1 quand il ressort le secret                       |
-| Pot-au-Noir         | 20    | eau −15 en plus ; rationner : moral −10 ; rationner les passagères (Vernier) : moral +5, humanité −− |
+| Pot-au-Noir         | 20    | demi-ration pour tous : eau −5, moral −10, humanité +1 ; ration entière : eau −15 ; rationner les passagères (Kerbrat) : eau −10, moral +5, humanité −1 |
 | Poudre humide (Vargas) | 0  | le laisser faire : coque −10 ; l'interdire : cargaison −10 ; éteindre le foyer : moral −5           |
 | Passage de la Ligne | 10    | autoriser la fête : moral +15, risque de dérapage ; l'interdire : moral −10, Vernier +1              |
 | Une voile au loin   | 15    | fuir : — ; approcher : coque −20 si combat, équipage −3 ; se cacher : +5 jours                       |

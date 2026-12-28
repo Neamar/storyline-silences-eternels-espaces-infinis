@@ -54,9 +54,13 @@ Le capitaine reçoit à sa table Kerbrat, Lhuillier, frère Côme et les passag�
 
 - **`09-kerbrat_carte`.** Petit-Louis apporte au capitaine un papier « tombé du coffre du second » : un routier espagnol du détroit, dessiné à la main, annoté en castillan (sondes, noms des chenaux). Anodin sur le moment ; le lecteur qui apprendra que Petit-Louis est l'agent de Daubigny comprendra qu'il fouillait les coffres. Interrogé, Kerbrat avoue avoir servi sur un navire espagnol (prisonnier ? déserteur ?) et y avoir passé le détroit ; il reste évasif sur le reste. But : semer le doute sur sa loyauté (il fait partie des suspects pour l'agent de Daubigny) et préparer le labyrinthe dans `detroit`. Le traiter en suspect (lui retirer ses quarts) dresse Ballu contre le capitaine, qui lui doit la vie. Pose `sl.carte_confisquee` et `sl.kerbrat_ecarte`.
 
+### Le cauchemar (0 jour)
+
+- **`10-cauchemar`.** La nuit qui suit la carte de Kerbrat (« il n'y avait plus personne »), le vin du dîner encore dans le sang, le capitaine rêve du naufrage passé : des fragments, sans récit suivi. La tempête, le canot qu'on met à l'eau, la femme enceinte qui s'agrippe à lui, des mains sur le plat-bord du canot, une voix qui crie « Capitaine ! », un visage entrevu dans un éclair qui ressemble à quelqu'un sans qu'il sache à qui (le frère de Lhuillier : graine de la confrontation), et le navire vide qui dérive. Il se réveille avec le goût du sel dans la bouche. Plus net si `g.secret_diner == "naufrage"`. Premier souvenir propre du fil `naufrage_passe`.
+
 ### Les poissons volants (0 jour)
 
-- **`10-poissons_volants`.** Juste avant le Pot-au-Noir, une éclaircie. La nuit, attirés par les fanaux, des poissons volants s'abattent sur le pont, certains par les sabords ; au matin, les hommes les ramassent en riant, et y voient un présage heureux. Derrière eux, un banc de bonites, trop profond pour les lignes. L'artificier propose d'y employer la poudre du comptoir :
+- **`11-poissons_volants`.** Juste avant le Pot-au-Noir, une éclaircie. La nuit, attirés par les fanaux, des poissons volants s'abattent sur le pont, certains par les sabords ; au matin, les hommes les ramassent en riant, et y voient un présage heureux. Derrière eux, un banc de bonites, trop profond pour les lignes. L'artificier propose d'y employer la poudre du comptoir :
   - **Mauduit** : une charge lestée, jetée au milieu du banc ; l'explosion sourde fait remonter le poisson assommé. « Trois livres de poudre. Deux cents livres de poisson. »
   - **Vargas** : des feux d'artifice tirés au ras de l'eau, pour rabattre le banc vers les filets. Plus beau, les passagères applaudissent ; il cite Biringuccio, et Kerbrat grince.
 
@@ -64,29 +68,29 @@ Le capitaine reçoit à sa table Kerbrat, Lhuillier, frère Côme et les passag�
 
 ### 3. Le Pot-au-Noir (20 jours, dans `calme_plat`)
 
-- **`11-calme_plat`.** Plus de vent pendant des jours, la chaleur, les nerfs qui lâchent : première vraie crise de ressources. Rationner. Vernier propose de rationner les passagères.
-- **`12-poudre_humide`** (seulement si `g.artificier == "vargas"`). L'humidité du Pot-au-Noir a gâté une partie de la poudre. Vargas veut l'étaler au soleil, sur le pont, à quinze pas du foyer du cuisinier. Le laisser faire (une étincelle prend : coque), l'interdire (la poudre est perdue : cargaison), ou le laisser faire en éteignant le foyer (pas de repas chaud : moral). Mauduit, lui, retourne ses barils depuis Nantes : sa poudre est saine, ce que `calme_plat` peut rappeler d'une phrase.
-- **`12-eau_croupie`.** Le tonnelier ouvre un tonneau gâté.
-- **`13-vernier_parle`.** **Vernier ressort le secret du dîner** (`g.secret_diner`), quand la soif rend les hommes réceptifs : son premier vrai coup, gros gain d'influence si le capitaine répond mal.
+- **`12-calme_plat`.** Plus de vent pendant des jours, la chaleur, les nerfs qui lâchent : première vraie crise de ressources. Rationner. Kerbrat, qui compte l'eau, suggère de rationner les passagères (amer s'il a été écarté par `kerbrat_carte`) ; pour une fois, Vernier n'y est pour rien.
+- **`13-poudre_humide`** (seulement si `g.artificier == "vargas"`). L'humidité du Pot-au-Noir a gâté une partie de la poudre. Vargas veut l'étaler au soleil, sur le pont, à quinze pas du foyer du cuisinier. Le laisser faire (une étincelle prend : coque), l'interdire (la poudre est perdue : cargaison), ou le laisser faire en éteignant le foyer (pas de repas chaud : moral). Mauduit, lui, retourne ses barils depuis Nantes : sa poudre est saine, ce que `calme_plat` peut rappeler d'une phrase.
+- **`13-eau_croupie`.** Le tonnelier ouvre un tonneau gâté.
+- **`14-vernier_parle`.** **Vernier ressort le secret du dîner** (`g.secret_diner`), quand la soif rend les hommes réceptifs : son premier vrai coup, gros gain d'influence si le capitaine répond mal.
   - **La remontée possible.** Parmi les réponses du capitaine, deux actions muettes : **[Regarder Solange Ozanne]** et **[Regarder Lhuillier]**, les deux seuls présents quand le capitaine a parlé (Lhuillier somnolait dans son fauteuil : fausse piste). Même procédé que **[Regarder Kerbrat]** au `diner_lettre`.
   - **Solange** : sur la dunette, elle baisse les yeux, et Vernier le voit. Il comprend que le capitaine sait, perd le fil, finit plus vite qu'il ne voulait ; les hommes sentent qu'il a reculé. Grosse baisse d'influence (−3). Rien n'est dit : seuls le capitaine, Vernier et le lecteur comprennent. Récompense le lecteur qui a relevé les indices (le regard de Solange au premier dimanche et aux Canaries, son pas qui dépasse sa cabine). Pose `sl.liaison_devinee`, lu au dénouement de Vernier dans `cote_espagnole`.
   - **Lhuillier** : il lève son gobelet, surpris. Vernier suit le regard du capitaine, et sourit : « C'est le chirurgien que vous soupçonnez, capitaine ? Il dormait. » Rires, influence +1 : le capitaine est ridiculisé.
-- **`14-grain`.** La pluie, enfin : de l'eau recueillie dans les voiles, et le vent revient.
+- **`15-grain`.** La pluie, enfin : de l'eau recueillie dans les voiles, et le vent revient.
 
 ### 4. Le passage de la Ligne (10 jours, dans `ligne`)
 
-- **`15-ligne`.** Fête et baptême des novices : l'autoriser soulage le moral, l'interdire profite à Vernier.
-- **`16-derapage`** (seulement si la fête a lieu). Beuverie, passagères à bord. Vernier gagne les hommes. Dans le désordre, il met la main sur les lettres d'ordination de frère Côme et reconnaît la main d'un faussaire (si la fête est interdite, il les trouve dans `ligne`).
-- **`16-chantage`.** Vernier fait chanter Côme plutôt que de le dénoncer (voir `notes/come.md`).
+- **`16-ligne`.** Fête et baptême des novices : l'autoriser soulage le moral, l'interdire profite à Vernier.
+- **`17-derapage`** (seulement si la fête a lieu). Beuverie, passagères à bord. Vernier gagne les hommes. Dans le désordre, il met la main sur les lettres d'ordination de frère Côme et reconnaît la main d'un faussaire (si la fête est interdite, il les trouve dans `ligne`).
+- **`17-chantage`.** Vernier fait chanter Côme plutôt que de le dénoncer (voir `notes/come.md`).
 
 ### 5. Une voile au loin (15 jours, dans `voile`)
 
-- **`17-voile`.** Pirate, espagnol, ou navire fantôme ? Fuir, approcher, se cacher. Premier présage fort. Vernier pousse à l'abordage. Les issues sans nouveau choix tiennent dans le `text` de l'action ; un événement de plus pour celles qui en offrent (le combat), à définir.
+- **`18-voile`.** Pirate, espagnol, ou navire fantôme ? Fuir, approcher, se cacher. Premier présage fort. Vernier pousse à l'abordage. Les issues sans nouveau choix tiennent dans le `text` de l'action ; un événement de plus pour celles qui en offrent (le combat), à définir.
 
 ### 6. L'approche des côtes patagonnes (20 jours, dans `froid`)
 
-- **`18-froid`.** Le froid, la coque fatiguée : caréner ou non.
-- **`19-aiguade`.** Une aiguade risquée. Passe `g.chapitre` à `"detroit"`.
+- **`19-froid`.** Le froid, la coque fatiguée : caréner ou non.
+- **`20-aiguade`.** Une aiguade risquée. Passe `g.chapitre` à `"detroit"`.
 
 ## Drapeaux `g.` posés
 
@@ -105,4 +109,5 @@ Le capitaine reçoit à sa table Kerbrat, Lhuillier, frère Côme et les passag�
 - `sl.liaison_devinee` : le capitaine a compris, d'un regard, que Solange renseigne Vernier (`vernier_parle`). Lu au dénouement de Vernier (`s.atlantique.liaison_devinee`).
 - `sl.carte_confisquee` : le capitaine a gardé le routier espagnol de Kerbrat (`kerbrat_carte`). À lire au labyrinthe dans `detroit`.
 - `sl.kerbrat_ecarte` : le capitaine a retiré à Kerbrat ses quarts (`kerbrat_carte`) ; Ballu lui en veut. À lire dans `detroit` et `cote_espagnole` (`s.atlantique.kerbrat_ecarte`).
+- `sl.passageres_rationnees` : le capitaine a rationné l'eau des passagères, sur la suggestion de Kerbrat (`calme_plat`). Lhuillier a protesté pour Jeanne : de quoi déclencher sa première crise.
 - `sl.chantage` : Vernier fait chanter Côme. Lu par `detroit` au gibet (`s.atlantique.chantage`).
