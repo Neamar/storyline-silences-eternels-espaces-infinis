@@ -87,7 +87,7 @@ Le capitaine reçoit à sa table Kerbrat, Lhuillier, frère Côme et les passag�
 ### 4. Le passage de la Ligne (10 jours, dans `ligne`)
 
 - **`16-ligne`.** Fête et baptême des novices : l'autoriser soulage le moral, l'interdire profite à Vernier.
-- **`17-derapage`** (seulement si la fête a lieu). Beuverie, passagères à bord. Vernier gagne les hommes. Dans le désordre, il met la main sur les lettres d'ordination de frère Côme et reconnaît la main d'un faussaire (si la fête est interdite, il les trouve dans `ligne`).
+- **`17-derapage`** (seulement si la fête a lieu). Beuverie, passagères à bord. Vernier gagne les hommes. Dans le désordre, il met la main sur les lettres d'ordination de frère Côme et reconnaît la main d'un faussaire (si la fête est interdite, il les trouve la nuit de la Ligne, sans indice dans `ligne` : il le dit lui-même dans `chantage`).
 - **`17-chantage`.** Vernier fait chanter Côme plutôt que de le dénoncer (voir `notes/come.md`).
 
 ### 5. Une voile au loin (15 jours, dans `voile`)
@@ -119,4 +119,5 @@ Le capitaine reçoit à sa table Kerbrat, Lhuillier, frère Côme et les passag�
 - `sl.kerbrat_ecarte` : le capitaine a retiré à Kerbrat ses quarts (`kerbrat_carte`), jusqu'à `releve` ; Ballu lui en veut. À lire dans `detroit` et `cote_espagnole` (`s.atlantique.kerbrat_ecarte`).
 - `sl.kerbrat_surveille` : rétabli sous la surveillance de Ballu (`releve`). Lu par `cote_espagnole` pour le bluff.
 - `sl.passageres_rationnees` : le capitaine a rationné l'eau des passagères, sur la suggestion de Kerbrat (`calme_plat`). Lhuillier a protesté pour Jeanne : de quoi déclencher sa première crise.
+- `sl.fete_ligne` : le capitaine a autorisé le baptême de la Ligne (`ligne`). Déclenche `derapage`.
 - `sl.chantage` : Vernier fait chanter Côme. Lu par `detroit` au gibet (`s.atlantique.chantage`).

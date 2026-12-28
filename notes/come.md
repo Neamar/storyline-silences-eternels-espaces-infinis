@@ -13,7 +13,7 @@ Côme n'a jamais été ordonné. Il a la foi, sincère et catholique, mais pas l
    - Premier dimanche : il ne dit pas la messe, sous prétexte du roulis (`atlantique/premier_dimanche`). Puis d'autres prétextes, des absolutions abrégées, en détail dans le texte des événements suivants.
    - Au bénédicité du dîner des officiers, Lhuillier relève une erreur de latin ; Côme rougit (`atlantique/diner_benedicite`).
 2. **Vernier en profite** (`atlantique`, puis `detroit`).
-   - Dans le désordre du passage de la Ligne, Vernier met la main sur ses lettres d'ordination et reconnaît la main d'un autre faussaire (`atlantique/ligne`, ou `derapage` si la fête a lieu). Il le fait chanter plutôt que de le dénoncer (`atlantique/chantage`).
+   - Dans le désordre du passage de la Ligne, Vernier met la main sur ses lettres d'ordination et reconnaît la main d'un autre faussaire (`atlantique/derapage` si la fête a lieu ; sinon la nuit de la Ligne, ce qu'il avoue dans `chantage`). Il le fait chanter plutôt que de le dénoncer (`atlantique/chantage`).
    - Au gibet de San Julián, Côme prêche dans le sens de Vernier : un châtiment pour les chefs qui trahissent (événement du gibet de `detroit`). Le lecteur ne sait pas encore pourquoi.
 3. **L'extrême-onction** (`cote_espagnole`, pendant le scorbut). Un mourant réclame les derniers sacrements. Côme vient voir le capitaine, embarrassé, tergiverse, puis : « Il faudrait… il faudrait qu'un prêtre lui donne l'extrême-onction, pour le salut de son âme. » Deux réponses :
    - « Quelle chance alors que nous vous ayons à bord pour cet office. » : Côme se tait et donne un sacrement qui ne vaut rien. Vernier garde son levier ;
