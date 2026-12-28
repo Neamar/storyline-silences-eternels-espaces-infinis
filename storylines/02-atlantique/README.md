@@ -98,8 +98,9 @@ Le capitaine reçoit à sa table Kerbrat, Lhuillier, frère Côme et les passag�
 
 ### 6. L'approche des côtes patagonnes (20 jours, dans `froid`)
 
-- **`19-froid`.** Le froid, la coque fatiguée : caréner ou non.
-- **`20-aiguade`.** Une aiguade risquée. Passe `g.chapitre` à `"detroit"`.
+- **`19-froid`.** Le froid tombe en une nuit. Les tarets des mers chaudes ont mangé le doublage (coque −15), l'herbe traîne sous la carène, les pompes ne s'arrêtent plus. Kerbrat connaît une baie, sans nom, pour caréner (dix jours de vivres et d'eau en plus) ; Ballu objecte l'hiver qui vient. Caréner pose `sl.carenage`.
+- **`20-carenage`** (seulement si `sl.carenage`). Coque +15. Dix jours à terre, la _Sainte Bénédicte_ couchée sur le flanc. Le Guen voit des troupeaux, et la trace d'un pied nu deux fois long comme le sien (les géants de Pigafetta, jamais confirmés). Repartir aussitôt, ou envoyer chasser : vivres +10, mais les chasseurs reviennent les tonneaux vides, après avoir vu trois fumées sur les collines (`sl.fumees_vues`).
+- **`20-aiguade`.** La côte patagonne est aride (historique) : l'aiguade ne remet pas l'eau au plein, et plus on en prend, plus on risque les hommes, si bien que les choix passés pèsent encore. Synthèse des fils secondaires de l'arc : les fumées (`sl.fumees_vues`), les tonneaux partis avec le négrier (`sl.tonneaux_donnes`, posé par l'aide dans `negrier`), les passagères qui boivent enfin leur soûl (`sl.passageres_rationnees`), et la carte de Kerbrat s'il l'a gardée (`NOT sl.carte_confisquee`) : une _aguada_ espagnole, sûre, au pied d'une croix et de trois tombes. Quelques tonneaux (eau +15) ; trois jours pour tout remplir (eau +40, un novice disparaît vers les dunes) ; l'_aguada_ de la carte (eau +40, deux jours de plus). Passe `g.chapitre` à `"detroit"`.
 
 ## Drapeaux `g.` posés
 

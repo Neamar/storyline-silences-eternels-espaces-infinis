@@ -40,6 +40,7 @@ actions:
       - r.eau -= 20
       - r.moral -= 5
       - g.humanite += 3
+      - sl.tonneaux_donnes = true
     text: |
       On tend un cordage d'un bord à l'autre, et l'on fait glisser les tonneaux un par un. Les hommes grognent : c'est leur eau qui s'en va, et ils le savent. Personne ne refuse pourtant de haler.
 
@@ -58,6 +59,7 @@ actions:
       - r.moral -= 5
       - r.equipage -= 2
       - g.humanite += 3
+      - sl.tonneaux_donnes = true
     text: |
       On tend un cordage d'un bord à l'autre, et l'on fait glisser les tonneaux un par un. Les hommes grognent : c'est leur eau qui s'en va, et ils le savent. Personne ne refuse pourtant de haler.
 
