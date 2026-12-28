@@ -111,6 +111,7 @@ actions:
   "[Regarder Kerbrat]":
     condition: sl.kerbrat_ecarte
     operations:
+      - sl.kerbrat_soupconne = true
       - r.moral -= 5
       - g.influence_vernier += 2
     text: |

@@ -114,6 +114,7 @@ Le capitaine reçoit à sa table Kerbrat, Lhuillier, frère Côme et les passag�
 - `sl.lard_jeudi` : le capitaine a accordé du lard le jeudi (`premiere_soupe`, avec Goupil). Lu par `bagarre`.
 - `sl.punition_hamon` : la punition choisie au `jugement` : `"fouet"`, `"cale"`, `"clemence"` ou `"main"` (main clouée au mât, avec Goupil seulement). Lu par `diner_benedicite`.
 - `sl.liaison_devinee` : le capitaine a compris, d'un regard, que Solange renseigne Vernier (`vernier_parle`). Lu au dénouement de Vernier (`s.atlantique.liaison_devinee`).
+- `sl.kerbrat_soupconne` : le capitaine a regardé Kerbrat comme le traître, devant l'équipage (`vernier_parle`). Lu par `releve`.
 - `sl.carte_confisquee` : le capitaine a gardé le routier espagnol de Kerbrat (`kerbrat_carte`). À lire au labyrinthe dans `detroit`.
 - `sl.kerbrat_ecarte` : le capitaine a retiré à Kerbrat ses quarts (`kerbrat_carte`), jusqu'à `releve` ; Ballu lui en veut. À lire dans `detroit` et `cote_espagnole` (`s.atlantique.kerbrat_ecarte`).
 - `sl.kerbrat_surveille` : rétabli sous la surveillance de Ballu (`releve`). Lu par `cote_espagnole` pour le bluff.
