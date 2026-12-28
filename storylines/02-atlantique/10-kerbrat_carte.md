@@ -1,8 +1,8 @@
 ---
 trigger:
-  condition: sl.etape == 9
+  condition: sl.etape == 10
 on_display:
-  - sl.etape = 10
+  - sl.etape = 11
 actions:
   "Gardez la carte, maître Kerbrat. Au détroit, nous en aurons besoin. Soyez discret.":
     text: |

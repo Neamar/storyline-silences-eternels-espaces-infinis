@@ -50,13 +50,13 @@ Le capitaine reçoit à sa table Kerbrat, Lhuillier, frère Côme et les passag�
 
   Vernier n'est pas à table, et pourtant il reprendra ce secret plus tard : il l'a appris de sa maîtresse (voir les secrets dans `notes/personnages.md`). Le lecteur peut faire le lien, ou non.
 
-### Kerbrat (0 jour)
-
-- **`09-kerbrat_carte`.** Petit-Louis apporte au capitaine un papier « tombé du coffre du second » : un routier espagnol du détroit, dessiné à la main, annoté en castillan (sondes, noms des chenaux). Anodin sur le moment ; le lecteur qui apprendra que Petit-Louis est l'agent de Daubigny comprendra qu'il fouillait les coffres. Interrogé, Kerbrat avoue avoir servi sur un navire espagnol (prisonnier ? déserteur ?) et y avoir passé le détroit ; il reste évasif sur le reste. But : semer le doute sur sa loyauté (il fait partie des suspects pour l'agent de Daubigny) et préparer le labyrinthe dans `detroit`. Le traiter en suspect (lui retirer ses quarts) dresse Ballu contre le capitaine, qui lui doit la vie. Pose `sl.carte_confisquee` et `sl.kerbrat_ecarte`.
-
 ### Le cauchemar (0 jour)
 
-- **`10-cauchemar`.** La nuit qui suit la carte de Kerbrat (« il n'y avait plus personne »), le vin du dîner encore dans le sang, le capitaine rêve du naufrage passé : des fragments, sans récit suivi. La tempête, le canot qu'on met à l'eau, la femme enceinte qui s'agrippe à lui, des mains sur le plat-bord du canot, une voix qui crie « Capitaine ! », un visage entrevu dans un éclair qui ressemble à quelqu'un sans qu'il sache à qui (le frère de Lhuillier : graine de la confrontation), et le navire vide qui dérive. Il se réveille avec le goût du sel dans la bouche. Plus net si `g.secret_diner == "naufrage"`. Premier souvenir propre du fil `naufrage_passe`.
+- **`09-cauchemar`.** La nuit du dîner, ivre et encore remué de s'être livré, le capitaine rêve du naufrage passé : des fragments, sans récit suivi. La tempête, le canot qu'on met à l'eau, la femme enceinte qui s'agrippe à lui, des mains sur le plat-bord du canot, une voix qui crie « Capitaine ! », un visage entrevu dans un éclair qui ressemble à quelqu'un sans qu'il sache à qui (le frère de Lhuillier : graine de la confrontation), et le navire vide qui dérive. Dans le canot surchargé, une main s'accroche au plat-bord, le canot embarque, et il lève la rame : la scène coupe avant le coup. Un lecteur attentif doit comprendre que c'est la survie, pas la cruauté : le canot ne peut pas prendre un homme de plus. Il se réveille avec le goût du sel dans la bouche, et les mains douloureuses comme s'il avait ramé toute la nuit. Plus net si `g.secret_diner == "naufrage"`. Premier souvenir propre du fil `naufrage_passe`.
+
+### Kerbrat (0 jour)
+
+- **`10-kerbrat_carte`.** Petit-Louis apporte au capitaine un papier « tombé du coffre du second » : un routier espagnol du détroit, dessiné à la main, annoté en castillan (sondes, noms des chenaux). Anodin sur le moment ; le lecteur qui apprendra que Petit-Louis est l'agent de Daubigny comprendra qu'il fouillait les coffres. Interrogé, Kerbrat avoue avoir servi sur un navire espagnol (prisonnier ? déserteur ?) et y avoir passé le détroit ; il reste évasif sur le reste. But : semer le doute sur sa loyauté (il fait partie des suspects pour l'agent de Daubigny) et préparer le labyrinthe dans `detroit`. Le traiter en suspect (lui retirer ses quarts, jusqu'à `15-releve`) dresse Ballu contre le capitaine, qui lui doit la vie. Pose `sl.carte_confisquee` et `sl.kerbrat_ecarte`.
 
 ### Les poissons volants (0 jour)
 
@@ -75,6 +75,11 @@ Le capitaine reçoit à sa table Kerbrat, Lhuillier, frère Côme et les passag�
   - **La remontée possible.** Parmi les réponses du capitaine, deux actions muettes : **[Regarder Solange Ozanne]** et **[Regarder Lhuillier]**, les deux seuls présents quand le capitaine a parlé (Lhuillier somnolait dans son fauteuil : fausse piste). Même procédé que **[Regarder Kerbrat]** au `diner_lettre`.
   - **Solange** : sur la dunette, elle baisse les yeux, et Vernier le voit. Il comprend que le capitaine sait, perd le fil, finit plus vite qu'il ne voulait ; les hommes sentent qu'il a reculé. Grosse baisse d'influence (−3). Rien n'est dit : seuls le capitaine, Vernier et le lecteur comprennent. Récompense le lecteur qui a relevé les indices (le regard de Solange au premier dimanche et aux Canaries, son pas qui dépasse sa cabine). Pose `sl.liaison_devinee`, lu au dénouement de Vernier dans `cote_espagnole`.
   - **Lhuillier** : il lève son gobelet, surpris. Vernier suit le regard du capitaine, et sourit : « C'est le chirurgien que vous soupçonnez, capitaine ? Il dormait. » Rires, influence +1 : le capitaine est ridiculisé.
+- **`15-releve`** (seulement si `sl.kerbrat_ecarte`). Le premier grain frappe de nuit ; le capitaine, qui tient la route seul depuis la carte, est épuisé. Kerbrat est à la barre avant qu'on l'appelle, donne les bons ordres, Ballu les répète, le navire tient. Au matin, tout l'équipage a vu qui l'a sauvé : le capitaine doit le rétablir, il ne choisit que la manière.
+  - « Reprenez votre quart, maître Kerbrat. » : sans condition ; Kerbrat répond comme si rien ne s'était passé, Ballu se détend. Petit gain de moral, petite baisse de l'influence de Vernier.
+  - « Reprenez votre quart. Ballu sera à vos côtés. » : la surveillance double ; Ballu fait le geôlier de l'homme qui lui a sauvé la vie, et tous deux le vivent comme une insulte. Petite perte de moral ; pose `sl.kerbrat_surveille`.
+
+  Ensuite, Kerbrat commande toujours : les arcs suivants ne lisent plus que `sl.carte_confisquee` (qui a la carte au labyrinthe), `sl.kerbrat_ecarte` (le souvenir de l'humiliation) et `sl.kerbrat_surveille` (le bluff de `cote_espagnole` demande une confiance qui n'a pas été donnée).
 - **`15-grain`.** La pluie, enfin : de l'eau recueillie dans les voiles, et le vent revient.
 
 ### 4. Le passage de la Ligne (10 jours, dans `ligne`)
@@ -108,6 +113,7 @@ Le capitaine reçoit à sa table Kerbrat, Lhuillier, frère Côme et les passag�
 - `sl.punition_hamon` : la punition choisie au `jugement` : `"fouet"`, `"cale"`, `"clemence"` ou `"main"` (main clouée au mât, avec Goupil seulement). Pas encore lu.
 - `sl.liaison_devinee` : le capitaine a compris, d'un regard, que Solange renseigne Vernier (`vernier_parle`). Lu au dénouement de Vernier (`s.atlantique.liaison_devinee`).
 - `sl.carte_confisquee` : le capitaine a gardé le routier espagnol de Kerbrat (`kerbrat_carte`). À lire au labyrinthe dans `detroit`.
-- `sl.kerbrat_ecarte` : le capitaine a retiré à Kerbrat ses quarts (`kerbrat_carte`) ; Ballu lui en veut. À lire dans `detroit` et `cote_espagnole` (`s.atlantique.kerbrat_ecarte`).
+- `sl.kerbrat_ecarte` : le capitaine a retiré à Kerbrat ses quarts (`kerbrat_carte`), jusqu'à `releve` ; Ballu lui en veut. À lire dans `detroit` et `cote_espagnole` (`s.atlantique.kerbrat_ecarte`).
+- `sl.kerbrat_surveille` : rétabli sous la surveillance de Ballu (`releve`). Lu par `cote_espagnole` pour le bluff.
 - `sl.passageres_rationnees` : le capitaine a rationné l'eau des passagères, sur la suggestion de Kerbrat (`calme_plat`). Lhuillier a protesté pour Jeanne : de quoi déclencher sa première crise.
 - `sl.chantage` : Vernier fait chanter Côme. Lu par `detroit` au gibet (`s.atlantique.chantage`).
