@@ -8,7 +8,7 @@ on_display:
 actions:
   "Rembarquez tout. Nous partons à la marée.":
     text: |
-      Personne ne discute. On roule les tonneaux, on démonte les tentes, on éteint les feux. À la marée, la _Sainte Bénédicte_ se relève, et elle répond de nouveau à la barre. Le soir même, la baie n'est plus derrière nous qu'une ligne grise, et les hommes regardent la côte jusqu'à ce que la nuit la prenne.
+      On roule les tonneaux, on démonte les tentes, on éteint les feux. À la marée, la _Sainte Bénédicte_ se relève, et elle répond de nouveau à la barre. Le soir même, la baie n'est plus derrière nous qu'une ligne grise, et les hommes regardent la côte jusqu'à ce que la nuit la prenne.
   "Que dix hommes aillent chasser. Avec des arquebuses et des tonneaux.":
     operations:
       - r.vivres += 10
@@ -20,9 +20,9 @@ actions:
 
       « Il y a un ruisseau, à une lieue, dit Ballu. On allait remplir. Et puis on a vu les fumées, sur les collines. Trois. Elles ne bougeaient pas. »
 
-      Kerbrat regarde longtemps les collines, sans rien dire.
+      {% if g.cuisinier == "piquet" %}Le soir, Piquet fait rôtir une bête entière sur la plage, et les hommes chantent pour la première fois depuis la Ligne.{% else %}Goupil fait saler les oiseaux dans un tonneau, et ajoute une ligne à son ardoise.{% endif %}
 
-      Nous rembarquons tout dans la nuit. À la marée du matin, la _Sainte Bénédicte_ se relève, et elle répond de nouveau à la barre. Sur les collines, les fumées sont toujours là.
+      Nous rembarquons tout dans la nuit. À la marée du matin, la _Sainte Bénédicte_ se relève, et elle répond de nouveau à la barre.
 ---
 
 Il faut d'abord vider la cale. Les tonneaux, les caisses du comptoir, les couleuvrines, tout passe à terre par le canot, et s'empile sur le sable sous des voiles tendues. Puis, à la marée haute, nous échouons la _Sainte Bénédicte_ sur la plage, et la mer en se retirant la couche sur le flanc, comme une baleine morte.

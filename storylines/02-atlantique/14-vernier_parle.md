@@ -116,7 +116,7 @@ Le soir, à la distribution de l'eau.
 
 Le tonnelier a monté un tonneau au pied du grand mât, et mesure chaque ration à la tasse d'étain. Les hommes font la queue en silence, les yeux sur la tasse. Personne ne boit tout de suite : on garde l'eau dans la bouche le plus longtemps possible.
 
-Sur la dunette, les passagères cherchent le peu de fraîcheur du soir. Solange Ozanne est accoudée à la lisse. Lhuillier, assis sur un rouleau de cordage au pied de l'échelle, s'évente avec son chapeau.
+Sur la dunette, les passagères cherchent le peu de fraîcheur du soir. Solange Ozanne est accoudée à la lisse. Lhuillier, assis sur un rouleau de cordage au pied de l'échelle, s'évente avec son chapeau, un gobelet à la main, qu'il ne tend pas au tonnelier.
 
 {% if sl.kerbrat_ecarte %}
 Kerbrat est adossé à l'échelle, les bras croisés. Il n'a plus de quart à prendre.

@@ -18,7 +18,7 @@ actions:
       - g.humanite -= 1
       - g.influence_vernier += 1
     text: |
-      Kerbrat fait virer sans un mot. L'odeur nous suit longtemps. Personne ne parle à l'avant. Frère Côme prie à la proue, seul.
+      Kerbrat fait virer sans un mot. L'odeur nous suit longtemps. Frère Côme prie à la proue, seul.
 ---
 
 Atlantique Sud.

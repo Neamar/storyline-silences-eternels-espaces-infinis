@@ -22,7 +22,7 @@ actions:
 
 Au large de la Patagonie.
 
-Le froid arrive en une nuit. Au matin, les haubans sont blancs de givre, et les hommes montent sur le pont avec tout ce qu'ils possèdent sur le dos. Petit-Louis a enroulé ses pieds dans des chiffons. Frère Côme dit la prière les mains dans les manches, et sa voix fume.
+Le froid arrive en une nuit. Au matin, les haubans sont blancs de givre, et les hommes montent sur le pont avec tout ce qu'ils possèdent sur le dos. Petit-Louis a enroulé ses pieds dans des chiffons. Frère Côme dit la prière les mains dans les manches, et sa voix fume. Lhuillier fait le tour des engelures ; son haleine fume comme celle des autres, mais elle sent l'eau-de-vie.
 
 Depuis des jours, par le même vent, nous filons moins vite. À la barre, Kerbrat secoue la tête.
 

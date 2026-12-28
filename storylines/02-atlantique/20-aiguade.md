@@ -20,16 +20,20 @@ actions:
     text: |
       Le canot fait la navette du matin au soir. À terre, les hommes creusent le lit du filet d'eau pour qu'il remplisse plus vite, et montent la garde à tour de rôle, l'arquebuse sur les genoux.
 
-      La troisième nuit, un novice de garde ne revient pas. Au matin, on retrouve son tonneau près du trou, plein, bien bouché. Ses traces partent vers les dunes. Le vent a effacé le reste.
+      La troisième nuit, un novice de garde ne revient pas. Au matin, on retrouve son tonneau près du trou, plein, bien bouché. Ses traces remontent la ravine. Le vent a effacé le reste.
 
-      Nous l'appelons jusqu'à midi. Sur les collines, les fumées montent toujours, droites, immobiles. Je finis par donner l'ordre de lever l'ancre.
+      Nous l'appelons jusqu'à midi. Personne ne répond. Je finis par donner l'ordre de lever l'ancre.
+
+      À l'avant, Vernier regarde la côte s'éloigner.
+
+      « Encore un que le capitaine laisse derrière lui. »
 
       {% if sl.passageres_rationnees %}Ce soir-là, je fais porter aux passagères une cruche entière. Marguerite Lestang me remercie. Jeanne Rivière boit sans s'arrêter. Solange Ozanne ne dit rien.{% endif %}
   "Kerbrat, cette _aguada_ sur votre carte. Menez-nous-y.":
     condition: NOT sl.carte_confisquee
     operations:
       - r.eau += 40
-      - r.vivres -= 5
+      - r.vivres -= 2
     text: |
       Kerbrat nous fait longer la côte encore deux jours, la carte sous sa chemise, et jette l'ancre devant une entaille dans la falaise que je n'aurais jamais vue.
 
@@ -54,7 +58,7 @@ Sur les collines, des fumées, encore. Les mêmes, ou d'autres. Personne ne les 
 Sur les collines, des fumées immobiles. Personne ne les montre du doigt.
 {% endif %}
 
-Il nous faut de l'eau. Kerbrat a fait le compte des tonneaux vides : {% if sl.tonneaux_donnes %}il en manque une douzaine, ceux qui sont partis vers le négrier. On remplira aussi les marmites du cuisinier.{% else %}il y en a trop.{% endif %}
+Il nous faut de l'eau. Le tonnelier a fait le compte des tonneaux vides : {% if sl.tonneaux_donnes %}il en manque une douzaine, ceux qui sont partis vers le négrier. On remplira aussi les marmites du cuisinier.{% else %}il y en a trop.{% endif %}
 
 Ballu descend à terre avec le canot, et revient au bout de deux heures, les bottes pleines de sable.
 

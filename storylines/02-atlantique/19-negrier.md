@@ -46,6 +46,8 @@ actions:
 
       De l'autre côté, on ouvre le premier tonneau à coups de sabre. On boit à même les mains. On en descend dans la cale.
 
+      Lhuillier attache au cordage sa charpie et ses onguents. Personne ne le laissera passer ; alors il montre de loin, sur sa propre jambe, comment on panse une cheville mordue par le fer.
+
       Kerbrat montre l'ouest à l'homme au collier, le soleil couchant, et dessine du doigt une côte dans l'air.
 
       « Le Brésil. Les Portugais. Mais la côte est grande. »
@@ -63,7 +65,7 @@ actions:
     text: |
       On tend un cordage d'un bord à l'autre, et l'on fait glisser les tonneaux un par un. Les hommes grognent : c'est leur eau qui s'en va, et ils le savent. Personne ne refuse pourtant de haler.
 
-      Le More passe le dernier, avec l'autre volontaire, accroché au cordage au-dessus des requins. De l'autre côté, l'homme au collier lui tend la main pour l'aider à franchir le plat-bord.
+      Le More passe le dernier, avec l'autre volontaire, accroché au cordage au-dessus des requins. De l'autre côté, l'homme au collier lui tend la main pour l'aider à franchir le plat-bord. Il porte en bandoulière une trousse fournie par Lhuillier.
 
       Le soir, le négrier a hissé un lambeau de voile sur son tronçon de mât, et il fait route vers l'ouest, lentement. Je le regarde jusqu'à la nuit. Je ne saurai jamais s'ils ont mené ces hommes à terre, ou au marché.
 ---
@@ -99,7 +101,7 @@ Puis il regarde les hommes qui nous font face, leurs côtes, leurs chevilles en 
 « Mais saint Luc nous parle d'un homme tombé aux mains de brigands, entre Jérusalem et Jéricho. Le prêtre passa outre, et le lévite aussi. Celui qui s'arrêta était un Samaritain. Il n'a pas demandé au blessé ce qu'il avait fait. »
 
 {% if s.embarquement.repris_de_justice %}
-Un homme passe devant lui : le More. Il s'accoude au plat-bord, regarde longuement ceux d'en face, et porte la main à son cœur.
+Un homme passe devant lui : le More. Il s'accoude au plat-bord, scrute ceux d'en face, et porte la main à son cœur.
 
 « _Salam aleïkoum._ »
 

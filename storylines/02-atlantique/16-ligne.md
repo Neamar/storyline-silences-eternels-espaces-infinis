@@ -72,6 +72,4 @@ Vernier, adossé au grand mât, lève les yeux vers lui.
 
 « Laissez-nous jouer, mon frère. Un faux baptême ne fait de mal à personne. Ce sont les vrais qui engagent. »
 
-Frère Côme ouvre la bouche, et ne répond rien.
-
-Ballu attend, le bonnet entre les mains.
+Frère Côme détourne les yeux. Ballu attend, le bonnet entre les mains.
