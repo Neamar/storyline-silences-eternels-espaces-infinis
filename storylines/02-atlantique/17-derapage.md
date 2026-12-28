@@ -66,7 +66,7 @@ Vargas, lui, propose un gage : trois fusées, tirées à minuit. Le père la Lig
 {% endif %}
 
 {% if s.embarquement.repris_de_justice %}
-Les hommes du prévôt suivent, un par un, sous les huées. L'eau du baquet se trouble ; on ne la change pas.
+Les hommes du prévôt suivent, un par un, sous les huées. L'eau du baquet se trouble ; on ne la change pas. Le More passe sans un mot. Quand la planche bascule, il ferme les yeux, et ses lèvres remuent.
 {% endif %}
 
 Les dames sont descendues de la dunette. Marguerite Lestang paie son gage d'une pièce d'argent, sans sourire. Solange Ozanne paie le sien d'un baiser sur la barbe d'étoupe, et le tillac hurle. Jeanne Rivière, elle, refuse de payer : elle veut être baptisée. Elle s'assied sur la planche, les yeux brillants, et Ballu lui verse un gobelet d'eau sur la tête, avec précaution, comme s'il arrosait une fleur. Jeanne tremble légèrement.

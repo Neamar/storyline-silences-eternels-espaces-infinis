@@ -57,6 +57,12 @@ Je lui demande comment il fait.
 
 « Trois ans au pain du roi, capitaine. Après ça, plus rien ne me retourne l'estomac. »
 
-Kerbrat me rejoint au pied de l'échelle.
+Dans le coin le plus sombre, un homme ne gémit pas. Malade comme les autres, il murmure, le front contre la coque, dans une langue que personne ici ne connaît.
+
+Kerbrat me rejoint au pied de l'échelle, et suit mon regard.
+
+« Le More. Un Grenadin. Il dit qu'il est chrétien. »
+
+Puis il revient aux autres.
 
 « Quinze hommes de moins à la manœuvre. Les autres doublent leurs quarts. Ils grognent. »

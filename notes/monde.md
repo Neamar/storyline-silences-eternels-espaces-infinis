@@ -4,7 +4,7 @@
 
 France de la Renaissance, vers 1590, dans un univers aux légères touches de magie. La magie est ambiguë, jamais confirmée, à la manière des _Rois du monde_ de Jaworski : présages, superstitions, choses entrevues. Le lecteur ne sait jamais si c'était réel.
 
-Esthétique sud-américaine. La traite négrière est volontairement absente de l'histoire.
+Esthétique sud-américaine.
 
 ## Le voyage
 
