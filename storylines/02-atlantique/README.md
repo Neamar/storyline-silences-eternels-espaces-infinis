@@ -52,7 +52,7 @@ Le capitaine reçoit à sa table Kerbrat, Lhuillier, frère Côme et les passag�
 
 ### Kerbrat (0 jour)
 
-- **`09-kerbrat_carte`.** Petit-Louis apporte au capitaine un papier « tombé du coffre du second » : un routier espagnol du détroit, dessiné à la main, annoté en castillan (sondes, noms des chenaux). Anodin sur le moment ; le lecteur qui apprendra que Petit-Louis est l'agent de Daubigny comprendra qu'il fouillait les coffres. Interrogé, Kerbrat avoue avoir servi sur un navire espagnol (prisonnier ? déserteur ?) et y avoir passé le détroit ; il reste évasif sur le reste. But : semer le doute sur sa loyauté (il fait partie des suspects pour l'agent de Daubigny) et préparer le labyrinthe dans `detroit`. Le traiter en suspect (le mettre aux fers, l'écarter du commandement) dresse Ballu contre le capitaine, qui lui doit la vie. Pose `g.kerbrat_espagnol`.
+- **`09-kerbrat_carte`.** Petit-Louis apporte au capitaine un papier « tombé du coffre du second » : un routier espagnol du détroit, dessiné à la main, annoté en castillan (sondes, noms des chenaux). Anodin sur le moment ; le lecteur qui apprendra que Petit-Louis est l'agent de Daubigny comprendra qu'il fouillait les coffres. Interrogé, Kerbrat avoue avoir servi sur un navire espagnol (prisonnier ? déserteur ?) et y avoir passé le détroit ; il reste évasif sur le reste. But : semer le doute sur sa loyauté (il fait partie des suspects pour l'agent de Daubigny) et préparer le labyrinthe dans `detroit`. Le traiter en suspect (le mettre aux fers, l'écarter du commandement) dresse Ballu contre le capitaine, qui lui doit la vie. Pose `sl.carte_confisquee` et `sl.kerbrat_ecarte`.
 
 ### Les poissons volants (0 jour)
 
@@ -92,7 +92,6 @@ Le capitaine reçoit à sa table Kerbrat, Lhuillier, frère Côme et les passag�
 
 - `g.chapitre` : passé à `"detroit"` à la fin de l'arc.
 - `g.secret_diner` : le secret livré au dîner (`"naufrage"`, `"comptoir"` ou `"daubigny"`), repris plus tard par Vernier.
-- `g.kerbrat_espagnol` : le capitaine sait que Kerbrat a servi les Espagnols et passé le détroit.
 - `g.influence_vernier` : compteur caché, initialisé à l'embarquement. Monte quand le capitaine paraît faible, injuste ou échoue ; baisse quand il tient tête à Vernier avec justesse. Lu dans tout le voyage aller ; décide du sort de Vernier à la fin de `cote_espagnole`.
 
 ## Drapeaux `sl.`
@@ -104,4 +103,6 @@ Le capitaine reçoit à sa table Kerbrat, Lhuillier, frère Côme et les passag�
 - `sl.lard_jeudi` : le capitaine a accordé du lard le jeudi (`premiere_soupe`, avec Goupil). Lu par `bagarre`.
 - `sl.punition_hamon` : la punition choisie au `jugement` : `"fouet"`, `"cale"`, `"clemence"` ou `"main"` (main clouée au mât, avec Goupil seulement). Pas encore lu.
 - `sl.liaison_devinee` : le capitaine a compris, d'un regard, que Solange renseigne Vernier (`vernier_parle`). Lu au dénouement de Vernier (`s.atlantique.liaison_devinee`).
+- `sl.carte_confisquee` : le capitaine a gardé le routier espagnol de Kerbrat (`kerbrat_carte`). À lire au labyrinthe dans `detroit`.
+- `sl.kerbrat_ecarte` : le capitaine a retiré à Kerbrat ses quarts (`kerbrat_carte`) ; Ballu lui en veut. À lire dans `detroit` et `cote_espagnole` (`s.atlantique.kerbrat_ecarte`).
 - `sl.chantage` : Vernier fait chanter Côme. Lu par `detroit` au gibet (`s.atlantique.chantage`).

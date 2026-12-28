@@ -127,10 +127,10 @@ Variable cachée : **`g.influence_vernier`**, l'emprise de Vernier sur l'équipa
 
 Une ligne par storyline : de quoi elle parle, quand elle commence, quels drapeaux `g.` elle pose.
 
-Arcs principaux, enchaînés par `g.chapitre`, qui vaut le nom de l'arc en cours (`"embarquement"`, `"atlantique"`, `"detroit"`, `"cote_espagnole"`, `"comptoir"`, `"retour"`). Le premier événement de `embarquement` le pose à `"embarquement"` ; le dernier événement de chaque arc le passe à l'arc suivant. Les drapeaux `g.` restent réservés aux faits auxquels d'autres arcs réagissent (`g.or_charge`, `g.kerbrat_espagnol`…).
+Arcs principaux, enchaînés par `g.chapitre`, qui vaut le nom de l'arc en cours (`"embarquement"`, `"atlantique"`, `"detroit"`, `"cote_espagnole"`, `"comptoir"`, `"retour"`). Le premier événement de `embarquement` le pose à `"embarquement"` ; le dernier événement de chaque arc le passe à l'arc suivant. Les drapeaux `g.` restent réservés aux faits auxquels d'autres arcs réagissent (`g.or_charge`, `g.secret_diner`…).
 
 - `embarquement` : choix du cuisinier, de l'artificier, des vivres, du nombre d'hommes. Commence l'histoire. Pose `g.cuisinier`, `g.artificier` ; initialise `g.chapitre`, `g.humanite` et `g.influence_vernier`.
-- `atlantique` : prise en main du navire, premières tensions, montée de Vernier. Pose `g.kerbrat_espagnol`, `g.secret_diner`.
+- `atlantique` : prise en main du navire, premières tensions, montée de Vernier. Pose `g.secret_diner`.
 - `detroit` : le passage de Magellan, temps fort dangereux pour la coque et les hommes. Aucun drapeau `g.` prévu.
 - `cote_espagnole` : remonter la côte en évitant la marine et les postes de garde ; le sort de Vernier s'y règle.
 - `comptoir` : arrivée, comptoir au bord de la mutinerie, révélation sur l'or, choix de le charger. Pose `g.or_charge`.
