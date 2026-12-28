@@ -31,7 +31,7 @@ Ballu regarde Kerbrat, puis détourne les yeux.
 
 {% else %}
 
-Tous les regards se tournent vers lui. Piquet lève les bras au ciel.
+Tous les regards se tournent vers Piquet. Il lève les bras au ciel.
 
 « Si c'était moi, il n'en resterait plus une goutte ! »
 

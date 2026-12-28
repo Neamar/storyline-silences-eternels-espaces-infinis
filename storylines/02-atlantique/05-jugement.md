@@ -25,7 +25,7 @@ actions:
     text: |
       On passe une corde sous la coque, d'un bord à l'autre. On y attache Hamon par les poignets et les chevilles, on le hisse au bout de la vergue, et on le lâche. Ses gémissements s'arrêtent net lorsqu'il disparaît sous l'eau.
 
-      Il disparaît d'un côté. Les hommes halent. Le temps d'un _Pater_, puis d'un autre. Sur le pont, pas un mot, rien que le souffle des matelots qui tirent la corde. Hamon reparaît de l'autre bord, le dos ouvert par les coquillages de la coque. Il ne bouge plus.
+      Les hommes halent. Le temps d'un _Pater_, puis d'un autre. Sur le pont, pas un mot, rien que le souffle des matelots qui tirent la corde. Hamon reparaît de l'autre bord, le dos ouvert par les coquillages de la coque. Il ne bouge plus.
 
       Lhuillier s'agenouille, lui écrase la poitrine de ses deux mains. Hamon vomit de l'eau de mer, et sa respiration revient, faible et saccadée.
 

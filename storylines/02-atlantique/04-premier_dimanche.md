@@ -36,7 +36,7 @@ actions:
 
       Il lit en latin, puis traduit, de sa belle voix : le prophète Jonas, qui fuyait Dieu sur un navire. La tempête qui se lève. Les marins qui tirent au sort pour savoir lequel d'entre eux a attiré le malheur sur eux.
 
-      Solange Ozanne ne quitte pas le lecteur des yeux. Vernier continue :
+      Solange Ozanne ne quitte pas Vernier des yeux. Celui-ci continue :
 
       « Prenez-moi, et jetez-moi à la mer, et la mer se calmera envers vous ; car je sais que c'est à cause de moi que cette grande tempête vous est arrivée. »
 

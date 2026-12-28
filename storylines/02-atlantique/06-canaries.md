@@ -28,7 +28,7 @@ actions:
 
       Il la lit à voix haute, lentement, en détachant chaque mot : « Les hommes n'ont pas à savoir où ils vont avant d'avoir passé le détroit. » Puis il s'arrête sur la signature, et sourit.
 
-      « "J. d'Aubigny". Avec une apostrophe. Notre armateur s'est anobli depuis Nantes, on dirait. »
+      « “J. d'Aubigny”. Avec une apostrophe. Notre armateur s'est anobli depuis Nantes, on dirait. »
 
       Les rires éclatent, et la colère des hommes se tourne vers le marchand d'Angers. Mais j'entends aussi, dans les rangs : « Le capitaine obéit au marchand. »
 

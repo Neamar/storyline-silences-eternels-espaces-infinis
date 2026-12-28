@@ -37,7 +37,7 @@ actions:
 
       Marguerite Lestang accepte sans un mot. Jeanne Rivière regarde son gobelet, déjà pâle de chaleur. Lhuillier vient me trouver dans ma chambre, ce qu'il ne fait jamais.
 
-      « Mademoiselle Rivière a besoin de boire, capitaine. Plus qu'une autre. »
+      « Madame Rivière a besoin de boire, capitaine. Plus qu'une autre. »
 
       « Pourquoi ? »
 
@@ -56,7 +56,7 @@ On ne parle plus. Toutes les demi-heures, Petit-Louis retourne l'ampoulette et p
 
 Le Guen siffle entre ses dents, le visage tourné vers l'horizon, pour appeler le vent. Frère Côme le lui défend : on n'appelle pas le vent, on le demande à Dieu. Le Guen se tait. Il siffle encore, plus bas, quand le frère a tourné le dos.
 
-La chaleur moite est partout. Hommes comme femmes suent même sans faire d'efforts.
+La chaleur moite est partout. Jeanne Rivière s'évente sans relâche ; la chemise des matelots leur colle au dos.
 
 {% if g.artificier == "mauduit" %}
 

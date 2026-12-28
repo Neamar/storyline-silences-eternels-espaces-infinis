@@ -10,7 +10,7 @@ actions:
     text: |
       Vargas fait tendre des toiles sur le tillac et y étale la poudre à la pelle, en couche fine, comme un boulanger sa farine. Tout l'après-midi, il la retourne au râteau, en chantonnant.
 
-      Vers le soir, un souffle se lève du sud, le premier depuis des jours. Les hommes l'acclament. Une braise s'envole du potager.
+      Vers le soir, une brise se lève du sud, la première depuis des jours. Les hommes l'acclament. Une braise s'envole du potager.
 
       Je ne vois qu'un éclair blanc, puis la fumée. La toile la plus proche a brûlé d'un coup, et le feu a pris dans le bordé du pont. On jette des seaux pendant une demi-heure avant de l'éteindre. Le plat-bord est noir sur trois pas, et le pont est brûlé jusqu'au bois vif.
 
@@ -18,9 +18,11 @@ actions:
 
       « Une seule toile a brûlé, capitaine. Le reste de la poudre est sauf. »
 
-      Kerbrat pose son seau.
+      Kerbrat pose son seau et regarde l'artificier :
 
       « Vous avez mesuré le soleil. Pas le vent. »
+
+      À la nuit, la brise retombe, comme si elle n'était venue que pour ça.
   "Elle restera dans la Sainte-Barbe.":
     operations:
       - r.cargaison -= 10
@@ -81,4 +83,4 @@ Kerbrat nous a suivis. Il reste en haut de l'échelle.
 
 Le feu du potager n'est jamais tout à fait éteint.
 
-« Quinze pas, et pas un souffle de vent depuis une semaine, maître Kerbrat. Je vous laisse calculer le risque. »
+« Quinze pas, et pas un souffle de vent depuis deux semaines, maître Kerbrat. Je vous laisse calculer le risque. »
