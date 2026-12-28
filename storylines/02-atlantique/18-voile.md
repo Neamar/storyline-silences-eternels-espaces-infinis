@@ -31,7 +31,7 @@ actions:
 
 Atlantique Sud.
 
-Le Guen la signale depuis la grand-hune, au petit matin : une voile, au sud-est. Elle ne grandit pas, ne s'éloigne pas. À midi, elle est toujours là.
+Le Guen la signale depuis la grand-hune, au petit matin : une voile, au sud-est. Elle ne grandit pas, ne s'éloigne pas. Nous changeons de cap pour la rejoindre. À midi, elle n'a pas bougé.
 
 Nous nous en approchons dans l'après-midi. Un navire de notre taille, peut-être un peu plus petit, qui gîte sur tribord. Son grand mât est brisé à mi-hauteur, et ses voiles en lambeaux traînent dans l'eau. Il tourne lentement sur lui-même, au gré du vent.
 
