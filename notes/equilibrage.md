@@ -74,7 +74,7 @@ Famine et soif sont des événements d'interruption (poids ≥ 100) **répétabl
 | Test d'autorité     | 10    | fouet : moral −5, humanité −1, Vernier −1 ; cale : moral −10, humanité −2, Vernier +1 ; clémence : moral +5, humanité +1, Vernier +2 · Goupil : main clouée au mât : moral −15, humanité −3, Vernier +1 |
 | Canaries (mensonge) | 0     | avouer : moral −10, humanité +1, Vernier +1 ; montrer la lettre : moral −5, Vernier +2 ; « à vos postes » : moral −15, humanité −1, Vernier +1 |
 | Kerbrat             | 0     | rendre la carte : — ; la garder : — ; l'écarter du commandement : moral −10, humanité −1, Vernier +2 |
-| Poissons volants    | 0     | la poudre de l'artificier : cargaison −5, vivres +20, moral +10 ; les poissons volants seuls : vivres +5, moral +5 |
+| Poissons volants    | 0     | toujours : vivres +5, moral +5 ; en plus, la poudre de l'artificier : Mauduit cargaison −3, vivres +15, moral +5 ; Vargas cargaison −8, vivres +15, moral +10 |
 | Dîner des officiers | 0     | moral des officiers, pas de l'équipage ; Vernier +1 quand il ressort le secret                       |
 | Pot-au-Noir         | 20    | eau −15 en plus ; rationner : moral −10 ; rationner les passagères (Vernier) : moral +5, humanité −− |
 | Poudre humide (Vargas) | 0  | le laisser faire : coque −10 ; l'interdire : cargaison −10 ; éteindre le foyer : moral −5           |
