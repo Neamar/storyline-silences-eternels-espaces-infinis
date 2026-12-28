@@ -25,4 +25,4 @@ Quand Jeanne a ses crises (voir `notes/lhuillier.md`), Côme y voit une possessi
 
 ## Drapeaux
 
-État en `sl.` dans le chapitre où il naît : le chantage en `atlantique`, lu par `detroit` au gibet en `s.atlantique.` ; l'aveu en `cote_espagnole`, lu au dénouement de Vernier. Aucun drapeau `g.` prévu.
+État en `sl.` dans le chapitre où il naît : le chantage a lieu dans toutes les parties (`atlantique/chantage`), sans drapeau ; l'aveu en `cote_espagnole`, lu au dénouement de Vernier. Aucun drapeau `g.` prévu.

@@ -88,7 +88,7 @@ Le capitaine reçoit à sa table Kerbrat, Lhuillier, frère Côme et les passag�
 
 - **`16-ligne`.** Fête et baptême des novices : l'autoriser soulage le moral, l'interdire profite à Vernier.
 - **`17-derapage`** (seulement si la fête a lieu). Beuverie, passagères à bord. Vernier gagne les hommes. Dans le désordre, il met la main sur les lettres d'ordination de frère Côme et reconnaît la main d'un faussaire (si la fête est interdite, il les trouve la nuit de la Ligne, sans indice dans `ligne` : il le dit lui-même dans `chantage`).
-- **`17-chantage`.** Vernier fait chanter Côme plutôt que de le dénoncer (voir `notes/come.md`).
+- **`17-chantage`.** Vernier fait chanter Côme plutôt que de le dénoncer (voir `notes/come.md`). Toujours affiché : le chantage a lieu dans toutes les parties, sans drapeau.
 
 ### 5. Une voile au loin (15 jours, dans `voile`)
 
@@ -120,4 +120,4 @@ Le capitaine reçoit à sa table Kerbrat, Lhuillier, frère Côme et les passag�
 - `sl.kerbrat_surveille` : rétabli sous la surveillance de Ballu (`releve`). Lu par `cote_espagnole` pour le bluff.
 - `sl.passageres_rationnees` : le capitaine a rationné l'eau des passagères, sur la suggestion de Kerbrat (`calme_plat`). Lhuillier a protesté pour Jeanne : de quoi déclencher sa première crise.
 - `sl.fete_ligne` : le capitaine a autorisé le baptême de la Ligne (`ligne`). Déclenche `derapage`.
-- `sl.chantage` : Vernier fait chanter Côme. Lu par `detroit` au gibet (`s.atlantique.chantage`).
+- `sl.lettre_montree` : le capitaine a montré la lettre de Daubigny aux hommes, et Vernier l'a lue (`canaries`). Lu par `chantage` (fausse piste sur les lettres).

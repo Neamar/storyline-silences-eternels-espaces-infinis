@@ -21,6 +21,7 @@ actions:
       « Une vérité, capitaine. C'est un début. »
   "[Montrer la lettre de l'armateur]":
     operations:
+      - sl.lettre_montree = true
       - r.moral -= 5
       - g.influence_vernier += 2
     text: |
