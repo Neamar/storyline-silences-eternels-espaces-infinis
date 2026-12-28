@@ -26,25 +26,15 @@ actions:
 Petit-Louis a dressé la table dans ma chambre : une nappe, les gobelets d'étain, et le chandelier vissé au plateau, à cause du roulis. Mes invités ne sont pas encore là. Je me sers un verre de vin, puis un second.
 
 {% if NOT sl.destination_revelee %}
-
 Depuis Tenerife, je revois les visages des hommes sur le tillac, quand Vernier a parlé à ma place.
-
 {% elif sl.punition_hamon == "fouet" %}
-
 Depuis le jugement, j'entends encore les hommes compter les coups à mi-voix.
-
 {% elif sl.punition_hamon == "cale" %}
-
 Depuis le jugement, je n'entends plus que le silence sur le pont, quand Hamon était sous la quille.
-
 {% elif sl.punition_hamon == "main" %}
-
 Depuis le jugement, j'entends encore le cri de Hamon, et le bruit du couteau qui entre dans les chairs et dans le bois.
-
 {% else %}
-
 Depuis le jugement, j'entends encore les rires, à l'avant, et le nom de l'Avocat.
-
 {% endif %}
 
 Je vide mon verre. Petit-Louis me regarde faire, puis remet la cruche à sa place, sans rien dire.
@@ -66,13 +56,9 @@ Lhuillier rit dans sa barbe. Solange Ozanne pose la main sur le bras de Jeanne.
 « Laissez-les donc s'asseoir, ma chère. Nous avons plusieurs mois pour nos questions et leurs réponses. »
 
 {% if g.cuisinier == "piquet" %}
-
 Piquet a tué une poule pour l'occasion ; elle arrive rôtie, au lard et aux oignons, et Jeanne applaudit.
-
 {% else %}
-
 Goupil a consenti à tuer une poule pour l'occasion. Il l'a fait bouillir jusqu'à ce qu'elle n'ait plus aucun goût.
-
 {% endif %}
 
 Frère Côme se lève pour le bénédicité. Nous baissons la tête.

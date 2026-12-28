@@ -59,21 +59,15 @@ Le Guen siffle entre ses dents, le visage tourné vers l'horizon, pour appeler l
 La chaleur moite est partout. Jeanne Rivière s'évente sans relâche ; la chemise des matelots leur colle au dos.
 
 {% if g.artificier == "mauduit" %}
-
 Mauduit a poissé ses barils dès le début de notre voyage, pour protéger la poudre de l'air extérieur. Et chaque matin, comme depuis Nantes, il descend à la Sainte-Barbe les retourner d'un quart de tour.
 
 « C'est comme un blessé. Ça se retourne, pour pas pourrir par en dessous. »
-
 {% endif %}
 
 {% if sl.kerbrat_ecarte %}
-
 Kerbrat ne prend plus de quart, mais il compte encore l'eau. Il monte me le dire sans me regarder.
-
 {% else %}
-
 Kerbrat me rejoint sur la dunette.
-
 {% endif %}
 
 « {{ r.eau }} jours d'eau, capitaine. À ration entière. »
@@ -81,13 +75,9 @@ Kerbrat me rejoint sur la dunette.
 Il tourne les yeux vers l'ombre de la dunette, où les passagères se sont abritées.
 
 {% if sl.kerbrat_ecarte %}
-
 « Elles ne manœuvrent pas. Moi non plus, maintenant. »
-
 {% else %}
-
 « Elles ne manœuvrent pas. »
-
 {% endif %}
 
 Sur le tillac, des hommes ont entendu, et hochent la tête.

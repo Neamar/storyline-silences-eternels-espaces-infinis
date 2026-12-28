@@ -32,13 +32,9 @@ Vernier s'est approché, son biscuit à la main. Il le retourne, comme pour l'ex
 Il mord dedans et grimace.
 
 {% if sl.lard_jeudi %}
-
 « Heureusement, jeudi approche. »
-
 {% else %}
-
 « Mais les comptes de maître Goupil nous ramèneront vivants, n'est-ce pas ? »
-
 {% endif %}
 
 Kerbrat ramasse le couteau et le glisse à sa ceinture.

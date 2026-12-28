@@ -63,9 +63,7 @@ C'est Vernier qui répond pour moi.
 « Parce que nous n'allons pas aux Antilles, mes amis. Nous allons à la mer du Sud, par le détroit de Magellan, là où les Espagnols pendent les Français à leurs vergues. Six mois de mer, si Dieu le veut. Le capitaine le sait depuis Nantes. »
 
 {% if NOT s.embarquement.repris_de_justice %}
-
 « Et à trente, mes amis. Magellan en avait deux cents, et il n'est pas revenu. »
-
 {% endif %}
 
 J'accuse le coup, surpris. Comment sait-il ? Il continue :
@@ -77,7 +75,6 @@ Je le fais taire d'une main sur la poitrine, interrompant sa phrase, mais tout l
 Sur la dunette, Solange Ozanne regarde la mer.
 
 {% if g.cuisinier == "goupil" %}
-
 Goupil se fraie un chemin jusqu'à moi, sa tablette sous le bras. Il est pâle.
 
 « Mes comptes sont faits pour les Antilles, capitaine. Si c'est le détroit, il faut réduire la ration. Dès ce soir. »
@@ -85,13 +82,10 @@ Goupil se fraie un chemin jusqu'à moi, sa tablette sous le bras. Il est pâle.
 Il l'a dit assez fort pour que tous l'entendent.
 
 {% if sl.lard_jeudi %}
-
 « Et le lard du jeudi ? » demande quelqu'un.
 
 Goupil ne répond pas, mais pince les lèvres.
-
 {% endif %}
-
 {% endif %}
 
 Tous les regards sont sur moi.

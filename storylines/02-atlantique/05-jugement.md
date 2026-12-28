@@ -66,21 +66,15 @@ Au matin, tout l'équipage est rassemblé sur le pont. Les passagères se tienne
 Kerbrat énonce la faute, sans hausser la voix.
 
 {% if g.cuisinier == "piquet" %}
-
 « Abandon de quart. Vol du vin de l'équipage. »
-
 {% else %}
-
 « Couteau tiré contre un homme d'équipage. »
-
 {% endif %}
 
 Avant que je puisse parler, Vernier fait un pas hors du rang.
 
 {% if s.embarquement.repris_de_justice %}
-
 Derrière lui, les hommes du prévôt se sont rangés en bloc. Ils ne rient pas. Quinze hommes sortis des geôles de Nantes, qui n'ont rien à perdre : je me surprends à compter ceux qui portent un couteau à la ceinture.
-
 {% endif %}
 
 « Le capitaine permet-il qu'un homme parle pour lui ? À terre, même un faussaire a droit à un avocat. J'en sais quelque chose. »
@@ -88,23 +82,17 @@ Derrière lui, les hommes du prévôt se sont rangés en bloc. Ils ne rient pas.
 Quelques rires. Je n'ai pas le temps de répondre ; il a déjà commencé.
 
 {% if g.cuisinier == "piquet" AND sl.vin_sous_cle %}
-
 « Abandon de quart, soit. Mais le vol ? La porte de la soute était fermée à clé, et on l'a ouverte sans forcer la serrure. Hamon n'a pas de clé. Qui en a une, capitaine ? Vous le savez aussi bien que moi. »
 
 Il me regarde droit dans les yeux. Les hommes, eux, se tournent vers Kerbrat qui soutient leurs regards, la mâchoire serrée.
-
 {% elif g.cuisinier == "piquet" %}
-
 « Abandon de quart, soit. Mais le vol ? Hamon vous l'a dit : le tonneau coulait quand il est descendu. Un ivrogne ment mal, capitaine. Cherchez plutôt qui, à bord, sait ouvrir un tonneau sans bruit. »
 
 Il me regarde droit dans les yeux. Les hommes, eux, se tournent vers Piquet, qui ouvre la bouche, et la referme.
-
 {% else %}
-
 « Couteau tiré, soit. Mais qui l'a fait tirer ? Ce garçon a faim. Nous avons tous faim. Les comptes de maître Goupil sont justes, je n'en doute pas ; mais nos ventres ne peuvent pas tous avoir tort. »
 
 Goupil serre sa tablette contre lui. Les hommes ne rient pas, cette fois. Ils hochent la tête.
-
 {% endif %}
 
 « On ne punit pas un homme pour le crime d'un autre, capitaine. Ou alors, il faut punir tout le navire. »
@@ -114,11 +102,9 @@ Kerbrat se tourne vers moi.
 « À terre, il y a des juges. Ici, il y a le capitaine. »
 
 {% if g.cuisinier == "goupil" %}
-
 Puis, plus bas, pour moi seul :
 
 « Couteau tiré, c'est la main clouée au mât, avec la même lame. C'est la vieille coutume d'Oléron. Je ne dis pas qu'il faut. Je dis qu'elle existe. »
-
 {% endif %}
 
 Hamon ne lève pas les yeux.

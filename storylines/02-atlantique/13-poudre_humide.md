@@ -37,19 +37,15 @@ actions:
       - r.moral -= 5
     text: |
       {% if g.cuisinier == "piquet" %}
-
       Piquet lève les bras au ciel.
 
       « Éteindre mon feu ! Autant m'éteindre moi ! »
 
       Il noie ses braises en gémissant, comme on enterre un ami.
-
       {% else %}
-
       Goupil noie ses braises sans un mot, puis sort sa tablette.
 
       « Pas de bois brûlé aujourd'hui. Ça nous servira plus tard. »
-
       {% endif %}
 
       Les hommes mâchent leur biscuit froid dans la chaleur, en regardant la poudre sécher sur les toiles. Au soir, Vargas la remet en barils et en frappe un du plat de la main.

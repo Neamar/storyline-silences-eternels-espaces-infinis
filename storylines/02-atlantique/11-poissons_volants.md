@@ -24,13 +24,9 @@ actions:
       « Des feux de joie. Pour des poissons. »
 
       {% if g.cuisinier == "piquet" %}
-
       Piquet en fait griller la moitié sur le potager, et sale le reste en chantant. Pour une fois, personne ne compte les rations.
-
       {% else %}
-
       Goupil sale tout, jusqu'à la dernière bonite. Puis, après un long calcul sur sa tablette, il en fait griller une par homme. Les hommes l'acclament pour la première fois.
-
       {% endif %}
   "Allez-y, maître Mauduit.":
     condition: g.artificier == "mauduit"
@@ -50,13 +46,9 @@ actions:
       « Trois livres de poudre. Deux cents livres de poisson. »
 
       {% if g.cuisinier == "piquet" %}
-
       Piquet en fait griller la moitié sur le potager, et sale le reste en chantant. Pour une fois, personne ne compte les rations.
-
       {% else %}
-
       Goupil sale tout, jusqu'à la dernière bonite. Puis, après un long calcul sur sa tablette, il en fait griller une par homme. Les hommes l'acclament pour la première fois.
-
       {% endif %}
   "Les poissons volants suffiront. La poudre est pour le comptoir.":
     text: |
@@ -82,11 +74,7 @@ Je me penche par-dessus le plat-bord. Sous la surface, des ombres rapides filent
 L'artificier me rejoint, et regarde l'eau avec moi.
 
 {% if g.artificier == "vargas" %}
-
 « Capitaine, j'ai dans la Sainte-Barbe quelques fusées destinées au comptoir. Pour célébrer, peut-être, ou pour effrayer les sauvages. Si vous me laissez les tirer, je vous mets ce banc dans un filet, et je vous offre le spectacle en prime. »
-
 {% else %}
-
 « Un petit baril de poudre, capitaine. Je vous les fais remonter. »
-
 {% endif %}

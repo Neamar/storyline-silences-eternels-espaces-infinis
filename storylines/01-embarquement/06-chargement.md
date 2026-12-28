@@ -48,19 +48,15 @@ Le commis se tourne vers moi.
 « Les vivres sont votre affaire, capitaine. La cargaison est celle de monsieur d'Aubigny. Tout ce que vous renverrez, il le verra revenir. »
 
 {% if g.cuisinier == "piquet" %}
-
 Piquet suit des yeux les tonneaux de vin qui passent devant lui.
 
 « Du vin pour le comptoir… Quel dommage de le laisser partir si loin. Si vous renvoyez quelque chose, capitaine, renvoyez les fèves. Personne ne les regrettera. »
-
 {% else %}
-
 Goupil a déjà fait ses comptes, à la craie, sur le couvercle d'un tonneau.
 
 « Il y a là de quoi aller aux Antilles et en revenir deux fois. Si c'est bien aux Antilles que nous allons, capitaine, renvoyez donc les fèves. »
 
 Il me regarde, attendant une réponse.
-
 {% endif %}
 
 Ballu croise les bras.

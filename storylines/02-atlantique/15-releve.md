@@ -57,8 +57,7 @@ Personne ne rit, mais personne ne le contredit non plus.
 Je sais que la fatigue me ressaisira.
 
 Je fais appeler Kerbrat. Il se tient devant moi, les mains dans le dos, et attend. Il ne demandera rien.
+
 {% if sl.kerbrat_soupconne %}
-
 Il y a trois jours, devant la file de l'eau, je l'ai regardé comme on regarde un traître. Cette nuit, il a sauvé mon navire.
-
 {% endif %}

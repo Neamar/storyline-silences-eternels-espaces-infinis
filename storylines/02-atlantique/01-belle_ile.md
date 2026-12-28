@@ -60,9 +60,7 @@ Dans ma chambre, sous la dunette, je brise le cachet de Daubigny, une ancre somm
 Le paraphe occupe à lui seul le tiers de la page.
 
 {% if r.cargaison < 100 %}
-
 « Ce qui manquera sera retenu sur votre part. » Je repense aux lignes que le commis a rayées sur sa liste, à Paimbœuf, et à ce qu'il écrivait dans la marge.
-
 {% endif %}
 
 Je fais appeler Kerbrat. Il lit la lettre debout, puis se penche sur la carte. Il ne cherche pas l'endroit : son doigt s'y pose tout de suite, et ses yeux voient au-delà de la carte.

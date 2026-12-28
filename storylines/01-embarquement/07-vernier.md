@@ -31,9 +31,7 @@ Thibaut Vernier a quarante ans, un manteau de drap élimé mais brossé, et des 
 « Alors c'est elle. On en parle beaucoup, dans les prisons de Nantes. Vous seriez surpris de ce qu'on y raconte, capitaine. »
 
 {% if sl.repris_de_justice %}
-
 Dans l'ombre du gaillard, quelques-uns des hommes du prévôt se sont approchés. L'un d'eux le salue à mi-voix ; Vernier lui répond par son prénom, puis il les nomme tous, l'un après l'autre, comme on fait l'appel.
-
 {% endif %}
 
 Le commis de Daubigny passe près de lui, sa liste à la main. Vernier y jette un œil par-dessus son épaule, s'attarde sur la signature, et sourit.

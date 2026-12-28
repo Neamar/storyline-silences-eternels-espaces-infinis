@@ -30,19 +30,13 @@ actions:
       Pendant deux jours, le potager ne cuit plus rien d'autre. L'eau bout dans le chaudron, s'évapore pour un tiers, et ce qui reste a le goût du bois brûlé. Mais elle ne sent plus.
 
       {% if g.artificier == "mauduit" %}
-
       Mauduit en boit le premier gobelet devant tous, et le repose sans un mot.
-
       {% endif %}
 
       {% if g.cuisinier == "piquet" %}
-
       Piquet y verse un trait de vin, « pour le goût, capitaine, rien que pour le goût », et les hommes trouvent l'eau moins mauvaise. Le tonneau de vin, lui, baisse encore.
-
       {% else %}
-
       Goupil y cuit sa bouillie, faute d'autre eau. « Même l'eau a le goût de sa cuisine, maintenant », soupire un matelot.
-
       {% endif %}
 ---
 
@@ -59,9 +53,7 @@ Il approche la lanterne du fond du tonneau. Au fer rouge, dans le bois, une ancr
 Derrière lui, deux matelots ont vu la marque. Ils ne disent rien. Ce soir, tout l'entrepont saura que nous buvons l'eau des morts.
 
 {% if g.artificier == "mauduit" %}
-
 Mauduit est descendu derrière nous. Il regarde l'eau, sans se boucher le nez.
 
 « À La Rochelle, on la faisait bouillir. Ceux qui l'ont bue comme ça, on les a enterrés. »
-
 {% endif %}

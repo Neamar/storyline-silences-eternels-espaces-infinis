@@ -55,7 +55,6 @@ La houle est tombée avec le vent du nord. Pour la première fois depuis Paimbœ
 Dans un coin, Petit-Louis fait courir une fève sous trois gobelets d'étain, si vite que les matelots perdent leur biscuit à chaque coup. Ballu, qui vient de perdre le sien, rit plus fort que les autres. Frère Côme fronce les sourcils.
 
 {% if g.cuisinier == "piquet" %}
-
 On sent la soupe de Piquet depuis la dunette : ail, lard fumé, un fond de vin. Les hommes font la queue devant le foyer, l'écuelle tendue, et Piquet sert en parlant fort.
 
 « Du lard de Bayonne, mes agneaux ! Le même que je servais à monseigneur l'amiral de Joyeuse, paix à son âme. Il me disait : “Piquet, sans toi, je mangerais comme un huguenot.” »
@@ -71,23 +70,17 @@ Piquet a l'oreille fine.
 « L'évaporation, capitaine ! Plus on descend vers le sud, plus le soleil a soif. »
 
 « Il pleut depuis Belle-Île », dit Kerbrat.
-
 {% else %}
-
 Goupil a préparé une bouillie de fèves, grise et sans sel. Il la sert avec une louche qu'il arase du pouce, et chaque écuelle reçoit exactement la même part. À côté du foyer pend une ardoise couverte de chiffres à la craie.
 
 « Une livre et demie de biscuit par homme et par jour, une écuelle de fèves. Le lard, c'est le dimanche. »
 
 {% if sl.destination_revelee %}
-
 Il a refait ses comptes depuis Belle-Île, et me le dit à voix basse :
 
 « Le Pérou, ce n'est pas les Antilles, capitaine. J'ai retiré une once de biscuit à chacun. Personne ne s'en est encore aperçu. »
-
 {% else %}
-
 Ses comptes sont faits pour les Antilles. Je ne le détrompe pas.
-
 {% endif %}
 
 Un matelot goûte, grimace, et jette le reste par-dessus bord. Goupil prend sa craie.
@@ -95,19 +88,14 @@ Un matelot goûte, grimace, et jette le reste par-dessus bord. Goupil prend sa c
 « Une ration perdue. »
 
 {% if g.artificier == "mauduit" %}
-
 Mauduit, lui, racle le fond de son écuelle, puis la lèche, consciencieusement. Trente ans de sièges, il a dû manger pire.
-
 {% else %}
-
 Vargas touille sa bouillie du bout de sa cuillère, la contemple, et soupire.
 
 « _Esse oportet ut vivas, non vivere ut edas._ Il faut manger pour vivre, et non vivre pour manger. Cicéron. J'ignorais que maître Goupil l'avait lu. »
-
 {% endif %}
 
 Ballu mâche longtemps, sans rien dire. Kerbrat repose sa cuillère.
 
 « Ça tient au corps. »
-
 {% endif %}

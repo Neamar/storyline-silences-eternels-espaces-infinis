@@ -29,11 +29,9 @@ Des hommes ont sauté. Ils nagent vers nous. Une main sort de l'eau et s'accroch
 Un éclair, et le tonnerre aussitôt. La lumière montre un visage sous la main, ruisselant, paniqué. Je le connais. Je ne sais pas d'où.
 
 {% if g.secret_diner == "naufrage" %}
-
 « Vous n'êtes pas revenu, capitaine. »
 
 L'homme qui se noie n'a pas ouvert la bouche. C'est ma voix, ce soir, à table.
-
 {% endif %}
 
 Je ferme les yeux et lève la rame.
