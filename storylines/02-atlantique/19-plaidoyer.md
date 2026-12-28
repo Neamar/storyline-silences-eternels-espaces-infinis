@@ -8,7 +8,7 @@ actions:
     operations:
       - sl.negrier_aborde = true
     text: |
-      Kerbrat donne ses ordres avant que j'aie fini ma phrase. Jeanne Rivière ferme les yeux.
+      Kerbrat donne ses ordres avant que j'aie fini ma phrase. Jeanne Rivière ferme les yeux et murmure un merci.
 
       Ballu fait distribuer les piques et les arquebuses. {% if g.artificier == "vargas" %}Vargas{% else %}Mauduit{% endif %} fait charger les couleuvrines de tribord.
 
