@@ -28,7 +28,7 @@ Le frère de Lhuillier faisait partie de l'équipage abandonné lors du naufrage
 
 ## Points ouverts
 
-- Où placer la première crise de Jeanne, et la découverte de l'alcool.
+- Où placer la première crise de Jeanne (candidat retenu : la nuit du feu Saint-Elme ; elle tremble déjà au baptême de `atlantique/derapage`), et la découverte de l'alcool.
 - La scène de l'alambic avec Vargas : début d'incendie, ou le capitaine qui les surprend ?
 - Le moment et la forme de la confrontation sur le frère.
 

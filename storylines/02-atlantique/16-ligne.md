@@ -62,7 +62,7 @@ Mauduit, trente ans de sièges et pas une traversée. Il n'a pas entendu son nom
 Vargas, qui proteste qu'à Florence on n'est baptisé qu'une fois, et qu'il l'a été par un évêque.
 {% endif %}
 
-« Et les dames, capitaine. À moins qu'elles ne paient leur gage : une bouteille chacunes, pour l'équipage. »
+« Et les dames, capitaine. À moins qu'elles ne paient leur gage ! »
 
 Frère Côme s'est approché. Il est blême.
 
