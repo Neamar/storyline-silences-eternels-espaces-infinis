@@ -52,15 +52,15 @@ Le capitaine reçoit à sa table Kerbrat, Lhuillier, frère Côme et les passag�
 
 ### Kerbrat (0 jour)
 
-- **`09-kerbrat_carte`.** Petit-Louis apporte au capitaine un papier « tombé du coffre du second » : un routier espagnol du détroit, dessiné à la main, annoté en castillan (sondes, noms des chenaux). Anodin sur le moment ; le lecteur qui apprendra que Petit-Louis est l'agent de Daubigny comprendra qu'il fouillait les coffres. Interrogé, Kerbrat avoue avoir servi sur un navire espagnol (prisonnier ? déserteur ?) et y avoir passé le détroit ; il reste évasif sur le reste. But : semer le doute sur sa loyauté (il fait partie des suspects pour l'agent de Daubigny) et préparer le labyrinthe dans `detroit`. Le traiter en suspect (le mettre aux fers, l'écarter du commandement) dresse Ballu contre le capitaine, qui lui doit la vie. Pose `sl.carte_confisquee` et `sl.kerbrat_ecarte`.
+- **`09-kerbrat_carte`.** Petit-Louis apporte au capitaine un papier « tombé du coffre du second » : un routier espagnol du détroit, dessiné à la main, annoté en castillan (sondes, noms des chenaux). Anodin sur le moment ; le lecteur qui apprendra que Petit-Louis est l'agent de Daubigny comprendra qu'il fouillait les coffres. Interrogé, Kerbrat avoue avoir servi sur un navire espagnol (prisonnier ? déserteur ?) et y avoir passé le détroit ; il reste évasif sur le reste. But : semer le doute sur sa loyauté (il fait partie des suspects pour l'agent de Daubigny) et préparer le labyrinthe dans `detroit`. Le traiter en suspect (lui retirer ses quarts) dresse Ballu contre le capitaine, qui lui doit la vie. Pose `sl.carte_confisquee` et `sl.kerbrat_ecarte`.
 
 ### Les poissons volants (0 jour)
 
 - **`10-poissons_volants`.** Juste avant le Pot-au-Noir, une éclaircie. La nuit, attirés par les fanaux, des poissons volants s'abattent sur le pont, certains par les sabords ; au matin, les hommes les ramassent en riant, et y voient un présage heureux. Derrière eux, un banc de bonites, trop profond pour les lignes. L'artificier propose d'y employer la poudre du comptoir :
   - **Mauduit** : une charge lestée, jetée au milieu du banc ; l'explosion sourde fait remonter le poisson assommé. « Trois livres de poudre. Deux cents livres de poisson. »
-  - **Vargas** : des feux d'artifice tirés au ras de l'eau, pour rabattre le banc vers les filets. Plus beau, les passagères applaudissent ; il cite Tartaglia, et Kerbrat grince.
+  - **Vargas** : des feux d'artifice tirés au ras de l'eau, pour rabattre le banc vers les filets. Plus beau, les passagères applaudissent ; il cite Biringuccio, et Kerbrat grince.
 
-  Puiser dans la cargaison pour l'ordinaire du bord, ou se contenter des poissons volants : le dilemme de la cargaison en petit, sans la pression de la famine. Donne enfin un rôle à l'artificier.
+  Puiser dans la cargaison pour l'ordinaire du bord, ou se contenter des poissons volants : le dilemme de la cargaison en petit, sans la pression de la famine. Deux actions, selon l'artificier : Mauduit est économe (cargaison −3), Vargas coûte plus cher mais remonte davantage le moral (cargaison −8). Donne enfin un rôle à l'artificier.
 
 ### 3. Le Pot-au-Noir (20 jours, dans `calme_plat`)
 

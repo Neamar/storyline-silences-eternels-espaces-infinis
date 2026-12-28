@@ -57,8 +57,6 @@ Kerbrat entre, voit la carte sur la table, et s'arrête. {% if sl.vin_sous_cle %
 
 « Mon coffre ferme à clé, capitaine. »
 
-Je cherche Petit-Louis des yeux. Il est déjà reparti.
-
 « Vous avez servi les Espagnols, maître Kerbrat. »
 
 « Oui. »
@@ -71,7 +69,7 @@ Il n'ajoute rien. Je pose le doigt sur la croix.
 
 « Et cette ville ? »
 
-« Ils l'avaient appelée du nom de leur roi. Quand nous sommes repassés, il n'y avait plus personne. »
+« Ils l'avaient appelée du nom de leur roi. Quand nous sommes passés, il n'y avait plus personne. »
 
 « Plus personne ? »
 

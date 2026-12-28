@@ -93,4 +93,4 @@ Lhuillier déplie sa serviette.
 
 « C'est le roulis, maître Lhuillier. Il me fait perdre le fil. »
 
-Ce soir, la mer est d'huile. Tous les regards se tournent vers moi.
+Ce soir, la mer est d'huile, mais personne ne le contredit.

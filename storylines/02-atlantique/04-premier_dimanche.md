@@ -10,6 +10,7 @@ actions:
       - g.influence_vernier -= 1
     text: |
       Vernier s'incline, recule d'un pas, et se tait.
+
       Frère Côme me jette un regard où il y a plus que de la reconnaissance. Il lit lui-même l'épître et l'évangile du jour, puis récite le _Pater_ et l'_Ave_, d'une voix forte, sans quitter des yeux son bréviaire. Les hommes répondent, de plus en plus bas.
 
       En se dispersant, l'un d'eux grommelle :
