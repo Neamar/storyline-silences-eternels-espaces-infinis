@@ -13,6 +13,10 @@ Le moral à 0 est pardonné une fois : c'est la grève (`greve`, poids 120). La 
 - **`greve`** (`r.moral <= 0`, poids 120, une seule fois). Les hommes s'assoient sur le tillac et refusent la manœuvre ; Jacquot (ou un gabier, sans les repris de justice) parle, Vernier se tient un pas en retrait. Chaque action fait remonter le moral, et Vernier gagne de l'influence dans tous les cas : céder (vin du comptoir, repos), fouetter le meneur, promettre une part du retour (`sl.part_promise`), ou laisser parler Vernier, qui calme les hommes devant tous.
 - **`soif`** (`r.eau <= 0`, poids 110, plus urgente que la faim). Boisseau, le tonnelier (présenté dans `atlantique/eau_croupie`), a sondé les tonneaux : tous sonnent creux. Kerbrat compte les issues sur ses doigts. Le vin du comptoir (l'ivresse, et Vernier qui parle), l'eau de mer distillée par l'artificier dans le chaudron du cuisinier, en brûlant le bois du navire (Vargas cite della Porta, _Magia naturalis_, 1589), ou l'eau de mer bue telle quelle (un novice voit une côte qui n'existe pas).
 
+## La fin : `end/mutinerie`
+
+De nuit, le capitaine est jeté à la cale ; Ballu a résisté, Kerbrat non. Petit-Louis lui descend une tasse d'eau par la grille si `g.humanite > -3` (seuil à régler). Au matin, Vernier le met seul dans le canot (« Vous connaissez le chemin, capitaine »), Solange Ozanne à son bras ; Kerbrat reste à la barre, pour la vie de Ballu. Écho inversé du naufrage passé : cette fois, c'est le capitaine qui regarde partir le navire.
+
 ## Drapeaux `sl.`
 
 - `sl.chat_mange` : Maître Moustache a disparu, à la première famine (`chat`). Lu par les chapitres qui mentionnent le chat (`s.crises.chat_mange`).

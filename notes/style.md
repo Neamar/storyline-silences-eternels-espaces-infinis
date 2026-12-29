@@ -37,4 +37,4 @@ Adapter le texte aux choix passés avec `{% if %}` (cuisinier, artificier, repri
 
 - Une ligne vide avant `{% if %}` et après `{% endif %}`, comme autour d'un paragraphe ; aucune à l'intérieur du bloc, ni autour de `{% elif %}` et `{% else %}`. Le moteur retire chaque balise seule sur sa ligne.
 - Guillemets français « » ; à l'intérieur d'une réplique, “ ”.
-- Italique pour les noms de navires et le latin (_Sainte Bénédicte d'Angers_, _amen_).
+- Italique pour les noms de navires et le latin (_Sainte Bénédicte d'Angers_, _amen_), et pour un mot prononcé avec ironie, avec parcimonie (« Une nuit dans la cale, _capitaine_. »).
