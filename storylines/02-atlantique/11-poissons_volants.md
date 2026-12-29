@@ -4,7 +4,6 @@ trigger:
 on_display:
   - sl.etape = 12
   - r.vivres += 5
-  - r.moral += 5
 actions:
   "Allez-y, Vargas. Que les dames aient leur spectacle.":
     condition: g.artificier == "vargas"

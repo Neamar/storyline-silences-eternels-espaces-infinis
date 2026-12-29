@@ -4,13 +4,13 @@ trigger:
 on_display:
   - sl.etape = 14
 actions:
-  "[Faire jeter le tonneau à la mer]":
+  "[Faire jeter les tonneaux à la mer]":
     operations:
-      - r.eau -= 15
+      - r.eau -= 25
     text: |
-      Il faut quatre hommes pour le hisser par-dessus le plat-bord. Le tonneau flotte un moment, debout, sa marque tournée vers nous, puis il s'éloigne avec une lenteur exaspérante, faute de vent.
+      Il faut quatre hommes pour hisser chaque tonneau par-dessus le plat-bord. Ceux-ci flottent un moment, debout, leurs marques tournées vers nous, puis ils s'éloignent avec une lenteur exaspérante, faute de vent.
 
-      Les hommes le suivent des yeux jusqu'à ce qu'il ne soit plus qu'un point sur l'eau. Personne ne se signe, mais personne ne parle non plus.
+      Les hommes les suivent des yeux jusqu'à ce qu'il ne soient plus que des points sur l'eau.
   "Filtrez-la dans un linge. On la boira.":
     operations:
       - r.moral -= 5
@@ -24,8 +24,9 @@ actions:
       Frère Côme dit les prières. Dans les rangs, quelqu'un murmure : « L'eau des morts. »
   "Faites-la bouillir sur le potager.":
     operations:
-      - r.eau -= 5
+      - r.eau -= 10
       - r.vivres -= 10
+      - r.moral -= 5
     text: |
       Pendant deux jours, le potager ne cuit plus rien d'autre. L'eau bout dans le chaudron, s'évapore pour un tiers, et ce qui reste a le goût du bois brûlé. Mais elle ne sent plus.
 

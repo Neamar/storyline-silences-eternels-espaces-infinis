@@ -5,8 +5,6 @@ trigger:
   weight: 2
 actions:
   "Aux fers. Il sera jugé demain, devant tout l'équipage.":
-    text: |
-      Ballu traîne Hamon jusqu'aux fers, au pied du grand mât. Tanguy crache un peu de sang par-dessus le bord, et retourne mastiquer son biscuit.
 ---
 
 Midi. Goupil distribue le biscuit sur le tillac, une galette par homme, et coche chaque nom sur sa tablette. Le biscuit est dur comme une brique, et les charançons y ont creusé leurs galeries ; les hommes le cognent contre le plat-bord avant d'y mordre.

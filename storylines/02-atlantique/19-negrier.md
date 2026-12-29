@@ -6,7 +6,7 @@ trigger:
 actions:
   "Nous ne pouvons rien pour eux. Éloignez-nous.":
     operations:
-      - r.moral -= 5
+      - r.moral -= 10
       - g.humanite -= 2
     text: |
       Kerbrat ne traduit pas. L'homme au collier comprend quand même. Il nous regarde larguer nos voiles, prendre le vent, et s'éloigner, sans un geste.
@@ -72,7 +72,7 @@ actions:
 
 Kerbrat nous met en panne sous le vent du négrier, et c'est lui qui dérive vers nous, lentement, avec son odeur. Quand il est à portée de voix, on voit enfin son pont.
 
-Ils sont une vingtaine sur le pont, peut-être plus, si maigres qu'on leur voit le jour entre les côtes. Ils tiennent des sabres, une pique, des barres de fer. Certains ont encore des fers aux chevilles, la chaîne brisée. À la grand-vergue pend un corps en chemise, le visage blanc, qui tourne avec la brise.
+Ils sont une vingtaine d'hommes noirs sur le pont, peut-être plus, si maigres qu'on leur voit le jour entre les côtes. Ils tiennent des sabres, une pique, des barres de fer. Certains ont encore des fers aux chevilles, la chaîne brisée. À la grand-vergue pend un corps en chemise, le visage blanc, qui tourne avec la brise.
 
 En dessous, dans la cale, d'autres voix. Beaucoup d'autres.
 

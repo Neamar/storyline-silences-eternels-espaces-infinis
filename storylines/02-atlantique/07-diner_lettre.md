@@ -18,7 +18,7 @@ actions:
     text: |
       Kerbrat soutient mon regard, puis lâche, comme à regret :
 
-      « "Le trois de mars." C'est ainsi qu'on date, chez les Espagnols. »
+      « “Le trois de mars.” C'est ainsi qu'on date, chez les Espagnols. »
 
       « Mon mari vit parmi eux depuis trois ans, maître Kerbrat, dit Marguerite. On prend les manières de ses voisins. »
 
