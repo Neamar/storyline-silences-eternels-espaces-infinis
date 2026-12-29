@@ -3,6 +3,7 @@ trigger:
   condition: sl.etape == 15
 on_display:
   - sl.etape = 16
+  - CHARACTER "Mathurin Boisseau" "Le tonnelier, gardien de l'eau du bord."
 actions:
   "[Faire jeter les tonneaux à la mer]":
     operations:
@@ -10,7 +11,7 @@ actions:
     text: |
       Il faut quatre hommes pour hisser chaque tonneau par-dessus le plat-bord. Ceux-ci flottent un moment, debout, leurs marques tournées vers nous, puis ils s'éloignent avec une lenteur exaspérante, faute de vent.
 
-      Les hommes les suivent des yeux jusqu'à ce qu'il ne soient plus que des points sur l'eau.
+      Les hommes les suivent des yeux jusqu'à ce qu'ils ne soient plus que des points sur l'eau.
   "Filtrez-la dans un linge. On la boira.":
     operations:
       - r.moral -= 5
@@ -27,8 +28,9 @@ actions:
       - r.eau -= 10
       - r.vivres -= 10
       - r.moral -= 5
+      - r.coque -= 5
     text: |
-      Pendant deux jours, le potager ne cuit plus rien d'autre. L'eau bout dans le chaudron, s'évapore pour un tiers, et ce qui reste a le goût du bois brûlé. Mais elle ne sent plus.
+      Pendant deux jours, le potager ne cuit plus rien d'autre. Le bois de chauffe n'y suffit pas : Ballu fait scier les espars de rechange. L'eau bout dans le chaudron, s'évapore pour un tiers, et ce qui reste a le goût du bois brûlé. Mais elle ne sent plus.
 
       {% if g.artificier == "mauduit" %}
       Mauduit en boit le premier gobelet devant tous, et le repose sans un mot.
@@ -41,7 +43,7 @@ actions:
       {% endif %}
 ---
 
-Le tonnelier remonte de la cale, blême, et me fait signe de le suivre.
+Boisseau, le tonnelier, remonte de la cale, blême, et me fait signe de le suivre.
 
 En bas, l'odeur me prend à la gorge avant même la lanterne. Il a mis en perce un nouveau tonneau d'eau : ce qui coule de la cannelle est vert, épais, et des choses y remuent.
 

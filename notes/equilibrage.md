@@ -22,7 +22,7 @@ Toutes doivent être atteignables avant le comptoir.
 | **Famine**         | `r.vivres <= 0` : événement d'interruption (poids 100 à 199) répétable                                                     | chaque issue coûte (cargaison, moral, hommes), jusqu'à l'une des fins ci-dessus |
 | **Soif**           | `r.eau <= 0` : idem, plus brutal                                                                                       | idem                                                                            |
 
-Famine et soif sont des événements d'interruption (poids 100 à 199) **répétables**, sans drapeau de blocage : chaque action redonne des vivres ou de l'eau, ce qui fait sortir de l'événement. S'il n'y en a toujours pas assez à l'étape suivante, l'événement revient. Il n'y a pas d'option « ne rien faire ».
+Famine et soif sont des événements d'interruption (poids 100 à 199) **répétables**, dans la storyline `crises`, sans drapeau de blocage : chaque action redonne des vivres ou de l'eau, ce qui fait sortir de l'événement. S'il n'y en a toujours pas assez à l'étape suivante, l'événement revient. Il n'y a pas d'option « ne rien faire ».
 
 **Famine** :
 
@@ -31,8 +31,8 @@ Famine et soif sont des événements d'interruption (poids 100 à 199) **répét
 
 **Soif** :
 
-- boire le vin du comptoir : `r.cargaison -= 10`, eau +15, moral +5, mais ivresse et prise pour Vernier (seulement si `r.cargaison >= 10`) ;
-- distiller l'eau de mer dans le chaudron du cuisinier (attesté chez Richard Hawkins, 1593), en brûlant cloisons et espars de rechange : eau +5, coque −10 ;
+- boire le vin du comptoir : `r.cargaison -= 10`, eau +15, mais ivresse et prise pour Vernier (seulement si `r.cargaison >= 10`) ;
+- distiller l'eau de mer dans le chaudron du cuisinier (décrit par della Porta, _Magia naturalis_, 1589), en brûlant cloisons et espars de rechange : eau +10, coque −20 ;
 - faire boire de l'eau de mer : eau +5, moral −10.
 
 **Répétabilité** : pas besoin de compteur de temps. Famine et soif sont écrites de façon assez générique pour être relues, et chacune de leurs actions redonne des vivres ou de l'eau : l'événement fait forcément sortir de la situation qui l'a déclenché, donc pas de boucle. Le rythme du reste se règle par les chapitres et les `weight`.
@@ -82,7 +82,7 @@ Famine et soif sont des événements d'interruption (poids 100 à 199) **répét
 | Dîner des officiers        | 0     | aucun effet chiffré ; le secret livré (`g.secret_diner`) sert à Vernier dans `vernier_parle`                                     |
 | Pot-au-Noir                | 20    | demi-ration pour tous : eau −30, moral −10 ; ration entière : eau −45, humanité +1 ; rationner les passagères (Kerbrat) : eau −25, moral +5, humanité −1 |
 | Poudre humide (Vargas)     | 0     | le laisser faire : coque −10 ; l'interdire : cargaison −10 ; éteindre le foyer : moral −5                                        |
-| Eau croupie                | 0     | jeter les tonneaux : eau −25 ; filtrer et boire : moral −5, équipage −1, humanité −2 ; faire bouillir : eau −10, vivres −10, moral −5         |
+| Eau croupie                | 0     | jeter les tonneaux : eau −25 ; filtrer et boire : moral −5, équipage −1, humanité −2 ; faire bouillir : eau −10, vivres −10, moral −5, coque −5 |
 | Vernier parle              | 0     | avouer : moral −10, humanité +1, Vernier −1 ; « un faussaire » : moral −5, humanité −1, Vernier +2 ; aux fers : moral −5, humanité −1, Vernier +3 ; regarder Solange : Vernier −2 ; regarder Lhuillier : Vernier +1 ; regarder Kerbrat (écarté) : moral −5, Vernier +2 |
 | La vergue                  | 0     | toujours : coque −5 ; vin du comptoir pour Lhuillier : cargaison −1 ; opérer à jeun : moral −10, équipage −1                     |
 | La relève (Kerbrat écarté) | 0     | sans condition : moral +5, Vernier −1 ; sous la surveillance de Ballu : moral −5                                                 |
