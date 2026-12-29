@@ -3,6 +3,7 @@ trigger:
   condition: sl.etape == 5
 on_display:
   - sl.etape = 6
+  - CHARACTER "Maître Moustache" "Le chat du bord, gris et balafré. Il dort dans le hamac de Petit-Louis."
 actions:
   "Rendez les fèves et le biscuit. Le comptoir aura tout ce qu'il attend.":
     operations:
@@ -35,6 +36,10 @@ Les barques arrivent avec la nuit, sans fanal, à la rame. Le commis de Daubigny
 Derrière lui, les hommes hissent la cargaison pour le comptoir : des barils de poudre, des tonneaux de vin, des caisses d'outils, des sacs de semences. Ce que Daubigny ne veut pas charger sous les yeux de tout Nantes.
 
 La cale est pourtant déjà à moitié pleine : le biscuit, le lard salé, les fèves et les tonneaux d'eau chargés au quai. Kerbrat y descend avec une lanterne voilée, et remonte sans se presser.
+
+Un chat gris remonte sur ses talons, un rat dans la gueule, et vient le déposer aux pieds du commis, qui recule d'un pas.
+
+« C'est Maître Moustache, dit Petit-Louis, ravi. Lui aussi, il fait ses comptes. »
 
 « Tout ne tiendra pas, capitaine. »
 

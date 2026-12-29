@@ -63,6 +63,10 @@ On sent la soupe de Piquet depuis la dunette : ail, lard fumé, un fond de vin. 
 
 Ballu tend son écuelle pour la troisième fois. Même Vernier se tait pour manger.
 
+Maître Moustache se frotte aux chausses de Piquet, qui lui jette une couenne.
+
+« Toi aussi, mon agneau. »
+
 Kerbrat me prend à part.
 
 « Le tonneau de vin des hommes. Il a baissé d'une main depuis Belle-Île. »
@@ -85,9 +89,11 @@ Il a refait ses comptes depuis Belle-Île, et me le dit à voix basse :
 Ses comptes sont faits pour les Antilles. Je ne le détrompe pas.
 {% endif %}
 
-Un matelot goûte, grimace, et jette le reste par-dessus bord. Goupil prend sa craie.
+Un matelot goûte, grimace, et jette le reste par terre pour le chat. Goupil prend sa craie.
 
 « Une ration perdue. »
+
+Maître Moustache vient renifler la bouillie, puis repart chasser dans la cale, la queue haute.
 
 {% if g.artificier == "mauduit" %}
 Mauduit, lui, racle le fond de son écuelle, puis la lèche, consciencieusement. Trente ans de sièges, il a dû manger pire.

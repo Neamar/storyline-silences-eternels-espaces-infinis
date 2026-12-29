@@ -137,6 +137,7 @@ Arcs principaux, enchaînés par `g.chapitre`, qui vaut le nom de l'arc en cours
 - `cote_espagnole` : remonter la côte en évitant la marine et les postes de garde ; le sort de Vernier s'y règle.
 - `comptoir` : arrivée, comptoir au bord de la mutinerie, révélation sur l'or, choix de le charger. Pose `g.or_charge`.
 - `retour` : le voyage de retour, avec ou sans l'or, et ses conséquences.
+- `crises` : les interruptions répétables, famine et soif, dans n'importe quel chapitre après l'embarquement. Aucun drapeau `g.`.
 - `end` : les fins.
 
 Fins prévues : l'équipage se mutine et le capitaine est tué ; le navire est détruit, équipage et capitaine meurent ; le navire dérive faute d'hommes (navire fantôme) ; l'équipage et le capitaine deviennent pirates ; le navire rentre en France sans rien, après une attaque ; le navire rentre en France, cales chargées.

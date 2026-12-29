@@ -64,6 +64,10 @@ Au quart de minuit, les hommes de veille les ont entendus tomber sur le pont, d'
 
 Les hommes les ramassent en riant. Un poisson tombe dans la chemise de Petit-Louis, qui hurle en se tortillant, et Ballu rit si fort qu'il doit s'asseoir sur un tonneau.
 
+{% if NOT s.crises.chat_mange %}
+Maître Moustache ne sait plus où donner de la tête : un poisson dans la gueule, un sous chaque patte, il gronde dès qu'on approche.
+{% endif %}
+
 Le Guen en tient un par la queue, et le montre à qui veut le voir.
 
 « La mer nous nourrit. C'est un bon signe, ça. »

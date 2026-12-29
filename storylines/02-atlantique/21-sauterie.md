@@ -106,6 +106,6 @@ Piquet porte la main à son cœur.
 
 « Le vin, non coupable ! Le cochon… je vous laisse seuls juges. »
 
-Nouveaux rires. Petit-Louis ronge un os, assis entre les pieds de Ballu. Le Guen a de la graisse jusque dans la barbe. Les visages autour du feu sont ceux d'hommes qui ont oublié pour une soirée où ils vont.
+Nouveaux rires. Petit-Louis ronge un os, assis entre les pieds de Ballu{% if NOT s.crises.chat_mange %} ; Maître Moustache lui lèche les doigts{% endif %}. Le Guen a de la graisse jusque dans la barbe. Les visages autour du feu sont ceux d'hommes qui ont oublié pour une soirée où ils vont.
 
 Mon assiette sent délicieusement bon.
