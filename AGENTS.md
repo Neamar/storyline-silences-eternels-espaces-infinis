@@ -12,11 +12,11 @@ After every change:
 2. `npx storylines play . 0 1 0`: plays the story in the terminal, choosing the first action, then the second, then the first. It prints each event's text and, at the end, the choices available. Use it to walk through what you wrote. The same choices always replay the same path. After each choice, it prints what changed in the state (`r.vivres: 190 → 130`, `g.cuisinier: (unset) → "goupil"`), and under an event's title what its `on_display` changed. `--state` prints the whole final state.
    - `--only-last` prints only the last event and the choices available; `--from storyline/event` starts printing at the first display of that event. No need to cut the output by hand.
    - `--set` changes the initial state before playing, to try a variant of an event without replaying the whole path: `npx storylines play . --only-last --set g.chapitre=embarquement --set s.embarquement.etape=5 --set g.cuisinier=goupil --set r.vivres=190 1` plays the loading scene with Goupil aboard, and shows what follows the second choice (set `g.chapitre`, or the first event of the story matches again). Any operation works (`--set 'r.vivres += 10'`); a value that isn't a number, `true`, `false` or `null` is read as text. The variable's storyline must exist.
-3. `npx storylines chart . summary.json chart.dot` explores every path, and lists the endings reached and the events never reached. It can take minutes on a big story.
+3. `npx storylines chart . summary.json chart.html` explores every path, and lists the endings reached and the events never reached. It can take minutes on a big story.
 
 Locally, `node_modules/storylines` is an `npm link` to `~/src/storylines`, the engine's repository: after changing the engine, run `npm run build` there. `npm install` replaces the link: run `npm link storylines` again afterwards. `package.json` still pins the published version, which the CI uses.
 
-The author reads the story with `npx storylines local .` (http://localhost:3000/). Every push to the main branch publishes it on GitHub Pages, provided `storylines check .` reports no errors. Every push and pull request also uploads the chart (`chart.svg`), linked from the summary page of the "Check and chart" run.
+The author reads the story with `npx storylines local .` (http://localhost:3000/). Every push to the main branch publishes it on GitHub Pages, provided `storylines check .` reports no errors. Every push and pull request also uploads the chart (`chart.html`), linked from the summary page of the "Check and chart" run.
 
 ## Files
 

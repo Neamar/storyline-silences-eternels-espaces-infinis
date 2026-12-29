@@ -7,10 +7,10 @@
     "check": "storylines check .",
     "play": "storylines play .",
     "local": "storylines local .",
-    "chart": "storylines chart . /tmp/summary.json /tmp/chart.dot && dot -Tsvg -o /tmp/chart.svg /tmp/chart.dot",
+    "chart": "storylines chart . /tmp/summary.json /tmp/chart.html",
     "build": "storylines build . site"
   },
   "devDependencies": {
-    "storylines": "^12.1.0"
+    "storylines": "^13.0.0"
   }
 }
