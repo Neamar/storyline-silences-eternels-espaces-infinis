@@ -15,7 +15,7 @@ actions:
     operations:
       - r.moral -= 5
       - r.equipage -= 1
-      - g.humanite -= 1
+      - g.humanite -= 2
     text: |
       Le tonnelier tend une toile sur un baquet et y verse l'eau. Ce qui passe est jaune, et sent encore. Les hommes boivent en se pinçant le nez.
 

@@ -8,7 +8,7 @@ on_display:
 actions:
   "Demi-ration d'eau pour tous. Moi compris.":
     operations:
-      - r.eau -= 5
+      - r.eau -= 10
       - r.moral -= 10
       - g.humanite += 1
     text: |
@@ -29,7 +29,7 @@ actions:
   "Les passagères boiront moins. Elles ne manœuvrent pas.":
     operations:
       - sl.passageres_rationnees = true
-      - r.eau -= 10
+      - r.eau -= 5
       - r.moral += 5
       - g.humanite -= 1
     text: |

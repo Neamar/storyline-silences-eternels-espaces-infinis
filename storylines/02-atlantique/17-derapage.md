@@ -6,7 +6,6 @@ trigger:
 actions:
   "[Monter dans le baquet]":
     operations:
-      - r.moral += 5
       - g.influence_vernier -= 1
     text: |
       Je descends l'échelle sous les cris. Je m'assieds sur la planche. Ballu me barbouille le menton de suif, avec une douceur que je ne lui connaissais pas, et me rase de son coutelas de bois.

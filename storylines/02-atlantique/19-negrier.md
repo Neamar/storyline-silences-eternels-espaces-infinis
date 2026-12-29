@@ -20,7 +20,7 @@ actions:
       - r.eau += 10
       - r.moral += 5
       - r.equipage -= 1
-      - g.humanite -= 3
+      - g.humanite -= 5
       - g.influence_vernier += 1
     text: |
       Ils ne nous laissent pas monter. Il faut tirer.

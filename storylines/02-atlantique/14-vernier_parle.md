@@ -58,7 +58,7 @@ actions:
   "[Regarder Solange Ozanne]":
     operations:
       - sl.liaison_devinee = true
-      - g.influence_vernier -= 3
+      - g.influence_vernier -= 2
     text: |
       Je lève les yeux vers la dunette.
 

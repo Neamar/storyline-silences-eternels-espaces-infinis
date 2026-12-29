@@ -6,7 +6,7 @@ on_display:
 actions:
   "Rendez les fèves et le biscuit. Le comptoir aura tout ce qu'il attend.":
     operations:
-      - r.vivres -= 60
+      - r.vivres -= 4
       - r.eau -= 40
       - r.cargaison = 100
     text: |
@@ -15,7 +15,7 @@ actions:
       Ballu ne dit rien. Il regarde partir le biscuit comme on regarde partir un cercueil.
   "[Faire la part des choses]":
     operations:
-      - r.vivres -= 30
+      - r.vivres -= 2
       - r.eau -= 20
       - r.cargaison = 80
     text: |

@@ -39,12 +39,14 @@ Famine et soif sont des événements d'interruption (poids ≥ 100) **répétabl
 
 ## Échelles
 
-- **Moral** (0–100, départ 60) : ±5 petit choix, ±15 gros choix, −25 catastrophe (pendaison injuste, faim). Sous 20 : `g.influence_vernier += 1` à chaque étape.
-- **Coque** (0–100, départ 100) : −10 rafale, −20 combat, −30 échouage. Réparer : +20, coûte ~10 jours.
+- **Moral** (0–100, départ 40) : ±5 petit choix, ±15 gros choix, −25 catastrophe (pendaison injuste, faim). Sous 20 : `g.influence_vernier += 1` à chaque étape (pas encore implémenté).
+- **Coque** (0–100, départ 100) : −10 rafale, −20 combat, −30 échouage. Réparer (carénage) : +15, coûte 10 jours.
 - **Cargaison** (0–100) : part de ce que le comptoir attend. Fixée par le chargement ; chaque prélèvement se paiera au comptoir.
 - **Équipage** : −1 à −3 incident, −5 à −8 scorbut ou combat. Minimum pour manœuvrer : 15.
 - **`g.humanite`** (départ 0, positive ou négative).
-- **`g.influence_vernier`** (0–15, départ 0) : +1/+2 par faiblesse ou échec, −1/−2 quand le capitaine lui tient tête avec justesse. 6–9 : mutinerie tentée ; 10+ : mutinerie réussie. Au milieu de `atlantique`, un joueur qui choisit toujours ce qui sert Vernier peut déjà atteindre 9 : la mutinerie reste impossible à ce stade, mais il faudra des occasions de faire redescendre l'influence (voir `atlantique`).
+- **`g.influence_vernier`** (départ 0, non bornée) : +1/+2 par faiblesse ou échec, −1/−2 quand le capitaine lui tient tête avec justesse. 6–9 : mutinerie tentée ; 10+ : mutinerie réussie. Un joueur qui sert toujours Vernier atteint 17 à la fin de `atlantique` ; un joueur qui lui tient toujours tête descend à −5.
+
+**Contrainte vérifiée pour `atlantique`** (script d'exploration de tous les chemins) : un joueur qui veut garder vivres, eau et moral au-dessus de 0 jusqu'au détroit finit forcément avec une humanité négative (−1 au mieux), quels que soient chargement et cuisinier ; chacune des six combinaisons reste survivable. La fenêtre est étroite : à vivres de quai 56 ou moins, le chargement comptoir avec Piquet devient impossible ; à 62 ou plus, la zone humanité ≥ 0 et Vernier ≤ 5 redevient atteignable. Moral de départ au-dessus de 40, ou eau de quai sous 120, cassent aussi l'équilibre. **Tout changement de chiffre dans `embarquement` ou `atlantique` doit être revérifié.**
 
 **Cible** : un joueur prudent arrive au comptoir exsangue (~20 % de coque, ~20 jours de vivres, moral 20–30). Trois ou quatre mauvais choix tuent. Pas de chemin confortable.
 
@@ -55,33 +57,42 @@ Famine et soif sont des événements d'interruption (poids ≥ 100) **répétabl
 | Recrutement (toujours)                                         | `r.equipage = 30`                                                                 |
 | Partir avec ces 30 hommes compétents                           | moral +10                                                                         |
 | Ajouter les 15 repris de justice du prévôt                     | équipage +15, moral −10, Vernier +2                                               |
-| Vivres et eau chargés au quai (introduction)                   | vivres +190, eau +130                                                             |
-| Chargement : priorité équipage / équilibré / priorité comptoir | vivres 0 / −30 / −60 ; eau 0 / −20 / −40 ; cargaison 60 / 80 / 100               |
-| Piquet                                                         | moral +15, vivres −20 (et des vols plus tard)                                     |
-| Goupil                                                         | moral −10, vivres +15                                                             |
-| Vernier : lui ôter ses fers / les lui garder jusqu'à la mer    | humanité +1, Vernier +1 / humanité −1                                             |
+| Vivres et eau chargés au quai (introduction)                   | vivres +60, eau +120                                                              |
+| Chargement : priorité équipage / équilibré / priorité comptoir | vivres 0 / −2 / −4 ; eau 0 / −20 / −40 ; cargaison 60 / 80 / 100                 |
+| Piquet                                                         | moral +15, vivres −5 (et des vols plus tard)                                      |
+| Goupil                                                         | moral −10, vivres +5                                                              |
+| Vernier : lui ôter ses fers / les lui garder jusqu'à la mer    | Vernier +1 / humanité −1                                                          |
 
-## Atlantique (~85 jours)
+## Atlantique (~85 jours, 95 avec le carénage)
 
-| Étape               | Durée | Choix et effets indicatifs                                                                           |
-| ------------------- | ----- | ---------------------------------------------------------------------------------------------------- |
-| Premiers jours      | 10    | pli : révéler la destination : moral −10, humanité +1, Vernier +1 ; mentir : humanité −1             |
-| Mal de mer (repris) | 0     | les faire travailler : moral +5, humanité −1, Vernier −1 ; les laisser : moral −5, humanité +1       |
-| Première soupe      | 0     | Piquet : clé du vin : moral −5 ; trinquer : moral +5, vivres −5 · Goupil : lard : moral +5, vivres −10 ; ses comptes : moral −5 |
-| Superstitions       | 0     | laisser la coiffe : moral +5 ; la jeter : moral −10, Vernier +1 ; la faire bénir : moral +3           |
-| Exercice du canon   | 0     | tirer pour de bon : cargaison −3, moral +10 ; rester à vide : —                                       |
-| Premier dimanche    | 0     | prier sans messe : moral −5, Vernier −1 ; insister : moral −5 (second prétexte) ; Vernier lit : moral +5, Vernier +1 |
-| Test d'autorité     | 10    | fouet : moral −5, humanité −1, Vernier −1 ; cale : moral −10, humanité −2, Vernier +1 ; clémence : moral +5, humanité +1, Vernier +2 · Goupil : main clouée au mât : moral −15, humanité −3, Vernier +1 |
-| Canaries (mensonge) | 0     | avouer : moral −10, humanité +1, Vernier +1 ; montrer la lettre : moral −5, Vernier +2 ; « à vos postes » : moral −15, humanité −1, Vernier +1 |
-| Kerbrat             | 0     | rendre la carte : — ; la garder : — ; l'écarter du commandement : moral −10, humanité −1, Vernier +2 |
-| Poissons volants    | 0     | toujours : vivres +5, moral +5 ; en plus, la poudre de l'artificier : Mauduit cargaison −3, vivres +15, moral +5 ; Vargas cargaison −8, vivres +15, moral +10 |
-| Dîner des officiers | 0     | moral des officiers, pas de l'équipage ; Vernier +1 quand il ressort le secret                       |
-| Pot-au-Noir         | 20    | demi-ration pour tous : eau −5, moral −10, humanité +1 ; ration entière : eau −15 ; rationner les passagères (Kerbrat) : eau −10, moral +5, humanité −1 |
-| Poudre humide (Vargas) | 0  | le laisser faire : coque −10 ; l'interdire : cargaison −10 ; éteindre le foyer : moral −5           |
-| Eau croupie         | 0     | jeter le tonneau : eau −10 ; filtrer et boire : moral −5, équipage −1, humanité −1 ; faire bouillir : eau −5, vivres −5 |
-| Passage de la Ligne | 10    | autoriser la fête : moral +15, risque de dérapage ; l'interdire : moral −10, Vernier +1              |
-| Une voile au loin   | 15    | fuir : — ; approcher : coque −20 si combat, équipage −3 ; se cacher : +5 jours                       |
-| Côtes patagonnes    | 20    | aiguade : eau +60, risque équipage −3 ; caréner : coque +20, +10 jours                               |
+| Étape                      | Durée | Choix et effets                                                                                                                  |
+| -------------------------- | ----- | -------------------------------------------------------------------------------------------------------------------------------- |
+| Premiers jours             | 10    | pli : révéler la destination : moral −10, humanité +1, Vernier +1 ; mentir : humanité −1                                         |
+| Mal de mer (repris)        | 0     | les faire travailler : moral +5, humanité −1, Vernier −1 ; les laisser : moral −5, vivres −5, humanité +1                               |
+| Première soupe             | 0     | Piquet : clé du vin : moral −5 ; trinquer : moral +5, vivres −5 · Goupil : lard : moral +5, vivres −10 ; ses comptes : moral −5  |
+| Superstitions              | 0     | laisser la coiffe : moral +5 ; la jeter : moral −10, Vernier +1 ; la faire bénir : moral +3                                      |
+| Exercice du canon          | 0     | tirer pour de bon : cargaison −3, moral +10 ; rester à vide : —                                                                  |
+| Premier dimanche           | 0     | prier sans messe : moral −5, Vernier −1 ; insister : moral −5 (second prétexte) ; Vernier lit : moral +5, Vernier +1             |
+| Test d'autorité            | 10    | fouet : moral −5, humanité −1, Vernier −1 ; cale : moral −10, humanité −2, Vernier +1 ; clémence : moral +5, humanité +1, Vernier +2 · Goupil : main clouée au mât : moral −15, humanité −3, Vernier +1 |
+| Canaries (mensonge)        | 0     | avouer : moral −10, humanité +1, Vernier +1 ; montrer la lettre : moral −5, Vernier +2 ; « à vos postes » : moral −15, humanité −1, Vernier +1 |
+| Kerbrat                    | 0     | rendre la carte : — ; la garder : — ; l'écarter du commandement : moral −10, humanité −1, Vernier +2                             |
+| Poissons volants           | 0     | toujours : vivres +5, moral +5 ; en plus, la poudre de l'artificier : Mauduit cargaison −3, vivres +15, moral +5 ; Vargas cargaison −8, vivres +15, moral +10 |
+| Dîner des officiers        | 0     | aucun effet chiffré ; le secret livré (`g.secret_diner`) sert à Vernier dans `vernier_parle`                                     |
+| Pot-au-Noir                | 20    | demi-ration pour tous : eau −10, moral −10, humanité +1 ; ration entière : eau −15 ; rationner les passagères (Kerbrat) : eau −5, moral +5, humanité −1 |
+| Poudre humide (Vargas)     | 0     | le laisser faire : coque −10 ; l'interdire : cargaison −10 ; éteindre le foyer : moral −5                                        |
+| Eau croupie                | 0     | jeter le tonneau : eau −10 ; filtrer et boire : moral −5, équipage −1, humanité −2 ; faire bouillir : eau −5, vivres −5          |
+| Vernier parle              | 0     | avouer : moral −10, humanité +1, Vernier −1 ; « un faussaire » : moral −5, humanité −1, Vernier +2 ; aux fers : moral −5, humanité −1, Vernier +3 ; regarder Solange : Vernier −2 ; regarder Lhuillier : Vernier +1 ; regarder Kerbrat (écarté) : moral −5, Vernier +2 |
+| La vergue                  | 0     | toujours : coque −5 ; vin du comptoir pour Lhuillier : cargaison −1 ; opérer à jeun : moral −10, équipage −1                     |
+| La relève (Kerbrat écarté) | 0     | sans condition : moral +5, Vernier −1 ; sous la surveillance de Ballu : moral −5                                                 |
+| Le grain                   | 0     | toujours : moral +5 ; repartir aussitôt : eau +10 ; recueillir la pluie : eau +25, vivres −5                                     |
+| Passage de la Ligne        | 10    | autoriser la fête : moral +15 ; l'interdire : moral −10, Vernier +1                                                              |
+| Dérapage (fête)            | 0     | monter dans le baquet : Vernier −1 ; refuser : moral −5, Vernier +1 ; payer le gage : cargaison −5, moral +5, Vernier +1 |
+| Une voile au loin          | 15    | approcher : — ; passer au large : humanité −1, Vernier +1                                                                        |
+| Plaidoyer (passé au large) | 0     | virer de bord : vers le négrier ; garder le cap : humanité −1                                                                    |
+| Le négrier                 | 0     | abandonner : moral −5, humanité −2 ; piller : vivres +15, eau +10, moral +5, équipage −1, humanité −5, Vernier +1 ; aider : vivres −20, eau −20, moral −5, humanité +3 ; volontaires (repris) : idem, et équipage −2 |
+| Le froid                   | 20    | toujours : coque −15 ; caréner : +10 jours, moral +5 ; continuer : —                                                             |
+| Carénage                   | 0     | toujours : coque +15 ; envoyer chasser : vivres +10 (et les fumées)                                                              |
+| Aiguade                    | 0     | quelques tonneaux : eau +15 ; trois jours : eau +40, vivres −3, équipage −1 ; l'_aguada_ de la carte (carte gardée) : eau +40, vivres −2 |
 
 ## Détroit (~30 jours)
 

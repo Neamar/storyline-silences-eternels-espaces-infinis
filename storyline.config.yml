@@ -17,7 +17,7 @@ resources:
         description: "Humeur de l'équipage. À 0, c'est la mutinerie."
         format: "%s %"
         display_name: "Moral"
-        default: 60
+        default: 40
     coque:
         description: "État du navire. À 0, c'est le naufrage."
         format: "%s %"
