@@ -62,6 +62,7 @@ actions:
       - r.eau -= 20
       - r.moral -= 5
       - r.equipage -= 2
+      - CHARACTER "Le More" "Un repris de justice grenadin, parti mener le négrier vers le Brésil."
       - g.humanite += 3
       - sl.tonneaux_donnes = true
     text: |

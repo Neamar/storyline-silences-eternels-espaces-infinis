@@ -10,6 +10,7 @@ actions:
     enabled: r.cargaison >= 1
     operations:
       - r.cargaison -= 1
+      - CHARACTER "Hamon" "Jeune matelot de Saint-Malo, amputé d'une jambe."
     text: |
       Ballu remonte avec la bouteille, et la tend à Lhuillier sans le regarder. Lhuillier boit au goulot, longtemps, la tête renversée. Hamon le regarde boire, la bouche ouverte. Il n'y en aura pas pour lui.
 
@@ -28,6 +29,7 @@ actions:
     operations:
       - r.moral -= 10
       - r.equipage -= 1
+      - CHARACTER "Hamon" "Jeune matelot de Saint-Malo, mort sous la scie."
     text: |
       Lhuillier me regarde. Puis il serre les poings, très fort, jusqu'à ce que ses jointures blanchissent, et s'agenouille.
 

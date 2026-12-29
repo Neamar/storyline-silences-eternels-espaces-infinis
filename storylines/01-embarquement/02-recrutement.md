@@ -4,6 +4,8 @@ trigger:
 on_display:
   - sl.etape = 2
   - r.equipage = 30
+  - CHARACTER "Yves Kerbrat" "Mon second, un Breton de quarante ans avare de mots."
+  - CHARACTER "Grégoire Ballu" "Le bosco, colosse à la main lourde que les hommes surnomment « la Bise »."
 actions:
   "Gardez vos prisonniers. Je pars avec mes trente hommes.":
     operations:

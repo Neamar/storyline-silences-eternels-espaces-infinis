@@ -3,6 +3,7 @@ trigger:
   condition: sl.etape == 6
 on_display:
   - sl.etape = 7
+  - CHARACTER "Thibaut Vernier" "Clerc de notaire imposé par le prévôt."
 actions:
   "Ôtez-lui ses fers. À bord, il est un matelot comme les autres.":
     operations:

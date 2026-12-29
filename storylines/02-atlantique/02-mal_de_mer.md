@@ -3,6 +3,9 @@ trigger:
   # Conditionnel : ne fait pas avancer sl.etape, premiere_soupe suit
   condition: sl.etape == 2 AND s.embarquement.repris_de_justice
   weight: 2
+on_display:
+  - CHARACTER "Jacquot" "Un repris de justice."
+  - CHARACTER "Le More" "Un repris de justice."
 actions:
   "Ballu a raison. Qu'ils montent.":
     operations:

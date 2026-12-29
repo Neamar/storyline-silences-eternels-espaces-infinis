@@ -3,6 +3,10 @@ trigger:
   condition: sl.etape == 7
 on_display:
   - sl.etape = 8
+  - CHARACTER "Ambroise Lhuillier" "Le chirurgien-barbier, la cinquantaine, lettré."
+  - CHARACTER "Marguerite Lestang" "Passagère, épouse du chef du comptoir."
+  - CHARACTER "Jeanne Rivière" "Passagère, presque une enfant, mariée par procuration."
+  - CHARACTER "Solange Ozanne" "Passagère, veuve remariée."
 actions:
   "[Les conduire à leurs cabines]":
     text: |

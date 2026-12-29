@@ -3,6 +3,7 @@ trigger:
   condition: sl.etape == 3
 on_display:
   - sl.etape = 4
+  - CHARACTER "Le Guen" "Vieux gabier de Douarnenez, né coiffé."
 actions:
   "Frère Côme, laissez-lui sa coiffe.":
     operations:

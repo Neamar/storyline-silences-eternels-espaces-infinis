@@ -7,6 +7,8 @@ on_display:
   - g.humanite = 0
   - g.influence_vernier = 0
   - sl.etape = 1
+  - CHARACTER "Capitaine de la Pierre Grisse" "Le capitaine. Moi-même."
+  - CHARACTER "Josse Daubigny" "L'armateur, mon beau-père, marchand angevin aux gants blancs."
     # Les vivres et l'eau chargés au quai ; le chargement en renverra une partie
   - r.vivres += 60
   - r.eau += 60

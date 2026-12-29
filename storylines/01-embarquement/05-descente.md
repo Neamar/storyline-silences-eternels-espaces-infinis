@@ -3,6 +3,8 @@ trigger:
   condition: sl.etape == 4
 on_display:
   - sl.etape = 5
+  - CHARACTER "Petit-Louis" "Le mousse, douze ans, orphelin sans autre nom."
+  - CHARACTER "Frère Côme" "L'aumônier, jeune franciscain aux yeux brûlants."
 actions:
   "Larguez les amarres !":
     text: |

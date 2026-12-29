@@ -6,6 +6,7 @@ on_display:
 actions:
   "[Engager Goupil]":
     operations:
+      - CHARACTER "Noël Goupil" "Le cuisinier, maigre et propre."
       - g.cuisinier = "goupil"
       - r.moral -= 10
       - r.vivres += 5
@@ -15,6 +16,7 @@ actions:
       Ballu, lui, vide la marmite de Piquet jusqu'à la dernière goutte avant de la rendre.
   "[Engager Piquet]":
     operations:
+      - CHARACTER "Anselme Piquet" "Le cuisinier, génie de la marmite."
       - g.cuisinier = "piquet"
       - r.moral += 15
       - r.vivres -= 5

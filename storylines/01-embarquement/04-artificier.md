@@ -6,6 +6,7 @@ on_display:
 actions:
   "[Engager Vargas]":
     operations:
+      - CHARACTER "Lorenzo Vargas" "L'artificier, Florentin élégant."
       - g.artificier = "vargas"
     text: |
       Vargas s'incline avec une grâce de courtisan, et me remercie en trois langues.
@@ -13,6 +14,7 @@ actions:
       Kerbrat inscrit son nom au registre. Il le relit ensuite, un long moment.
   "[Engager Mauduit]":
     operations:
+      - CHARACTER "Pierre Mauduit" "L'artificier, vieux soldat à trois doigts, sourd d'une oreille."
       - g.artificier = "mauduit"
     text: |
       Je dois répéter deux fois avant que Mauduit comprenne qu'il est engagé. Il hoche la tête, tend sa main mutilée, et serre la mienne à me broyer les doigts.
