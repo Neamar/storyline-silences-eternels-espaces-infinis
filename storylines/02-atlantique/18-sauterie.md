@@ -7,6 +7,7 @@ on_display:
   - r.vivres -= 15
 actions:
   "[Tendre mon gobelet]":
+    enabled: r.vivres >= 5 AND r.eau >= 5
     operations:
       - r.moral += 5
       - r.vivres -= 5

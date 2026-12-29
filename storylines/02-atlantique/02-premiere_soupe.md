@@ -17,6 +17,7 @@ actions:
       Puis il éclate de rire, et ressert Ballu. Les hommes, eux, ne rient pas : ils ont compris que leur vin ne coulera pas plus que ce que prévoit le rôle.
   "[Lever mon gobelet à la santé du cuisinier]":
     condition: g.cuisinier == "piquet"
+    enabled: r.vivres >= 5
     operations:
       - r.moral += 5
       - r.vivres -= 5
@@ -26,6 +27,7 @@ actions:
       Le lendemain matin, le tonneau a encore baissé.
   "Un peu de lard le jeudi aussi, maître Goupil.":
     condition: g.cuisinier == "goupil"
+    enabled: r.vivres >= 10
     operations:
       - sl.lard_jeudi = true
       - r.vivres -= 10

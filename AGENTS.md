@@ -1,6 +1,6 @@
 # Writing this story
 
-This is a choose-your-own-adventure story for the [storylines](https://github.com/Neamar/storylines) engine.
+This is a choose-your-own-adventure story for the [storylines](https://github.com/Neamar/storylines) engine. You help write it: new events, new storylines, edits.
 
 The complete reference is `node_modules/storylines/specs/backend.md` (how a story is written) and `node_modules/storylines/specs/frontend.md` (how the engine picks events). Read them before your first change; this file is the short version, plus what is specific to this story.
 
@@ -16,13 +16,13 @@ After every change:
 
 Locally, `node_modules/storylines` is an `npm link` to `~/src/storylines`, the engine's repository: after changing the engine, run `npm run build` there. `npm install` replaces the link: run `npm link storylines` again afterwards. `package.json` still pins the published version, which the CI uses.
 
-The author reads the story with `npx storylines local .` (http://localhost:3000/). Every push to the main branch publishes it on GitHub Pages, provided `storylines check .` reports no errors.
+The author reads the story with `npx storylines local .` (http://localhost:3000/). Every push to the main branch publishes it on GitHub Pages, provided `storylines check .` reports no errors. Every push and pull request also uploads the chart (`chart.svg`), linked from the summary page of the "Check and chart" run.
 
 ## Files
 
 - `storyline.config.yml`: title, locale, description and resources (the values always shown to the reader).
-- `storylines/<storyline>/<event>.md`: one file per event, grouped by storyline (a narrative arc). Names are lowercase slugs: `olafur_missing/introduction_2.md`. A numeric prefix orders files in the explorer without being part of the slug: `01-embarquement/02-recrutement.md` is the event `recrutement` of the storyline `embarquement`. Number events in reading order, with leading zeros.
-- `storylines/<storyline>/README.md`: notes about a storyline, ignored by the compiler (any file whose name isn't a slug is ignored).
+- `storylines/<storyline>/<event>.md`: one file per event, grouped by storyline (a narrative arc). Names are lowercase slugs: `olafur_missing/introduction_2.md`. A prefix like `01-` orders files and folders without being part of the slug: `01-embarquement/02-recrutement.md` is the event `recrutement` of the storyline `embarquement`. Number events in reading order, with leading zeros.
+- `storylines/<storyline>/README.md`: notes about a storyline, ignored by the compiler. Any other `.md` file whose name isn't a slug fails the compilation.
 
 ## Event format
 
@@ -64,6 +64,8 @@ The scouts come back at dusk. One of them is missing.
 - Variables: `g.x` (global, shared by all storylines), `sl.x` (the current storyline), `s.other.x` (another storyline), `r.x` (resources, declared in the config).
 - Conditions: `sl.a AND (r.gold > 10 OR NOT g.b)`, `"Olrik" IN g.officers`. Comparisons: `== != > < >= <=`, `IN`, `NOT IN`. A variable on its own means `== true`.
 - Operations: `sl.a = true`, `r.gold -= 10`, `g.count ||= 0` (set only if missing), `"Olrik" APPEND TO g.officers`, `"Olrik" REMOVE FROM g.officers`.
+- An action's `condition` hides it; its `enabled` condition shows it greyed out, a choice the reader sees but can't make (`enabled: r.vivres >= 10`). Keep at least one visible action enabled, or the story stops with an error.
+- Shown to the reader with the resource changes: `NOTE "You hired a bodyguard"` emphasizes a big decision; `CHARACTER "Olrik" "One-eyed mercenary"` adds Olrik to the character index, or updates the description. Keep NOTE for decisions that matter, not for every action. Conditions can't read the index: set `sl.olrik_met` too if an event needs it.
 - A variable never set is "missing": `sl.a` is false, `NOT sl.a` is true, and `sl.a == null` is true. To test that a text variable was never set, write `g.chapitre == null`, not `NOT g.chapitre` (a lone variable means `== true`, so `NOT g.chapitre` stays true once it holds a string). `+=` on a missing variable crashes: initialise it with `=` or `||=` first.
 - YAML reads the line first: a condition or operation **starting with a quote** must be quoted as a whole: `condition: '"Olrik" IN g.officers'`, `- '"Olrik" APPEND TO g.officers'`.
 

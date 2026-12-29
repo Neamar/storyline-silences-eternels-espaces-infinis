@@ -32,6 +32,7 @@ actions:
 
       Les hommes trinquent avec lui.
   "[Payer le gage : un tonneau du vin du comptoir]":
+    enabled: r.cargaison >= 5
     operations:
       - r.cargaison -= 5
       - r.moral += 5

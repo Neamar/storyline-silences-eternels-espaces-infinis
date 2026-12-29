@@ -7,6 +7,7 @@ on_display:
 actions:
   "Allez-y, Vargas. Que les dames aient leur spectacle.":
     condition: g.artificier == "vargas"
+    enabled: r.cargaison >= 8
     operations:
       - r.cargaison -= 8
       - r.vivres += 15
@@ -29,6 +30,7 @@ actions:
       {% endif %}
   "Allez-y, maître Mauduit.":
     condition: g.artificier == "mauduit"
+    enabled: r.cargaison >= 3
     operations:
       - r.cargaison -= 3
       - r.vivres += 15

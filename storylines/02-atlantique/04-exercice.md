@@ -5,6 +5,7 @@ trigger:
   weight: 2
 actions:
   "Faites-les tirer avec la poudre, maintenant. Qu'ils entendent ce que ça fait.":
+    enabled: r.cargaison >= 3
     operations:
       - r.cargaison -= 3
       - r.moral += 10

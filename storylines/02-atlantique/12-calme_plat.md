@@ -14,6 +14,7 @@ actions:
 
       À la relève, je vois Ballu verser la moitié de sa propre ration dans le gobelet d'un gabier qui tremble de fièvre. Il ne dit rien, et personne ne se moque de lui.
   "Ration entière. Le vent reviendra.":
+    enabled: r.eau >= 45
     operations:
       - r.eau -= 45
       - g.humanite += 1

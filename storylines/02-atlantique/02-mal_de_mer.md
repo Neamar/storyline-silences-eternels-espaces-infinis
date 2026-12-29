@@ -20,6 +20,7 @@ actions:
 
       Dans l'entrepont, à la nuit, Jacquot raconte à qui veut l'entendre qu'il a tenu son quart. Il ne parle pas de Vernier.
   "Laissez-les jusqu'à ce que la mer se calme. Maître Lhuillier verra ce qu'il peut faire.":
+    enabled: r.vivres >= 10
     operations:
       - r.moral -= 5
       - r.vivres -= 10

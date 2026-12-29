@@ -7,6 +7,7 @@ on_display:
   - r.coque -= 5
 actions:
   "Ballu, une bouteille du vin du comptoir.":
+    enabled: r.cargaison >= 1
     operations:
       - r.cargaison -= 1
     text: |

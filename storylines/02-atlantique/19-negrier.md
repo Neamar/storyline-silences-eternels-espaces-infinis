@@ -35,6 +35,7 @@ actions:
 
       Ce soir, il y a plus à manger, et pourtant personne ne mange. {% if g.artificier == "mauduit" %}Seul Mauduit finit son écuelle.{% endif %}
   "Faites passer de l'eau et du biscuit.":
+    enabled: r.vivres >= 20 AND r.eau >= 20
     operations:
       - r.vivres -= 20
       - r.eau -= 20
@@ -55,6 +56,7 @@ actions:
       Le soir, le négrier tourne toujours sur lui-même. Il est un peu plus loin. Je ne saurai jamais si l'eau a suffi, ni si le vent les a portés vers une terre, ou vers un marché.
   "Allez avec eux. Et que Dieu, le vôtre ou le mien, vous mène à terre.":
     condition: s.embarquement.repris_de_justice
+    enabled: r.vivres >= 20 AND r.eau >= 20
     operations:
       - r.vivres -= 20
       - r.eau -= 20
