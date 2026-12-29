@@ -1,8 +1,8 @@
 ---
 trigger:
-  condition: sl.etape == 4
+  condition: sl.etape == 5
 on_display:
-  - sl.etape = 5
+  - sl.etape = 6
 actions:
   "Merci, Vernier. Frère Côme suffira.":
     operations:

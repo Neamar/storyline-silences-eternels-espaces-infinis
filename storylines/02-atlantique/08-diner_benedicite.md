@@ -1,8 +1,8 @@
 ---
 trigger:
-  condition: sl.etape == 6
+  condition: sl.etape == 8
 on_display:
-  - sl.etape = 7
+  - sl.etape = 9
 actions:
   "Le roulis, mon frère ?":
     text: |

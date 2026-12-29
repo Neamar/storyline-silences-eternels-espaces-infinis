@@ -71,7 +71,7 @@ The scouts come back at dusk. One of them is missing.
 
 ## Conventions
 
-- **Keep weights below 100 almost everywhere**: storyline openings and steps alike, chained by `sl.` flags (`sl.listened`) or a step counter (`sl.step == 3`). Use `weight` to order events that match at the same time. **Use a weight of 100 or more for interrupts**: events that must cut in whatever is going on (famine, thirst, mutiny, shipwreck, the end).
+- **Keep weights below 100 almost everywhere**: storyline openings and steps alike, chained by `sl.` flags (`sl.listened`) or a step counter (`sl.step == 3`). Use `weight` to order events that match at the same time. **Use a weight of 100 or more for interrupts**: events that must cut in whatever is going on (famine, thirst, mutiny, shipwreck, the end). **Use 200 + the usual weight for an event that must directly follow the previous one** (a scene in several events: the dinner, the slave ship), so that no interrupt cuts it; the first event of the sequence keeps its usual weight, unless a follower would otherwise overtake it on the same step.
 - Use `sl.` for what only matters to the storyline, and `g.` for facts other storylines react to (`g.has_church`). Document the `g.` flags a storyline sets or reads in its `README.md`.
 - Name flags after what happened, as booleans: `sl.scouts_sent`, `g.has_fortifications`.
 - Actions: **speech is plain text**, written as the character's words (`"We have no time for this."`); **physical actions go between brackets** (`"[Listen to their story]"`).

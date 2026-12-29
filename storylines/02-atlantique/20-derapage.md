@@ -1,8 +1,9 @@
 ---
 trigger:
   # Conditionnel : ne fait pas avancer sl.etape, chantage suit
-  condition: sl.etape == 17 AND sl.fete_ligne
-  weight: 2
+  condition: sl.etape == 20 AND sl.fete_ligne
+  # Suite immédiate : poids ≥ 200, passe devant les interruptions
+  weight: 202
 actions:
   "[Monter dans le baquet]":
     operations:

@@ -1,8 +1,9 @@
 ---
 trigger:
   # Conditionnel : ne fait pas avancer sl.etape, aiguade suit
-  condition: sl.etape == 20 AND sl.carenage
-  weight: 2
+  condition: sl.etape == 23 AND sl.carenage
+  # Suite immédiate : poids ≥ 200, passe devant les interruptions
+  weight: 202
 on_display:
   - r.coque += 15
 actions:

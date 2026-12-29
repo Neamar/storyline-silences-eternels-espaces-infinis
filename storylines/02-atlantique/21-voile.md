@@ -1,8 +1,8 @@
 ---
 trigger:
-  condition: sl.etape == 18
+  condition: sl.etape == 21
 on_display:
-  - sl.etape = 19
+  - sl.etape = 22
   - r.vivres -= 15
   - r.eau -= 15
 actions:

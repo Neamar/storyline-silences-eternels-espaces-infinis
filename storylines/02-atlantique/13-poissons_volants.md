@@ -1,8 +1,8 @@
 ---
 trigger:
-  condition: sl.etape == 11
+  condition: sl.etape == 13
 on_display:
-  - sl.etape = 12
+  - sl.etape = 14
   - r.vivres += 5
 actions:
   "Allez-y, Vargas. Que les dames aient leur spectacle.":

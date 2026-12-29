@@ -1,9 +1,8 @@
 ---
 trigger:
-  # Toujours affiché, mais ne fait pas avancer sl.etape : galant, releve, puis grain suivent
-  condition: sl.etape == 15
-  weight: 4
+  condition: sl.etape == 17
 on_display:
+  - sl.etape = 18
   - r.coque -= 5
 actions:
   "Ballu, une bouteille du vin du comptoir.":

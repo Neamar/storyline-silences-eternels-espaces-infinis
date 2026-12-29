@@ -1,8 +1,10 @@
 ---
 trigger:
-  condition: sl.etape == 7
+  condition: sl.etape == 9
+  # Suite immédiate : poids ≥ 200, passe devant les interruptions
+  weight: 201
 on_display:
-  - sl.etape = 8
+  - sl.etape = 10
 actions:
   "Votre mari écrit bien, madame.":
     text: |

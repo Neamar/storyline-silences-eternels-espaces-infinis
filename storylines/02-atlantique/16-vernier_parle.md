@@ -1,8 +1,8 @@
 ---
 trigger:
-  condition: sl.etape == 14
+  condition: sl.etape == 16
 on_display:
-  - sl.etape = 15
+  - sl.etape = 17
 actions:
   "C'est vrai. Je l'ai dit.":
     operations:

@@ -1,8 +1,8 @@
 ---
 trigger:
-  condition: sl.etape == 13
+  condition: sl.etape == 15
 on_display:
-  - sl.etape = 14
+  - sl.etape = 16
 actions:
   "[Faire jeter les tonneaux à la mer]":
     operations:

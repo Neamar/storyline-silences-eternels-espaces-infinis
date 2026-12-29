@@ -1,8 +1,8 @@
 ---
 trigger:
-  condition: sl.etape == 15
+  condition: sl.etape == 18
 on_display:
-  - sl.etape = 16
+  - sl.etape = 19
   - r.moral += 5
 actions:
   "Toute la toile au vent. Sortons de ce trou.":

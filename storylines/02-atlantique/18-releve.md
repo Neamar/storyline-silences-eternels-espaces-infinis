@@ -1,7 +1,7 @@
 ---
 trigger:
   # Conditionnel : ne fait pas avancer sl.etape, grain suit
-  condition: sl.etape == 15 AND sl.kerbrat_ecarte
+  condition: sl.etape == 18 AND sl.kerbrat_ecarte
   weight: 2
 actions:
   "Reprenez votre quart, maître Kerbrat.":

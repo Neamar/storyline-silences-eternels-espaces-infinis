@@ -1,8 +1,9 @@
 ---
 trigger:
   # Conditionnel : ne fait pas avancer sl.etape, negrier ou froid suit
-  condition: sl.etape == 19 AND NOT sl.negrier_aborde
-  weight: 3
+  condition: sl.etape == 22 AND NOT sl.negrier_aborde
+  # Suite immédiate : poids ≥ 200, passe devant les interruptions
+  weight: 203
 actions:
   "Kerbrat, virez de bord. Nous allons essayer.":
     operations:

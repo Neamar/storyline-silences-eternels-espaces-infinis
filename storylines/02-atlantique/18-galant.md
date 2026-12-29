@@ -1,7 +1,7 @@
 ---
 trigger:
   # Conditionnel : ne fait pas avancer sl.etape, après vergue ; releve ou grain suit
-  condition: sl.etape == 15 AND sl.passageres_rationnees
+  condition: sl.etape == 18 AND sl.passageres_rationnees
   weight: 3
 actions:
   "[Laisser faire]":

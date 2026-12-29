@@ -1,8 +1,8 @@
 ---
 trigger:
-  condition: sl.etape == 20
+  condition: sl.etape == 23
 on_display:
-  - sl.etape = 21
+  - sl.etape = 24
   - g.chapitre = "detroit"
 actions:
   "Quelques tonneaux, et nous repartons.":

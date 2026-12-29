@@ -1,8 +1,9 @@
 ---
 trigger:
   # Conditionnel : ne fait pas avancer sl.etape, froid suit
-  condition: sl.etape == 19 AND sl.negrier_aborde
-  weight: 2
+  condition: sl.etape == 22 AND sl.negrier_aborde
+  # Suite immédiate : poids ≥ 200, passe devant les interruptions
+  weight: 202
 actions:
   "Nous ne pouvons rien pour eux. Éloignez-nous.":
     operations:

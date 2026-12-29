@@ -1,7 +1,7 @@
 ---
 trigger:
   # Conditionnel : ne fait pas avancer sl.etape, voile suit
-  condition: sl.etape == 18 AND g.cuisinier == "piquet"
+  condition: sl.etape == 21 AND g.cuisinier == "piquet"
   weight: 2
 on_display:
   - r.vivres -= 15

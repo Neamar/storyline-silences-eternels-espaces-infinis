@@ -19,10 +19,10 @@ Toutes doivent être atteignables avant le comptoir.
 | **Mutinerie**      | `r.moral <= 0`, ou `g.influence_vernier >= 10` à la fin de `cote_espagnole`                                             | punitions, injustices, faim, présages ; faiblesse face à Vernier                |
 | **Naufrage**       | `r.coque <= 0`                                                                                                         | forcer le détroit, mauvais chenal, combats, refus de réparer                    |
 | **Navire fantôme** | `r.equipage < 15` : plus assez d'hommes pour manœuvrer, le navire dérive (écho à la _Sainte Bénédicte_ retrouvée vide) | scorbut, combats, homme à la mer, pendaisons…                                   |
-| **Famine**         | `r.vivres <= 0` : événement d'interruption (poids ≥ 100) répétable                                                     | chaque issue coûte (cargaison, moral, hommes), jusqu'à l'une des fins ci-dessus |
+| **Famine**         | `r.vivres <= 0` : événement d'interruption (poids 100 à 199) répétable                                                     | chaque issue coûte (cargaison, moral, hommes), jusqu'à l'une des fins ci-dessus |
 | **Soif**           | `r.eau <= 0` : idem, plus brutal                                                                                       | idem                                                                            |
 
-Famine et soif sont des événements d'interruption (poids ≥ 100) **répétables**, sans drapeau de blocage : chaque action redonne des vivres ou de l'eau, ce qui fait sortir de l'événement. S'il n'y en a toujours pas assez à l'étape suivante, l'événement revient. Il n'y a pas d'option « ne rien faire ».
+Famine et soif sont des événements d'interruption (poids 100 à 199) **répétables**, sans drapeau de blocage : chaque action redonne des vivres ou de l'eau, ce qui fait sortir de l'événement. S'il n'y en a toujours pas assez à l'étape suivante, l'événement revient. Il n'y a pas d'option « ne rien faire ».
 
 **Famine** :
 
@@ -36,6 +36,8 @@ Famine et soif sont des événements d'interruption (poids ≥ 100) **répétabl
 - faire boire de l'eau de mer : eau +5, moral −10.
 
 **Répétabilité** : pas besoin de compteur de temps. Famine et soif sont écrites de façon assez générique pour être relues, et chacune de leurs actions redonne des vivres ou de l'eau : l'événement fait forcément sortir de la situation qui l'a déclenché, donc pas de boucle. Le rythme du reste se règle par les chapitres et les `weight`.
+
+**Scènes en plusieurs événements** : une interruption ne coupe jamais une scène en cours (le jugement, le dîner et son cauchemar, la fête, le négrier, le carénage). Les événements qui doivent suivre directement le précédent prennent un poids de 200 + leur poids habituel, et passent donc devant famine et soif ; l'interruption tombe juste après la scène. Le détail par arc est dans son README.
 
 ## Échelles
 

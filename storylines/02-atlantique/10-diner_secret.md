@@ -1,8 +1,10 @@
 ---
 trigger:
-  condition: sl.etape == 8
+  condition: sl.etape == 10
+  # Suite immédiate : poids ≥ 200, passe devant les interruptions
+  weight: 201
 on_display:
-  - sl.etape = 9
+  - sl.etape = 11
 actions:
   "J'ai déjà commandé ce navire. J'ai pris le canot, et je ne suis pas revenu chercher les autres.":
     operations:

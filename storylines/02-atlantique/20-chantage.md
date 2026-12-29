@@ -1,8 +1,8 @@
 ---
 trigger:
-  condition: sl.etape == 17
+  condition: sl.etape == 20
 on_display:
-  - sl.etape = 18
+  - sl.etape = 21
 actions:
   "[Descendre parler à frère Côme]":
     text: |

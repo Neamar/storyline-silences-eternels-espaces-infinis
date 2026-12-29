@@ -1,8 +1,10 @@
 ---
 trigger:
-  condition: sl.etape == 5
+  condition: sl.etape == 7
+  # Suite immédiate : poids ≥ 200, passe devant les interruptions
+  weight: 201
 on_display:
-  - sl.etape = 6
+  - sl.etape = 8
   - r.vivres -= 10
   - r.eau -= 10
 actions:

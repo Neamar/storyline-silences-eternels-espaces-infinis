@@ -1,8 +1,10 @@
 ---
 trigger:
-  condition: sl.etape == 9
+  condition: sl.etape == 11
+  # Suite immédiate : poids ≥ 200, passe devant les interruptions
+  weight: 201
 on_display:
-  - sl.etape = 10
+  - sl.etape = 12
 actions:
   "[Allumer la chandelle]":
     text: |

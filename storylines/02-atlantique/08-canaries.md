@@ -1,7 +1,7 @@
 ---
 trigger:
   # Conditionnel : ne fait pas avancer sl.etape, diner_benedicite suit
-  condition: sl.etape == 6 AND NOT sl.destination_revelee
+  condition: sl.etape == 8 AND NOT sl.destination_revelee
   weight: 2
 actions:
   "Je vous ai menti. Nous allons au détroit de Magellan.":

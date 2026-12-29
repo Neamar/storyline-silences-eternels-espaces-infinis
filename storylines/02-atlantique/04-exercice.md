@@ -1,8 +1,8 @@
 ---
 trigger:
-  # Toujours affiché, mais ne fait pas avancer sl.etape : premier_dimanche suit
   condition: sl.etape == 4
-  weight: 2
+on_display:
+  - sl.etape = 5
 actions:
   "Faites-les tirer avec la poudre, maintenant. Qu'ils entendent ce que ça fait.":
     enabled: r.cargaison >= 3

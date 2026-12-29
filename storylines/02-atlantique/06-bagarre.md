@@ -1,9 +1,8 @@
 ---
 trigger:
-  # Conditionnel : ne fait pas avancer sl.etape, jugement suit
-  condition: sl.etape == 5 AND g.cuisinier == "goupil"
-  weight: 2
+  condition: sl.etape == 6 AND g.cuisinier == "goupil"
 on_display:
+  - sl.etape = 7
   - CHARACTER "Hamon" "Jeune matelot de Saint-Malo."
 actions:
   "Aux fers. Il sera jugé demain, devant tout l'équipage.":

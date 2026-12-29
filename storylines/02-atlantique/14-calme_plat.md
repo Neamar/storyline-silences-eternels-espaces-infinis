@@ -1,8 +1,8 @@
 ---
 trigger:
-  condition: sl.etape == 12
+  condition: sl.etape == 14
 on_display:
-  - sl.etape = 13
+  - sl.etape = 15
   - r.vivres -= 20
 actions:
   "Demi-ration d'eau pour tous. Moi compris.":

@@ -1,7 +1,7 @@
 ---
 trigger:
   # Conditionnel : ne fait pas avancer sl.etape, eau_croupie suit
-  condition: sl.etape == 13 AND g.artificier == "vargas"
+  condition: sl.etape == 15 AND g.artificier == "vargas"
   weight: 2
 actions:
   "Étalez-la, maître Vargas.":
