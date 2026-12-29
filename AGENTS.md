@@ -20,7 +20,7 @@ The author reads the story with `npx storylines local .` (http://localhost:3000/
 
 ## Files
 
-- `storyline.config.yml`: title, locale, description and resources (the values always shown to the reader).
+- `storyline.config.yml`: title, locale, description and resources (the values always shown to the reader; `min` and `max` keep a number within bounds, e.g. health between 0 and 100).
 - `storylines/<storyline>/<event>.md`: one file per event, grouped by storyline (a narrative arc). Names are lowercase slugs: `olafur_missing/introduction_2.md`. A prefix like `01-` orders files and folders without being part of the slug: `01-embarquement/02-recrutement.md` is the event `recrutement` of the storyline `embarquement`. Number events in reading order, with leading zeros.
 - `storylines/<storyline>/README.md`: notes about a storyline, ignored by the compiler. Any other `.md` file whose name isn't a slug fails the compilation.
 
