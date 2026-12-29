@@ -149,8 +149,9 @@ Les petits événements du quotidien (rats, tonneaux croupis, pluie, pêche, bag
 - `notes/come.md` : le secret de frère Côme (pas ordonné), le chantage de Vernier, l'extrême-onction.
 - `notes/lhuillier.md` : le chirurgien, Jeanne et son haut mal, son alcool, et son frère mort lors du naufrage passé, jusqu'à la confrontation.
 
+Le naufrage passé n'est pas un fil à part : ses souvenirs et remords s'écrivent dans les chapitres, comme `atlantique/cauchemar`.
+
 Fils envisagés, pas encore détaillés :
 
-- `naufrage_passe` : souvenirs et remords du capitaine, murmures de l'équipage, l'équipage disparu.
 - `presages` : la magie ambiguë (sirène, feu Saint-Elme, talisman de frère Côme…).
 - `petit_louis` : le mousse, sa protection, son sacrifice éventuel.

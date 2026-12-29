@@ -16,7 +16,7 @@ Toutes doivent être atteignables avant le comptoir.
 
 | Défaite            | Déclencheur                                                                                                            | Ce qui y mène                                                                   |
 | ------------------ | ---------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------- |
-| **Mutinerie**      | `r.moral <= 0`, ou `g.influence_vernier >= 10` à la fin de `cote_espagnole`                                             | punitions, injustices, faim, présages ; faiblesse face à Vernier                |
+| **Mutinerie**      | `r.moral <= 0`, ou l'emprise de Vernier à son dénouement (`cote_espagnole`)                                           | punitions, injustices, faim, présages ; faiblesse face à Vernier                |
 | **Naufrage**       | `r.coque <= 0`                                                                                                         | forcer le détroit, mauvais chenal, combats, refus de réparer                    |
 | **Navire fantôme** | `r.equipage < 15` : plus assez d'hommes pour manœuvrer, le navire dérive (écho à la _Sainte Bénédicte_ retrouvée vide) | scorbut, combats, homme à la mer, pendaisons…                                   |
 | **Famine**         | `r.vivres <= 0` : événement d'interruption (poids 100 à 199) répétable                                                     | chaque issue coûte (cargaison, moral, hommes), jusqu'à l'une des fins ci-dessus |
@@ -41,14 +41,25 @@ Famine et soif sont des événements d'interruption (poids 100 à 199) **répét
 
 ## Échelles
 
-- **Moral** (0–100, départ 40) : ±5 petit choix, ±15 gros choix, −25 catastrophe (pendaison injuste, faim). Sous 20 : `g.influence_vernier += 1` à chaque étape (pas encore implémenté).
+- **Moral** (0–100, départ 40) : ±5 petit choix, ±15 gros choix, −25 catastrophe (pendaison injuste, faim).
 - **Coque** (0–100, départ 100) : −10 rafale, −20 combat, −30 échouage. Réparer (carénage) : +15, coûte 10 jours.
 - **Cargaison** (0–100) : part de ce que le comptoir attend. Fixée par le chargement ; chaque prélèvement se paiera au comptoir.
 - **Équipage** : −1 à −3 incident, −5 à −8 scorbut ou combat. Minimum pour manœuvrer : 15.
 - **`g.humanite`** (départ 0, positive ou négative).
-- **`g.influence_vernier`** (départ 0, non bornée) : +1/+2 par faiblesse ou échec, −1/−2 quand le capitaine lui tient tête avec justesse. 6–9 : mutinerie tentée ; 10+ : mutinerie réussie. Un joueur qui sert toujours Vernier atteint 17 à la fin de `atlantique` ; un joueur qui lui tient toujours tête descend à −5.
+- **`g.influence_vernier`** (départ 0, non bornée) : +1/+2 par faiblesse ou échec, −1/−2 quand le capitaine lui tient tête avec justesse. Les seuils du dénouement (démasqué, mutinerie tentée, mutinerie réussie) se fixeront une fois `detroit` et `cote_espagnole` écrits. Un joueur qui sert toujours Vernier atteint 17 à la fin de `atlantique` ; un joueur qui lui tient toujours tête descend à −5.
 
-**Contrainte vérifiée pour `atlantique`** (script d'exploration de tous les chemins) : un joueur qui veut garder vivres, eau et moral au-dessus de 0 jusqu'au détroit finit forcément avec une humanité négative (−1 au mieux), quels que soient chargement et cuisinier ; chacune des six combinaisons reste survivable. La fenêtre est étroite : à vivres de quai 56 ou moins, le chargement comptoir avec Piquet devient impossible ; à 62 ou plus, la zone humanité ≥ 0 et Vernier ≤ 5 redevient atteignable. Moral de départ au-dessus de 40, ou eau totale embarquée sous 120 (quai + chargement équipage), cassent aussi l'équilibre. **Avec la sauterie à vivres −15, Piquet n'a plus aucun chemin qui survit** : Piquet supporte au plus 10 jours de vivres de perte cumulée (embarquement et sauterie), il en perd 20. À régler, ou à compenser par l'événement qui puise dans la cargaison. **Tout changement de chiffre dans `embarquement` ou `atlantique` doit être revérifié.**
+**Simulation de `atlantique`** (20 000 parties aux choix tirés au hasard, après le rééquilibrage des cuisiniers ; des tendances, pas les chiffres d'un vrai lecteur) :
+
+|                                   | Piquet | Goupil |
+| --------------------------------- | ------ | ------ |
+| Arrivent au détroit               | 90 %   | 68 %   |
+| … dont passés par la famine       | 94 %   | 64 %   |
+| … dont passés par la grève        | 17 %   | 45 %   |
+| Vivres à l'entrée du détroit (médiane) | 8 jours | 8 jours |
+| Humanité (médiane, 90e centile)   | −7, −3 | −6, −2 |
+| Influence de Vernier (médiane, 90e centile, max) | 7, 11, 17 | 7, 11, 17 |
+
+Avec Goupil, on meurt du moral (grève, puis mutinerie) ; avec Piquet, on passe presque toujours par la famine, qui coûte de la cargaison. La famine est devenue l'ordinaire du voyage plutôt qu'une crise : 30 jours de détroit avec 8 jours de vivres. Le choix du chargement ne change presque rien (vivres −4 à 0) : pour en faire un vrai choix de difficulté, il faut creuser l'écart (à −15 / −5 / +10, la famine touche 98 % / 96 % / 88 % des survivants avec Piquet, 84 % / 71 % / 45 % avec Goupil). **Tout changement de chiffre dans `embarquement` ou `atlantique` doit être revérifié.**
 
 **Cible** : un joueur prudent arrive au comptoir exsangue (~20 % de coque, ~20 jours de vivres, moral 20–30). Trois ou quatre mauvais choix tuent. Pas de chemin confortable.
 
@@ -60,9 +71,9 @@ Famine et soif sont des événements d'interruption (poids 100 à 199) **répét
 | Partir avec ces 30 hommes compétents                           | moral +10                                                                         |
 | Ajouter les 15 repris de justice du prévôt                     | équipage +15, moral −10, Vernier +2                                               |
 | Vivres et eau chargés au quai (introduction)                   | vivres +60, eau +60                                                               |
-| Chargement : priorité équipage / équilibré / priorité comptoir | vivres 0 / −2 / −4 ; eau +60 / +40 / +20 ; cargaison 60 / 80 / 100                 |
-| Piquet                                                         | moral +15, vivres −5 (et des vols plus tard)                                      |
-| Goupil                                                         | moral −10, vivres +5                                                              |
+| Chargement : [FACILE] équipage / [MOYEN] équilibré / [DIFFICILE] comptoir | vivres 0 / −2 / −4 ; eau +60 / +40 / +20 ; cargaison 60 / 80 / 100                 |
+| Piquet                                                         | moral +15 (et des vols plus tard)                                                 |
+| Goupil                                                         | moral −10, vivres +15                                                             |
 | Vernier : lui ôter ses fers / les lui garder jusqu'à la mer    | Vernier +1 / humanité −1                                                          |
 
 ## Atlantique (~85 jours, 95 avec le carénage)
@@ -89,7 +100,7 @@ Famine et soif sont des événements d'interruption (poids 100 à 199) **répét
 | Le grain                   | 0     | toujours : moral +5 ; repartir aussitôt : eau +10 ; recueillir la pluie : eau +25, vivres −5                                     |
 | Passage de la Ligne        | 10    | autoriser la fête : moral +15 ; l'interdire : moral −10, Vernier +1                                                              |
 | Dérapage (fête)            | 0     | monter dans le baquet : Vernier −1 ; refuser : moral −5, Vernier +1 ; payer le gage : cargaison −5, moral +5, Vernier +1 |
-| Sauterie (Piquet)          | 0     | toujours : vivres −15 ; tendre son gobelet : moral +5, vivres −5, eau −5 ; retenir sur sa part : moral −5, humanité −1 ; aux fers : moral −5, vivres +5, humanité −1, Vernier +1 |
+| Sauterie (Piquet)          | 0     | toujours : vivres −10 ; tendre son gobelet : moral +5, vivres −5, eau −5 ; retenir sur sa part : moral −5, humanité −1 ; aux fers : moral −5, vivres +5, humanité −1, Vernier +1 |
 | Une voile au loin          | 15    | approcher : — ; passer au large : humanité −1, Vernier +1                                                                        |
 | Plaidoyer (passé au large) | 0     | virer de bord : vers le négrier ; garder le cap : humanité −1                                                                    |
 | Le négrier                 | 0     | abandonner : moral −10, humanité −2 ; piller : vivres +15, eau +10, moral +5, équipage −1, humanité −5, Vernier +1 ; aider : vivres −20, eau −20, moral −5, humanité +3 ; volontaires (repris) : idem, et équipage −2 |
@@ -101,10 +112,10 @@ Famine et soif sont des événements d'interruption (poids 100 à 199) **répét
 
 | Étape                     | Durée | Choix et effets indicatifs                                                                                                |
 | ------------------------- | ----- | ------------------------------------------------------------------------------------------------------------------------- |
-| Cap des Vierges           | 5     | attendre : +10 jours ; forcer : coque −20                                                                                 |
 | Gibet de San Julián       | 5     | moral −5 (présage)                                                                                                        |
+| Cap des Vierges           | 5     | attendre : +10 jours ; forcer : coque −20                                                                                 |
 | Labyrinthe                | 10    | suivre Kerbrat : sûr ; son instinct : risque d'échouage coque −30, +5 jours                                               |
-| Feux sur la rive          | 5     | troquer : vivres +20, eau +20 ; fuir : — ; razzier : vivres +30, équipage −2, humanité −−, Vernier −1                     |
+| Feux sur la rive          | 5     | troquer : vivres +20, eau +20 ; fuir : — ; razzier : vivres +30, équipage −2, humanité −−, Vernier +1                     |
 | La rafale                 | 3     | canot : risque équipage −4 et du canot, humanité ++, moral +10 ; abandonner l'homme : équipage −1, moral −15, humanité −− |
 | Débouché sur le Pacifique | 2     | —                                                                                                                         |
 
@@ -114,7 +125,7 @@ Famine et soif sont des événements d'interruption (poids 100 à 199) **répét
 | -------------------- | ------- | ---------------------------------------------------------------------------------------------------- |
 | La route             | 20 / 30 | côte : risque patrouille accru ; large : +10 jours                                                   |
 | Scorbut              | 5       | équipage −5 à −8 ; aiguade : équipage −2 sur les survivants, vivres frais +15, risque d'alerte       |
-| Témoins              | 2       | laisser partir : risque d'alerte ; retenir : vivres −5 ; tuer : humanité −−−, Vernier −1             |
+| Témoins              | 2       | laisser partir : risque d'alerte ; retenir : vivres −5 ; tuer : humanité −−−, Vernier +1             |
 | Patrouille espagnole | 5       | se cacher : +5 jours ; fuir : coque −10 ; bluffer (Kerbrat) : — ; combattre : coque −25, équipage −5 |
 | Dénouement Vernier   | 3       | selon `g.influence_vernier`                                                                          |
 | Arrivée au comptoir  | 2       | —                                                                                                    |

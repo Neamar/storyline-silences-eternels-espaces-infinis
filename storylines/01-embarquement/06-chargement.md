@@ -5,7 +5,7 @@ on_display:
   - sl.etape = 6
   - CHARACTER "Maître Moustache" "Le chat du bord, gris et balafré. Il dort dans le hamac de Petit-Louis."
 actions:
-  "Rendez les fèves et le biscuit. Le comptoir aura tout ce qu'il attend.":
+  "[DIFFICILE] Rendez les fèves et le biscuit. Le comptoir aura tout ce qu'il attend.":
     operations:
       - r.vivres -= 4
       - r.eau += 20
@@ -14,7 +14,7 @@ actions:
       Le commis coche sa liste jusqu'à la dernière ligne, satisfait. Toute la nuit, les hommes descendent dans les barques les sacs qu'ils avaient montés à Nantes.
 
       Ballu ne dit rien. Il regarde partir le biscuit comme on regarde partir un cercueil.
-  "[Faire la part des choses]":
+  "[MOYEN] Faire la part des choses":
     operations:
       - r.vivres -= 2
       - r.eau += 40
@@ -23,7 +23,7 @@ actions:
       Je renvoie un peu de tout : quelques tonneaux d'eau, des sacs de fèves, des caisses d'outils, une partie du vin. Le commis raye des lignes en soupirant, comme on raye des dettes impayées.
 
       Personne n'est content. C'est peut-être bon signe.
-  "Rendez à monsieur d'Aubigny ce qui ne tient pas. Mes hommes mangeront d'abord.":
+  "[FACILE] Rendez à monsieur d'Aubigny ce qui ne tient pas. Mes hommes mangeront d'abord.":
     operations:
       - r.eau += 60
       - r.cargaison = 60

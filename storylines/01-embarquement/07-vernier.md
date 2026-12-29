@@ -17,7 +17,7 @@ actions:
       - g.humanite -= 1
       - sl.vernier_aux_fers = true
     text: |
-      Vernier ne proteste pas.  Il lève ses poignets enchaînés vers moi, comme en salutations :
+      Vernier ne proteste pas. Il lève ses poignets enchaînés vers moi, comme en salutations :
 
       « Jusqu'à la mer. C'est noté, capitaine. »
 

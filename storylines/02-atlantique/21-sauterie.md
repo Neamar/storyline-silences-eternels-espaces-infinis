@@ -4,7 +4,7 @@ trigger:
   condition: sl.etape == 21 AND g.cuisinier == "piquet"
   weight: 2
 on_display:
-  - r.vivres -= 15
+  - r.vivres -= 10
 actions:
   "[Tendre mon gobelet]":
     enabled: r.vivres >= 5 AND r.eau >= 5
