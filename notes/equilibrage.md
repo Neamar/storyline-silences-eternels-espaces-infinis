@@ -68,7 +68,7 @@ Famine et soif sont des événements d'interruption (poids ≥ 100) **répétabl
 | Étape                      | Durée | Choix et effets                                                                                                                  |
 | -------------------------- | ----- | -------------------------------------------------------------------------------------------------------------------------------- |
 | Premiers jours             | 10    | pli : révéler la destination : moral −10, humanité +1, Vernier +1 ; mentir : humanité −1                                         |
-| Mal de mer (repris)        | 0     | les faire travailler : moral +5, humanité −1, Vernier −1 ; les laisser : moral −5, vivres −5, humanité +1                               |
+| Mal de mer (repris)        | 0     | les faire travailler : moral +5, humanité −1, Vernier −1 ; les laisser : moral −5, vivres −10, humanité +1                               |
 | Première soupe             | 0     | Piquet : clé du vin : moral −5 ; trinquer : moral +5, vivres −5 · Goupil : lard : moral +5, vivres −10 ; ses comptes : moral −5  |
 | Superstitions              | 0     | laisser la coiffe : moral +5 ; la jeter : moral −10, Vernier +1 ; la faire bénir : moral +3                                      |
 | Exercice du canon          | 0     | tirer pour de bon : cargaison −3, moral +10 ; rester à vide : —                                                                  |
@@ -78,9 +78,9 @@ Famine et soif sont des événements d'interruption (poids ≥ 100) **répétabl
 | Kerbrat                    | 0     | rendre la carte : — ; la garder : — ; l'écarter du commandement : moral −10, humanité −1, Vernier +2                             |
 | Poissons volants           | 0     | toujours : vivres +5, moral +5 ; en plus, la poudre de l'artificier : Mauduit cargaison −3, vivres +15, moral +5 ; Vargas cargaison −8, vivres +15, moral +10 |
 | Dîner des officiers        | 0     | aucun effet chiffré ; le secret livré (`g.secret_diner`) sert à Vernier dans `vernier_parle`                                     |
-| Pot-au-Noir                | 20    | demi-ration pour tous : eau −10, moral −10, humanité +1 ; ration entière : eau −15 ; rationner les passagères (Kerbrat) : eau −5, moral +5, humanité −1 |
+| Pot-au-Noir                | 20    | demi-ration pour tous : eau −30, moral −10 ; ration entière : eau −45, humanité +1 ; rationner les passagères (Kerbrat) : eau −25, moral +5, humanité −1 |
 | Poudre humide (Vargas)     | 0     | le laisser faire : coque −10 ; l'interdire : cargaison −10 ; éteindre le foyer : moral −5                                        |
-| Eau croupie                | 0     | jeter le tonneau : eau −10 ; filtrer et boire : moral −5, équipage −1, humanité −2 ; faire bouillir : eau −5, vivres −5          |
+| Eau croupie                | 0     | jeter le tonneau : eau −15 ; filtrer et boire : moral −5, équipage −1, humanité −2 ; faire bouillir : eau −5, vivres −10         |
 | Vernier parle              | 0     | avouer : moral −10, humanité +1, Vernier −1 ; « un faussaire » : moral −5, humanité −1, Vernier +2 ; aux fers : moral −5, humanité −1, Vernier +3 ; regarder Solange : Vernier −2 ; regarder Lhuillier : Vernier +1 ; regarder Kerbrat (écarté) : moral −5, Vernier +2 |
 | La vergue                  | 0     | toujours : coque −5 ; vin du comptoir pour Lhuillier : cargaison −1 ; opérer à jeun : moral −10, équipage −1                     |
 | La relève (Kerbrat écarté) | 0     | sans condition : moral +5, Vernier −1 ; sous la surveillance de Ballu : moral −5                                                 |

@@ -6,7 +6,7 @@ on_display:
 actions:
   "[Faire jeter le tonneau à la mer]":
     operations:
-      - r.eau -= 10
+      - r.eau -= 15
     text: |
       Il faut quatre hommes pour le hisser par-dessus le plat-bord. Le tonneau flotte un moment, debout, sa marque tournée vers nous, puis il s'éloigne avec une lenteur exaspérante, faute de vent.
 
@@ -25,7 +25,7 @@ actions:
   "Faites-la bouillir sur le potager.":
     operations:
       - r.eau -= 5
-      - r.vivres -= 5
+      - r.vivres -= 10
     text: |
       Pendant deux jours, le potager ne cuit plus rien d'autre. L'eau bout dans le chaudron, s'évapore pour un tiers, et ce qui reste a le goût du bois brûlé. Mais elle ne sent plus.
 

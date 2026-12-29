@@ -4,20 +4,19 @@ trigger:
 on_display:
   - sl.etape = 13
   - r.vivres -= 20
-  - r.eau -= 20
 actions:
   "Demi-ration d'eau pour tous. Moi compris.":
     operations:
-      - r.eau -= 10
+      - r.eau -= 30
       - r.moral -= 10
-      - g.humanite += 1
     text: |
       Les hommes grondent, mais ils voient Petit-Louis me porter mon gobelet à moitié vide, sur la dunette, devant tous. Je le bois lentement, jusqu'à la dernière goutte.
 
       À la relève, je vois Ballu verser la moitié de sa propre ration dans le gobelet d'un gabier qui tremble de fièvre. Il ne dit rien, et personne ne se moque de lui.
   "Ration entière. Le vent reviendra.":
     operations:
-      - r.eau -= 15
+      - r.eau -= 45
+      - g.humanite += 1
     text: |
       Les hommes boivent, et quelqu'un remercie le capitaine à voix haute.
 
@@ -29,7 +28,7 @@ actions:
   "Les passagères boiront moins. Elles ne manœuvrent pas.":
     operations:
       - sl.passageres_rationnees = true
-      - r.eau -= 5
+      - r.eau -= 25
       - r.moral += 5
       - g.humanite -= 1
     text: |

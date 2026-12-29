@@ -22,7 +22,7 @@ actions:
   "Laissez-les jusqu'à ce que la mer se calme. Maître Lhuillier verra ce qu'il peut faire.":
     operations:
       - r.moral -= 5
-      - r.vivres -= 5
+      - r.vivres -= 10
       - g.humanite += 1
     text: |
       Lhuillier descend avec son coffre et en sort un flacon. Avant de servir quiconque, il y goûte, les yeux mi-clos.
