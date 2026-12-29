@@ -6,7 +6,6 @@ on_display:
 actions:
   "Ôtez-lui ses fers. À bord, il est un matelot comme les autres.":
     operations:
-      - g.humanite += 1
       - g.influence_vernier += 1
     text: |
       Ballu lui ôte ses fers. Vernier se frotte les poignets, me remercie d'une phrase si bien tournée que je jurerais qu'il l'a préparée, et descend dans l'entrepont.

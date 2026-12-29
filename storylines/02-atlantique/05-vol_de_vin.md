@@ -5,8 +5,6 @@ trigger:
   weight: 2
 actions:
   "Aux fers. Il sera jugé demain, devant tout l'équipage.":
-    text: |
-      Ballu traîne Hamon jusqu'aux fers, au pied du grand mât. Il chantonne avec nostalgie avant d'enfin s'endormir, la joue contre le pont.
 ---
 
 Je suis réveillé en pleine nuit par des cris et des pas lourds sur l'échelle.

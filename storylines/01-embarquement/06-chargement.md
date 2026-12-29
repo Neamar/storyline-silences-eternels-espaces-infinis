@@ -6,8 +6,8 @@ on_display:
 actions:
   "Rendez les fèves et le biscuit. Le comptoir aura tout ce qu'il attend.":
     operations:
-      - r.vivres -= 60
-      - r.eau -= 40
+      - r.vivres -= 4
+      - r.eau += 20
       - r.cargaison = 100
     text: |
       Le commis coche sa liste jusqu'à la dernière ligne, satisfait. Toute la nuit, les hommes descendent dans les barques les sacs qu'ils avaient montés à Nantes.
@@ -15,8 +15,8 @@ actions:
       Ballu ne dit rien. Il regarde partir le biscuit comme on regarde partir un cercueil.
   "[Faire la part des choses]":
     operations:
-      - r.vivres -= 30
-      - r.eau -= 20
+      - r.vivres -= 2
+      - r.eau += 40
       - r.cargaison = 80
     text: |
       Je renvoie un peu de tout : quelques tonneaux d'eau, des sacs de fèves, des caisses d'outils, une partie du vin. Le commis raye des lignes en soupirant, comme on raye des dettes impayées.
@@ -24,11 +24,10 @@ actions:
       Personne n'est content. C'est peut-être bon signe.
   "Rendez à monsieur d'Aubigny ce qui ne tient pas. Mes hommes mangeront d'abord.":
     operations:
+      - r.eau += 60
       - r.cargaison = 60
     text: |
       Le commis pâlit, puis raye des lignes entières : des tonneaux de vin, des caisses d'outils, des sacs de semences. Il ne proteste pas. Il écrit seulement, longuement, dans la marge.
-
-      Ballu, lui, donne une claque dans le dos de Kerbrat qui le fait vaciller.
 ---
 
 Les barques arrivent avec la nuit, sans fanal, à la rame. Le commis de Daubigny, celui du quai, monte à bord le premier, une liste à la main.

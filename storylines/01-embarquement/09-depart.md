@@ -25,7 +25,7 @@ Tout l'équipage est sur le tillac, tête nue. Frère Côme s'avance au pied de 
 {% if sl.vernier_aux_fers %}
 De la cale monte une voix qui donne les répons mieux que personne : celle de Vernier.
 {% else %}
-Vernier, je le remarque, connaît les répons mieux que personne.
+Vernier connaît les répons mieux que personne.
 {% endif %}
 
 {% if g.artificier == "vargas" %}
@@ -42,4 +42,4 @@ Sur la statue de sainte Bénédicte, repeinte de frais, une longue traînée rou
 
 « C'est la pluie de cette nuit, dit frère Côme d'une voix forte. La pluie, et la peinture fraîche. Rien d'autre. »
 
-Je veux bien le croire. Personne ne l'essuie, pourtant.
+Personne ne l'essuie, pourtant.

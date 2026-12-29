@@ -8,7 +8,7 @@ actions:
     operations:
       - g.cuisinier = "goupil"
       - r.moral -= 10
-      - r.vivres += 15
+      - r.vivres += 5
     text: |
       Goupil s'incline, essuie sa cuillère et la range dans sa poche. Kerbrat inscrit son nom avec, me semble-t-il, un certain soulagement.
 
@@ -17,7 +17,7 @@ actions:
     operations:
       - g.cuisinier = "piquet"
       - r.moral += 15
-      - r.vivres -= 20
+      - r.vivres -= 5
     text: |
       Piquet lève sa gourde à ma santé, et boit. Puis à la santé du navire. Et à la santé de sainte Bénédicte. Kerbrat inscrit son nom sans un mot.
 

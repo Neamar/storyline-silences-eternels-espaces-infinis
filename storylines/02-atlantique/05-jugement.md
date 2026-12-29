@@ -74,7 +74,7 @@ Kerbrat énonce la faute, sans hausser la voix.
 Avant que je puisse parler, Vernier fait un pas hors du rang.
 
 {% if s.embarquement.repris_de_justice %}
-Derrière lui, les hommes du prévôt se sont rangés en bloc. Ils ne rient pas. Quinze hommes sortis des geôles de Nantes, qui n'ont rien à perdre : je me surprends à compter ceux qui portent un couteau à la ceinture.
+Derrière lui, les hommes du prévôt se sont rangés en bloc. Quinze hommes sortis des geôles de Nantes, qui n'ont rien à perdre : je me surprends à compter ceux qui portent un couteau à la ceinture.
 {% endif %}
 
 « Le capitaine permet-il qu'un homme parle pour lui ? À terre, même un faussaire a droit à un avocat. J'en sais quelque chose. »

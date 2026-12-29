@@ -8,8 +8,8 @@ on_display:
   - g.influence_vernier = 0
   - sl.etape = 1
     # Les vivres et l'eau chargés au quai ; le chargement en renverra une partie
-  - r.vivres += 190
-  - r.eau += 130
+  - r.vivres += 60
+  - r.eau += 60
 actions:
   "Je vous ramènerai votre navire, monsieur.":
     text: Daubigny incline la tête, plus satisfait du « monsieur » que de la promesse. Il s'éloigne sans un regard pour la femme en noir.

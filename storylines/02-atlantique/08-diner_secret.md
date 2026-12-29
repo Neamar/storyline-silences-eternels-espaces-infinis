@@ -36,7 +36,7 @@ actions:
     operations:
       - g.secret_diner = "daubigny"
     text: |
-      « Ma fille se porte bien. » Je revois le paraphe de Daubigny, qui mange le tiers de la page. Je ne sais pas si c'était une nouvelle, ou une menace.
+      Je revois le paraphe de Daubigny, qui mange le tiers de la page, sous ses quatre mots : « Ma fille se porte bien ». Je ne sais pas si c'était une nouvelle, ou une menace.
 
       Solange ne répond pas tout de suite.
 
@@ -49,7 +49,7 @@ actions:
       Par le sabord, j'entends son pas sur le tillac. Il me semble qu'il dépasse sa cabine. Mais j'ai trop bu pour en être sûr.
 ---
 
-Les chandelles ont baissé. Kerbrat est sorti le premier, pour son quart, puis frère Côme, pour ses complies. Marguerite Lestang a emmené Jeanne, qui protestait qu'elle n'avait pas sommeil. Lhuillier somnole dans son fauteuil, le menton sur la poitrine.
+Les chandelles ont baissé. Kerbrat est sorti le premier, pour son quart ; puis frère Côme, pour ses complies. Marguerite Lestang a emmené Jeanne, qui protestait qu'elle n'avait pas sommeil. Lhuillier somnole dans son fauteuil, le menton sur la poitrine.
 
 Il ne reste que Solange Ozanne. Elle prend la cruche de vin, et remplit mon verre sans me demander mon avis.
 
@@ -59,4 +59,4 @@ Je bois. Elle attend, comme si elle rassemblait son courage avant de parler.
 
 « Sur les quais de Nantes, on dit que vous aviez juré de ne jamais remonter sur ce navire. On dit aussi que personne d'autre ne voulait le commander. Alors pourquoi vous ? Pourquoi ce voyage ? »
 
-Le vin est lourd, la chambre est chaude, et sa voix me donne envie de répondre. Je repose mon verre. Pour ce soir, je ne mentirai pas : je n'en ai plus la force.
+Le vin est lourd, la chambre est chaude, et sa voix me donne envie de répondre. Je repose mon verre. Pour ce soir, je ne mentirai pas.

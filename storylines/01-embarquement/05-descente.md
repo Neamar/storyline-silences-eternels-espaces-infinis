@@ -12,7 +12,7 @@ actions:
 
       Le pilote nous mène entre les bancs, la sonde à la main, au rythme des marées : Chantenay, les îles d'Indre, Le Pellerin. Petit-Louis retourne le sablier et annonce la demi-heure, fier comme un évêque. Frère Côme prie à la proue. Personne ne parle.
 
-      À la nuit tombante, nous mouillons devant Paimbœuf. Notre cargaison ne devrait plus tarder.
+      À la nuit tombante, nous mouillons devant Paimbœuf : notre cargaison ne devrait plus tarder.
 ---
 
 Le lendemain, le reflux commence avec le jour. Le pilote de Loire est monté à bord, un vieux qui connaît chaque banc de sable entre Nantes et la mer, et qui crache par-dessus bord avant de saluer.

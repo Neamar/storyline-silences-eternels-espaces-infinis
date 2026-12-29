@@ -25,7 +25,7 @@ actions:
 
       Ballu fait sauter les fers un par un, et répète à chacun la même phrase, le nez contre le sien :
 
-      « Ici, c'est moi, la prison. »
+      « Maintenant, c'est moi, la prison. »
 ---
 
 Devant une taverne du quai, Yves Kerbrat a installé une table, un encrier et le rôle d'équipage. Mon second est breton, la quarantaine. Il me tend le registre sans un commentaire : la page est à moitié vide.
