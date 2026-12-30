@@ -1,18 +1,77 @@
 # Détroit
 
-Troisième arc : le passage du détroit de Magellan, temps fort dangereux pour la coque et les hommes. Commence avec `g.chapitre == "detroit"`, le passe à `"cote_espagnole"`.
+Troisième arc : de la côte patagonne au débouché sur la mer du Sud, par le détroit de Magellan. Temps fort dangereux pour la coque et les hommes. Commence avec `g.chapitre == "detroit"` (posé par `atlantique/aiguade`), le passe à `"cote_espagnole"`.
 
-Chenaux en labyrinthe, rafales tombant des montagnes, froid, feux sur les rives (la « Terre de Feu »).
+Chenaux en labyrinthe, marées violentes à l'est, rafales tombant des montagnes à l'ouest, froid, neige, feux sur les rives (la « Terre de Feu »). L'hiver austral arrive.
+
+## Structure
+
+Comme `atlantique` : un fichier par événement, numéroté dans l'ordre de lecture, enchaînés par `sl.etape`. Chaque événement toujours affiché se déclenche sur `sl.etape == N` et passe l'étape à N+1. Un événement **conditionnel** porte le numéro de l'événement qu'il précède, `weight: 2`, et ne touche pas à `sl.etape`.
+
+Chaque étape consomme ses jours de vivres et d'eau dans l'`on_display` de son premier événement toujours affiché, indiqué ci-dessous (~30 jours en tout, 40 si l'on attend au cap des Vierges).
+
+Les scènes en plusieurs événements prennent 200 + leur poids habituel pour ne pas être coupées par famine ou soif : à préciser étape par étape.
+
+**Les vivres.** La simulation de `atlantique` donne une médiane de 8 jours de vivres à l'entrée du détroit : la famine sera l'ordinaire de l'arc. Les sources de nourriture propres au détroit (manchots, moules, troc avec les habitants) doivent donc compter, et se payer.
 
 ## Étapes
 
-1. **Le gibet de San Julián.** En longeant la côte patagonne, avant l'entrée du détroit (San Julián est par 49° sud, le cap des Vierges par 52°) : escale dans la baie où Magellan a pendu ses mutins ; une potence pourrie s'y dresse encore. Présage ambigu : avertissement aux mutins, ou au capitaine ? Vernier le commente. Frère Côme, qui parlait jusque-là contre les superstitions, prêche devant la potence une lecture qui sert Vernier : un châtiment pour les chefs qui trahissent. C'est le chantage qui parle (voir `notes/come.md`), mais le lecteur ne le sait pas encore.
-2. **L'entrée, au cap des Vierges.** Attendre un vent favorable (vivres) ou forcer (coque).
-3. **Le labyrinthe.** Brouillard, choix du chenal : se fier à Kerbrat, qui a déjà passé le détroit sur un navire espagnol (voir `atlantique`, étape « Kerbrat »), ou à son propre instinct. Risque d'échouage. Kerbrat est loyal : se fier à lui est le bon choix, mais le lecteur a des raisons d'en douter.
-4. **Les feux sur la rive.** Rencontre avec les habitants : troquer eau et viande, fuir, ou les razzier comme le réclame Vernier. Pèse lourd sur `g.humanite`.
-5. **La rafale.** Un homme à la mer : Le Guen, le vieux gabier né coiffé (voir `atlantique/superstitions`). Si sa coiffe a été jetée à la mer (`s.atlantique.coiffe_jetee`), l'équipage y voit la cause de sa chute, et le capitaine en porte la faute ; sinon, on s'étonne que la coiffe ne l'ait pas protégé. Jamais tranché. Le récupérer impose de mettre à l'eau l'unique canot, en écho direct au naufrage passé. Risquer des hommes pour un seul ? Y aller soi-même ? Un des grands moments de l'histoire.
-6. **Le débouché sur le Pacifique.** Une mer « pacifique », d'un calme ironique. Passe `g.chapitre` à `"cote_espagnole"`.
+### 1. San Julián (5 jours, dans `gibet`)
+
+- **`01-gibet`.** En longeant la côte patagonne, avant l'entrée du détroit (San Julián par 49° sud, le cap des Vierges par 52°) : escale dans la baie où Magellan a fait exécuter ses mutins en 1520, et où il a abandonné à terre un capitaine et un prêtre. Une potence pourrie s'y dresse encore. Présage ambigu : avertissement aux mutins, ou au capitaine ? Vernier le commente. Frère Côme, qui parlait jusque-là contre les superstitions, prêche devant la potence une lecture qui sert Vernier : un châtiment pour les chefs qui trahissent. C'est le chantage qui parle (voir `notes/come.md`), mais le lecteur ne le sait pas encore.
+
+### 2. L'entrée (5 jours, ou 15, dans `vierges`)
+
+- **`02-vierges`.** Le cap des Vierges, puis les deux goulets, où la marée entre et sort comme un fleuve. Attendre un vent favorable (+10 jours de vivres et d'eau) ou forcer à contre-courant (coque −20). L'artificier peut compter : Mauduit se tait, Vargas a une théorie.
+- **`03-manchots`** (toujours affiché, 0 jour). L'île aux oiseaux du premier bassin : des milliers de manchots, qui ne fuient pas l'homme. Les hommes les assomment au bâton. Vivres frais, beaucoup ; scène de massacre absurde et joyeuse, que le capitaine peut arrêter ou laisser aller. Petit-Louis en adopte un ? Maître Moustache s'en régale (si `NOT s.crises.chat_mange`) ? Le cuisinier se révèle encore : Goupil compte, vide et sale tout, en barils pour les semaines à venir (beaucoup de vivres, moral morne) ; Piquet en fait un festin le soir même, et en gâche la moitié (moins de vivres, gros moral). Le festin prépare la scène suivante.
+- **`04-crise_de_foie`** (toujours affiché, `weight: 201` : suite directe des manchots). Après des mois de biscuit, Ballu s'est goinfré de graisse de manchot, et se tord dans son hamac : il croit mourir. Il fait appeler le capitaine et lui fait promettre de veiller sur Petit-Louis. Dans la fièvre, il en dit plus qu'il ne voudrait : un petit frère, mousse comme lui, une disette en mer, mort de faim (voir son secret dans `notes/personnages.md`). Il s'arrête avant l'essentiel, qu'il a mangé sa part, mais avec un sous-entendu qu'on relira autrement une fois le secret connu (par exemple, son regard sur l'os de manchot qu'il tient encore : « C'est la faim qui l'a pris. La faim, ou… »). La fin de l'aveu est gardée pour le moment où il découvrira que Petit-Louis est l'espion de Daubigny. Lhuillier le soigne, à jeun ou non, et Ballu s'en remet ; au matin, il ne parle plus de rien. Promettre, ou non, pose `sl.promesse_ballu`, lu par `cote_espagnole` pour la tutelle de Petit-Louis. Une touche de comédie dans le drame : ce n'est qu'une indigestion.
+
+### 3. Port-Famine (0 jour, dans `port_famine`)
+
+- **`05-port_famine`.** Les ruines d'une colonie espagnole fondée pour fermer le détroit, que les marins appellent Port-Famine : jamais ravitaillée, elle n'est plus que des maisons pleines de morts, et un gibet sur la place. On garde le nom (Rey Don Felipe, Sarmiento) sans en faire un récit historique : le monde est légèrement parallèle. Les hommes y voient leur avenir ; le lecteur attentif y voit **le comptoir** : une colonie oubliée par ceux qui l'ont envoyée. Le capitaine fouille, ou passe : de vieux canons, une église vide, peut-être un survivant à recueillir (une bouche de plus, et un Espagnol à bord avant la côte espagnole). **Marguerite Lestang** descend à terre, ou regarde depuis le plat-bord : une colonie qu'on a cessé de ravitailler, des lettres qui ont cessé d'arriver. Elle se trouble, serre ses lettres nouées d'un ruban, pose une question de trop sur le temps que tiennent des hommes sans nouvelles de France (son secret, voir `notes/personnages.md`).
+
+### 4. Le labyrinthe (10 jours, dans `labyrinthe`)
+
+- **`06-labyrinthe`.** Après le cap Froward, la pointe sud du continent, le détroit tourne au nord-ouest : brouillard, chenaux qui se ressemblent tous, falaises noires et glaciers. Se fier à Kerbrat, qui a déjà passé le détroit sur un navire espagnol (`atlantique/kerbrat_carte`), ou à son propre instinct (échouage : coque −30, +5 jours). Kerbrat est loyal : se fier à lui est le bon choix, mais le lecteur a des raisons d'en douter. Selon `s.atlantique.carte_confisquee`, c'est le capitaine qui a la carte, annotée dans une langue qu'il lit mal, et Kerbrat qui a la mémoire ; selon `s.atlantique.kerbrat_ecarte`, Kerbrat se souvient de l'humiliation. On ne navigue pas de nuit dans le chenal : chaque soir, on mouille dans une anse.
+- **`07-alambic`** (seulement si `g.artificier == "vargas"`, `weight: 2`). Le froid donne une raison de boire : Vargas et Lhuillier distillent en cachette, avec un alambic monté dans la cale, trop près de la poudre (voir `notes/lhuillier.md`) ; Piquet en est, s'il est à bord (`g.cuisinier == "piquet"`), et fournit le vin du comptoir. Un début d'incendie révèle l'affaire : fumée dans l'entrepont, la chaîne des seaux, la Sainte-Barbe à quelques pas. Coque et cargaison selon la vitesse de la réponse ; ensuite, le capitaine tranche : briser l'alambic, punir (et qui : l'artificier, le chirurgien, le cuisinier, dont il a besoin tous les trois ?), ou le garder sous surveillance pour réchauffer les hommes. Juste avant le Saint-Elme : Lhuillier, s'il a bu, devra soigner Jeanne.
+- **`07-saint_elme`** (toujours affiché). Une nuit de tempête, des flammes bleues aux mâts : le feu Saint-Elme. Les hommes y voient un présage, Côme la protection du saint. Cette nuit-là, **première crise de Jeanne Rivière**, en public (voir `notes/lhuillier.md`) : Côme y voit une possession et veut l'exorciser, Lhuillier y voit une maladie et sort son laudanum ; l'équipage, une femme maudite sur un navire maudit, une punition divine, presque une sorcière : vers 1590, c'est le cœur de la chasse aux sorcières (Bodin, _De la démonomanie des sorciers_, 1580). Le capitaine arbitre. Le **flacon brun** de `atlantique/vergue` passe de la trousse de Lhuillier aux mains de Jeanne, qui le serre contre elle : le lecteur fait le lien. Jamais tranché. Plus dur si `s.atlantique.passageres_rationnees`.
+
+### 5. Les feux sur la rive (5 jours, dans `feux`)
+
+- **`08-feux`.** Des feux la nuit, puis des pirogues d'écorce, un foyer allumé au milieu de chacune. Rencontre avec les habitants : troquer eau et viande, fuir, ou les razzier comme le réclame Vernier. Pèse lourd sur `g.humanite`. Si `s.atlantique.fumees_vues`, les hommes croient qu'on les suit depuis la baie du carénage.
+
+### Les amants (0 jour)
+
+- **`09-canot`.** La liaison de Solange Ozanne et de Vernier, dans son propre événement (voir les secrets dans `notes/personnages.md`). Sur un navire où l'on dort à quarante dans l'entrepont, où les cabines des passagères touchent la chambre du capitaine, il ne reste qu'un endroit où être seuls : **l'unique canot**, sur le tillac, sous sa bâche, une nuit de mouillage, quand la bordée de quart se réduit à deux hommes qui somnolent à l'avant. Le capitaine, qui ne dort pas, vient comme souvent s'asseoir près du canot (le naufrage passé) : la bâche est lacée de l'intérieur, et l'on y respire. Une voix étouffée, un rire de femme, ou le châle de Solange qui dépasse. **Rien n'est dit explicitement** : le lecteur comprend, le texte ne nomme pas. Soulever la bâche (Vernier, une phrase mordante ; Solange ne baisse pas les yeux), s'en aller sans bruit, ou appeler la bordée (le scandale : Solange humiliée devant l'équipage, qui cesse de jaser sur le capitaine ; humanité). Plus amer si `s.atlantique.liaison_devinee`, ou si le capitaine a vu le geste de `atlantique/galant` (`s.atlantique.passageres_rationnees`). Le canot servira dans la scène suivante.
+
+### 6. La rafale (3 jours, dans `rafale`)
+
+- **`10-rafale`.** Une rafale tombée des montagnes couche le navire. Un homme à la mer : Le Guen, le vieux gabier né coiffé (`atlantique/superstitions`). Si sa coiffe a été jetée (`s.atlantique.coiffe_jetee`), l'équipage y voit la cause de sa chute, et le capitaine en porte la faute ; sinon, on s'étonne que la coiffe ne l'ait pas protégé. Jamais tranché. Le récupérer impose de mettre à l'eau l'unique canot, en écho direct au naufrage passé. Risquer des hommes pour un seul ? Y aller soi-même ? Un des grands moments de l'histoire. Lhuillier regarde le capitaine devant le canot (graine de la confrontation sur son frère).
+
+### 7. La mer du Sud (2 jours, dans `pacifique`)
+
+- **`11-pacifique`.** Le cap Pilier, puis une mer « pacifique », d'un calme ironique. Passe `g.chapitre` à `"cote_espagnole"`.
+
+## Drapeaux `sl.`
+
+- `sl.etape` : l'étape en cours.
+- `sl.promesse_ballu` : le capitaine a promis à Ballu de veiller sur Petit-Louis (`crise_de_foie`). Lu par `cote_espagnole` (`s.detroit.promesse_ballu`).
+
+## Lu depuis les arcs précédents
+
+- `s.embarquement.repris_de_justice` : le More, Jacquot.
+- `s.atlantique.coiffe_jetee` : la rafale.
+- `s.atlantique.carte_confisquee`, `s.atlantique.kerbrat_ecarte` : le labyrinthe.
+- `s.atlantique.fumees_vues` : les feux.
+- `s.atlantique.passageres_rationnees` : Jeanne au Saint-Elme.
+- `s.atlantique.liaison_devinee` : les amants.
+- `s.crises.chat_mange` : Maître Moustache.
+
+## Points ouverts
+
+- **Les présages** : d'autres scènes à placer dans l'arc ? Petit-Louis n'a pas de scène ici (voir `cote_espagnole`).
+- **Les durées** : 30 jours avec 8 jours de vivres. Les manchots suffisent-ils, ou faut-il raccourcir ?
 
 ## À reprendre de `atlantique`
 
-- **Le flacon brun** (voir `notes/lhuillier.md`) : montrer Jeanne Rivière avec le flacon de laudanum que Lhuillier garde pour elle dans `atlantique/vergue`.
+- **Le flacon brun** (voir `notes/lhuillier.md`) : montrer Jeanne Rivière avec le flacon de laudanum que Lhuillier garde pour elle dans `atlantique/vergue`. Proposé dans `saint_elme`.

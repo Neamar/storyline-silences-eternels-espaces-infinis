@@ -13,3 +13,7 @@ Quatrième arc : remonter la côte du Pérou en évitant la marine espagnole et 
    - moyenne : tentative de mutinerie, écrasée à un prix à définir ;
    - forte : la mutinerie réussit. **C'est une fin** : le capitaine est tué ou abandonné, en écho à son propre crime.
 6. **L'arrivée au comptoir**, une crique cachée. Passe `g.chapitre` à `"comptoir"`.
+
+## Fil Petit-Louis
+
+À placer dans l'arc, avant le dénouement de Vernier (étape à fixer) : une scène où le capitaine peut **prendre Petit-Louis sous son aile**, lui apprendre à faire le point, à tenir le journal de bord, à lire (le mousse « ne sait pas lire », dit-il dans `crises/avertissement_liste`). S'il le fait, l'enfant, choyé par l'homme qu'il espionne pour Daubigny, se sent coupable et **livre son secret** (voir `notes/personnages.md`) : la promesse de Daubigny de lui rendre son nom, les fouilles de nuit, peut-être le vin de `atlantique/vol_de_vin`. Ballu, qui le protège, l'apprend à son tour. S'il ne le fait pas, le secret reste entier jusqu'au comptoir ou au retour. Si le capitaine l'a promis à Ballu (`s.detroit.promesse_ballu`, dans `detroit/crise_de_foie`), la scène le rappelle.

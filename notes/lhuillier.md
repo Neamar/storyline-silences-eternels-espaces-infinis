@@ -16,10 +16,10 @@ Jeanne Rivière a le haut mal (l'épilepsie). Elle l'a caché : un mari épousé
 
 ## L'alcool
 
-Lhuillier boit en secret. Où il trouve son alcool dépend de l'embarquement, en cascade :
+Lhuillier boit en secret. Où il trouve son alcool dépend de l'embarquement :
 
 - **Piquet** est à bord (`g.cuisinier`) : ils boivent ensemble, et les vivres fondent plus vite ;
-- sinon, **Vargas** est à bord (`g.artificier`) : ils distillent en cachette, avec un alambic dans la cale, trop près de la poudre ;
+- **Vargas** est à bord (`g.artificier`) : ils distillent en cachette, avec un alambic dans la cale, trop près de la poudre, et Piquet en est s'il est à bord. Un début d'incendie révèle l'affaire (`detroit/alambic`) ;
 - sinon : il boit sa propre pharmacie, l'eau-de-vie des blessures, et ne peut plus soigner personne quand viennent les blessés. Le laudanum de Jeanne, il s'interdit d'y toucher depuis le rationnement (voir le flacon brun ci-dessous) : la rechute est à venir, et s'il finit par le boire, c'est Jeanne qui en manquera.
 
 **Le flacon brun.** Dans `atlantique/vergue`, le capitaine découvre le manque : Lhuillier, tiré du sommeil pour amputer Hamon, a les mains qui tremblent et réclame à boire, alors qu'un flacon brun, plein, dort au fond de sa trousse. Il n'y touche pas : c'est le laudanum de Jeanne, qu'il garde pour elle depuis que l'eau est comptée (« Madame Rivière a besoin de boire, capitaine. Plus qu'une autre », dans `calme_plat`). Jamais dit. **À reprendre dans `detroit`** : montrer Jeanne avec ce flacon brun (elle le serre contre elle, en boit une gorgée après un malaise, ou le cache à l'approche de frère Côme), pour que le lecteur fasse le lien.
@@ -31,7 +31,6 @@ Le frère de Lhuillier faisait partie de l'équipage abandonné lors du naufrage
 ## Points ouverts
 
 - Où placer la première crise de Jeanne (candidat retenu : la nuit du feu Saint-Elme ; elle tremble déjà au baptême de `atlantique/derapage`). La découverte de l'alcool a lieu dans `atlantique/vergue`.
-- La scène de l'alambic avec Vargas : début d'incendie, ou le capitaine qui les surprend ?
 - Le moment et la forme de la confrontation sur le frère.
 
 ## Drapeaux
