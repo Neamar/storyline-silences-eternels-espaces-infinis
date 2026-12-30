@@ -41,7 +41,7 @@ Je vide mon verre. Petit-Louis me regarde faire, puis remet la cruche à sa plac
 
 Kerbrat arrive le premier, à l'heure exacte, et s'assied sans un mot. Puis Lhuillier, rasé de frais ; il sent le clou de girofle. Puis frère Côme. Les passagères viennent ensemble : Marguerite Lestang, droite comme à la messe, Solange Ozanne, un châle sur les épaules, et Jeanne Rivière, qui regarde partout à la fois.
 
-« C'est donc ici que vous dormez, capitaine ? Et cette carte, c'est le détroit ? Maître Kerbrat, est-il vrai que vous l'avez déjà passé ? »
+« C'est donc ici que vous dormez, capitaine ? Et cette grande carte, au mur, c'est le détroit ? Maître Kerbrat, est-il vrai que vous l'avez déjà passé ? »
 
 Kerbrat lève les yeux de son assiette vide.
 

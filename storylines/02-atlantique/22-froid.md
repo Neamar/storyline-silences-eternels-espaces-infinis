@@ -36,7 +36,7 @@ Il crache par-dessus bord.
 
 « Et dessous, il y a des brasses d'herbe. Elle nous traîne comme une ancre. Ça tiendra jusqu'au détroit. Après, je ne réponds de rien. »
 
-Kerbrat déroule une carte sur la dunette, et pose le doigt sur la côte.
+Kerbrat déroule sur la dunette la grande carte imprimée du bord. Au sud de la Plata, la côte n'y est plus qu'un trait, sans un nom. Il y pose le doigt quand même.
 
 « Il y a une baie, trois jours au sud. Une plage en pente douce, de la marée. On y couche le navire, on le brûle, on le radoube. Dix jours. »
 

@@ -55,6 +55,7 @@ Les scènes en plusieurs événements prennent 200 + leur poids habituel pour ne
 ## Drapeaux `sl.`
 
 - `sl.etape` : l'étape en cours.
+- `sl.serment_gibet` : le capitaine a juré devant le gibet de San Julián que les hommes pourraient le pendre s'il les trahissait (`gibet`). À lire au dénouement de Vernier dans `cote_espagnole` (`s.detroit.serment_gibet`).
 - `sl.promesse_ballu` : le capitaine a promis à Ballu de veiller sur Petit-Louis (`crise_de_foie`). Lu par `cote_espagnole` (`s.detroit.promesse_ballu`).
 
 ## Lu depuis les arcs précédents

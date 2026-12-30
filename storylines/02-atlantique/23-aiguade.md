@@ -69,7 +69,7 @@ Il regarde les falaises.
 « La ravine tourne sans arrêt. On ne voit pas qui vient. »
 
 {% if NOT sl.carte_confisquee %}
-Kerbrat me prend à part. Il a sorti sa carte espagnole de sa cabine. Il pose le doigt sur un mot, plus au sud, au bord de la côte : _aguada_.
+Kerbrat me prend à part. Il tire de sous sa chemise le routier espagnol, celui que Petit-Louis avait ramassé. Sur la carte du bord, cette côte est vide ; sur la sienne, plus au sud, il pose le doigt sur un mot : _aguada_.
 
 « Les Espagnols ont trouvé de l'eau, là. Deux jours. Si la carte dit vrai. »
 {% endif %}
