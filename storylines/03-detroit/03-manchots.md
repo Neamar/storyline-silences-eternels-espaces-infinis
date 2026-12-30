@@ -14,8 +14,7 @@ actions:
 
       « Du sel ! Sur une viande pareille ! »
 
-      Puis il sale, en goûtant tout ce qui passe à sa portée.
-      Trois jours durant, le pont est rouge. Les barils se remplissent. Le soir, les hommes mangent leur biscuit en regardant les barils, et la graisse qu'on fait fondre pour les lampes leur met l'eau à la bouche.
+      Mais il obéit : trois jours durant, le pont est rouge. Les barils se remplissent. Le soir, les hommes mangent leur biscuit en regardant les barils, et la graisse qu'on fait fondre pour les lampes leur met l'eau à la bouche.
       {% else %}
       Goupil a déjà fait ses comptes. Il fait plumer, vider, découper ; il sale par couches, une poignée de sel entre chaque, sans en perdre un grain. Rien ne se perd : les peaux pour le cuir, la graisse pour les lampes.
 
