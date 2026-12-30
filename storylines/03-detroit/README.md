@@ -46,7 +46,7 @@ Les scènes en plusieurs événements prennent 200 + leur poids habituel pour ne
 
 ### 6. La rafale (3 jours, dans `rafale`)
 
-- **`10-rafale`.** Une rafale tombée des montagnes couche le navire. Un homme à la mer : Le Guen, le vieux gabier né coiffé (`atlantique/superstitions`). Si sa coiffe a été jetée (`s.atlantique.coiffe_jetee`), l'équipage y voit la cause de sa chute, et le capitaine en porte la faute ; sinon, on s'étonne que la coiffe ne l'ait pas protégé. Jamais tranché. Le récupérer impose de mettre à l'eau l'unique canot, en écho direct au naufrage passé. Risquer des hommes pour un seul ? Y aller soi-même ? Un des grands moments de l'histoire. Lhuillier regarde le capitaine devant le canot (graine de la confrontation sur son frère).
+- **`10-rafale`.** Une rafale tombée des montagnes couche le navire. Un homme à la mer : Le Guen, le vieux gabier né coiffé (`atlantique/superstitions`). Si sa coiffe a été jetée (`s.atlantique.coiffe_jetee`), l'équipage y voit la cause de sa chute, et le capitaine en porte la faute ; sinon, on s'étonne que la coiffe ne l'ait pas protégé. Jamais tranché. Le récupérer impose de mettre à l'eau l'unique canot, en écho direct au naufrage passé. Risquer des hommes pour un seul ? Y aller soi-même ? Un des grands moments de l'histoire. Lhuillier regarde le capitaine devant le canot (graine de la confrontation sur son frère). On peut mentionner l'ancre de miséricorde, la grande ancre du bateau ; l'ancre est l'emblème chrétien de l'espérance, et Côme pourrait apparaître en filigrane.
 
 ### 7. La mer du Sud (2 jours, dans `pacifique`)
 

@@ -58,7 +58,7 @@ Dans ma chambre, à la chandelle, j'écris à ma femme une lettre que je ne pour
 >
 > Il y a à bord un homme que le prévôt m'a imposé à Nantes. Il parle bien, et les hommes l'écoutent. On ne pend pas un homme pour ses paroles, mais ses paroles vont finir par me faire pendre. Chez ton père, à table, on le prendrait pour un homme de bonne compagnie et tu le trouverais charmant, je crois. C'est ce qui m'inquiète.
 >
-> Ton père m'a dit qu'il avait un homme à bord. Il ne m'a pas dit lequel. Depuis, je les regarde tous. Kerbrat a servi les Espagnols{% if g.artificier == "vargas" %}, Vargas en porte le nom{% endif %}, et Lhuillier en sait plus qu'il ne le dit sur
+> Ton père m'a dit qu'il avait un homme à bord. Il ne m'a pas dit lequel. Depuis, je les regarde tous. Vernier, évidemment. Kerbrat a servi les Espagnols{% if g.artificier == "vargas" %}, Vargas en porte le nom{% endif %}, et Lhuillier en sait plus qu'il ne le dit sur
 
 Je raye la dernière phrase, puis tout le paragraphe. À quoi bon ? Elle ne lira ces mots qu'à mon retour. D'ici là, j'aurai trouvé l'espion, ou bien tout cela n'aura plus d'intérêt.
 
