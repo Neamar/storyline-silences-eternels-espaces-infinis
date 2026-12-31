@@ -41,7 +41,9 @@ actions:
       « … les Antilles, mes amis. Le capitaine l'a dit. Pourquoi nous mentirait-il ? »
 ---
 
-Belle-Île n'est plus qu'une ombre à tribord, noyée de pluie fine. La terre de France s'efface avec elle.
+Belle-Île.
+
+L'île n'est plus qu'une ombre à tribord, noyée de pluie fine. La terre de France s'efface avec elle.
 
 Dans ma chambre, sous la dunette, je brise le cachet de Daubigny, une ancre sommée d'une couronne. La cire rouge s'émiette sur la table. Le pli contient une lettre, et une carte tracée à la main : une côte, des noms espagnols, et une croix à l'encre.
 

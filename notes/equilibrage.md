@@ -114,7 +114,8 @@ Avec Goupil, on meurt du moral (grève, puis mutinerie) ; avec Piquet, on passe 
 | ------------------------- | ----- | ------------------------------------------------------------------------------------------------------------------------- |
 | Gibet de San Julián       | 5     | moral −5 (présage)                                                                                                        |
 | Cap des Vierges           | 5     | attendre : +10 jours ; forcer : coque −20                                                                                 |
-| Labyrinthe                | 10    | suivre Kerbrat : sûr ; son instinct : risque d'échouage coque −30, +5 jours                                               |
+| Labyrinthe                | 10    | suivre Kerbrat : Vernier −1 ; sonder : +5 jours, moral −5 ; à droite : échouage coque −30, +5 jours, Vernier +1          |
+| Glace                     | 0     | fondre au chaudron : eau +20, coque −5 ; dans les tonneaux : eau +10                                                      |
 | Feux sur la rive          | 5     | troquer : vivres +20, eau +20 ; fuir : — ; razzier : vivres +30, équipage −2, humanité −−, Vernier +1                     |
 | La rafale                 | 3     | canot : risque équipage −4 et du canot, humanité ++, moral +10 ; abandonner l'homme : équipage −1, moral −15, humanité −− |
 | Débouché sur le Pacifique | 2     | —                                                                                                                         |
