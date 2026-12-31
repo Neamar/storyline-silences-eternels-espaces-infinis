@@ -8,7 +8,7 @@ on_display:
 actions:
   "[Faire monter Ballu dans ma chambre]":
     operations:
-      - '"ballu" APPEND TO g.secrets_decouverts'
+      - APPEND "ballu" TO g.secrets_decouverts
       - r.moral -= 5
       - g.influence_vernier += 1
     text: |
