@@ -6,6 +6,7 @@ on_display:
   - g.chapitre = "embarquement"
   - g.humanite = 0
   - g.influence_vernier = 0
+  - g.secrets_decouverts = []
   - sl.etape = 1
   - CHARACTER "Capitaine de la Pierre Grisse" "Le capitaine. Moi-même."
   - CHARACTER "Josse Daubigny" "L'armateur, mon beau-père, marchand angevin aux gants blancs."

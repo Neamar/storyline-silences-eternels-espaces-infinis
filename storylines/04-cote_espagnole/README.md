@@ -17,3 +17,8 @@ Quatrième arc : remonter la côte du Pérou en évitant la marine espagnole et 
 ## Fil Petit-Louis
 
 À placer dans l'arc, avant le dénouement de Vernier (étape à fixer) : une scène où le capitaine peut **prendre Petit-Louis sous son aile**, lui apprendre à faire le point, à tenir le journal de bord, à lire (le mousse « ne sait pas lire », dit-il dans `crises/avertissement_liste`). S'il le fait, l'enfant, choyé par l'homme qu'il espionne pour Daubigny, se sent coupable et **livre son secret** (voir `notes/personnages.md`) : la promesse de Daubigny de lui rendre son nom, les fouilles de nuit, peut-être le vin de `atlantique/vol_de_vin`. Ballu, qui le protège, l'apprend à son tour. S'il ne le fait pas, le secret reste entier jusqu'au comptoir ou au retour. Si le capitaine l'a promis à Ballu (`s.detroit.promesse_ballu`, dans `detroit/crise_de_foie`), la scène le rappelle.
+
+## À reprendre de `detroit`
+
+- **Andrés** (`s.detroit.espagnol_recueilli`) : le survivant de Port-Famine, s'il a été recueilli. Il connaît la côte et les Espagnols ; il doit la vie au capitaine, mais ce sont ses compatriotes. À utiliser aux témoins, à la patrouille (le bluff de Kerbrat), ou au dénouement de Vernier.
+- **Le serment du gibet** (`s.detroit.serment_gibet`) et **la promesse à Ballu** (`s.detroit.promesse_ballu`) : voir le README de `detroit`.

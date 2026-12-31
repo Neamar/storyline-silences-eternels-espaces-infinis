@@ -14,7 +14,11 @@ actions:
 
       Il ne meurt pas. Lhuillier lui fait boire de l'eau chaude jusqu'à ce qu'il rende tout ce qu'il a mangé depuis trois jours, puis s'en va se coucher sans un mot.
 
-      Au matin, Ballu est sur le pont avant tout le monde, gris, mais debout, et rudoie les hommes comme d'habitude. Quand je passe près de lui, il ne lève pas les yeux.
+      Au matin, Ballu est sur le pont avant tout le monde, gris, mais debout, et rudoie les hommes comme d'habitude.
+
+      Derrière lui, Tanguy, un gabier de Paimpol, souffle à son voisin : « Pas commode, le Goinfre. » L'autre pouffe. Ballu a entendu : lui qui frappe d'abord, d'habitude, ne se retourne pas.
+
+      Quand je passe près de lui, il ne lève pas les yeux.
 
       « J'ai dit des bêtises, cette nuit, capitaine ? »
 
@@ -30,6 +34,8 @@ actions:
       Il ne meurt pas. Lhuillier lui fait boire de l'eau chaude jusqu'à ce qu'il rende tout ce qu'il a mangé depuis trois jours, puis s'en va se coucher sans un mot.
 
       Au matin, Ballu est sur le pont avant tout le monde, gris, mais debout, et rudoie les hommes comme d'habitude.
+
+      Derrière lui, Tanguy, un gabier de Paimpol, souffle à son voisin : « Pas commode, le Goinfre. » L'autre pouffe. Ballu a entendu : lui qui frappe d'abord, d'habitude, ne se retourne pas.
 ---
 
 La nuit suivante, Petit-Louis frappe à ma porte, en chemise, les pieds nus.

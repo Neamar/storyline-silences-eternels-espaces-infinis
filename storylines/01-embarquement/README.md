@@ -31,6 +31,7 @@ Un galion chargé à plein passe mal les bancs de la Loire : on le charge à moi
 - `g.cuisinier`, `g.artificier` : le candidat choisi.
 - `g.chapitre` : posé à `"embarquement"` au premier événement, passé à `"atlantique"` au départ.
 - `g.humanite`, `g.influence_vernier` : initialisées ici.
+- `g.secrets_decouverts` : initialisée ici (liste vide). Chaque fois que le capitaine apprend en entier le secret d'un personnage, son nom y est ajouté (`"ballu" APPEND TO g.secrets_decouverts`), pour que les fins puissent dire « Vous avez découvert le secret de… ». Un nom par personnage : `"ballu"`, `"come"`, `"petit_louis"`, `"marguerite"`, `"jeanne"`, `"lhuillier"`, `"solange"`. Seulement les aveux entiers : une demi-révélation reste un drapeau `sl.`.
 
 ## Drapeaux `sl.`
 
