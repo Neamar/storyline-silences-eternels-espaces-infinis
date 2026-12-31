@@ -8,6 +8,7 @@ actions:
     operations:
       - r.eau += 20
       - r.coque -= 5
+      - sl.glace_fondue = true
     text: |
       Le chaudron bout trois jours sur le potager. On y brûle une échelle de l'entrepont et le panneau d'une écoutille qu'on remplace par une toile. L'eau qui en sort est trouble et a le goût de la fumée ; les hommes la boivent chaude, en se brûlant les doigts sur leur gobelet, et c'est le seul moment de la journée où ils n'ont pas froid.
 
