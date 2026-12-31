@@ -43,7 +43,7 @@ actions:
 
       À midi, un choc remonte de la quille jusque dans mes dents. Le navire s'arrête, gîte, et ne se redresse pas. Une roche, à fleur d'eau, que rien ne signalait.
 
-      Il nous faut cinq jours pour le dégager. Nous déchargeons les canons sur un îlot ; le canot porte une ancre au large, et l'équipage vire au cabestan jour et nuit, jusqu'à ce que la coque glisse en gémissant hors de la roche. Les pompes ne s'arrêtent plus.
+      Il nous faut cinq jours pour le dégager. Nous déchargeons les canons sur un îlot ; le canot porte une ancre au large, et l'équipage vire au cabestan jour et nuit, jusqu'à ce que la coque glisse en grinçant hors de la roche. Les pompes ne s'arrêtent plus.
 
       Au cabestan, Vernier pousse sa barre avec les autres. Il a du souffle de reste.
 

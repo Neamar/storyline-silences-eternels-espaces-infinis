@@ -15,7 +15,7 @@ actions:
     text: |
       Il entre en baissant la tête sous les barrots, et s'assoit sur le tabouret que je lui montre, trop petit pour lui. Ses mains sont encore rouges. Je lui sers un gobelet de vin. Il ne le touche pas.
 
-      Longtemps, il ne dit rien. Puis il parle, les yeux sur ses mains.
+      D'abord, il ne dit rien. Puis il parle, les yeux sur ses mains.
 
       « Il avait huit ans. Moi, onze. Au retour des Terres-Neuves, le biscuit a manqué. On nous donnait un biscuit pour deux, le soir, et c'est moi qui le tenais, parce que j'étais l'aîné. »
 
@@ -33,7 +33,7 @@ actions:
 
       Je ne réponds pas. Il vide le gobelet d'un trait, se lève, et sort.
 
-      Sur le tillac, les hommes l'ont vu entrer chez moi et ressortir sans un coup de garcette. Vernier n'a pas besoin de parler fort.
+      Sur le tillac, les hommes l'ont vu entrer chez moi et ressortir sans un coup de garcette. Vernier parle à mi-voix ; le lendemain, tout le navire répète ses mots.
 
       « Le capitaine a ses favoris. Frappez un homme à terre, vous, et vous verrez s'il vous sert son vin. »
   "Pas de ration pour vous pendant trois jours, maître Ballu.":

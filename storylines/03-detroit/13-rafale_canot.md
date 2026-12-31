@@ -11,7 +11,7 @@ actions:
     text: |
       Les hommes de tribord pèsent sur leurs avirons. Le canot tourne encore, plus vite, et revient presque face au navire. Le temps de comprendre, de crier l'inverse, nous avons perdu vingt brasses.
 
-      À bord, le câble de l'ancre gémit. Le navire chasse vers les rochers.
+      À bord, le câble de l'ancre se tend à craquer. Le navire chasse vers les rochers.
   "Plus fort à bâbord !":
     text: |
       Les hommes de bâbord pèsent sur leurs avirons, et le canot se redresse, file droit dans la lame. Mes mains se souviennent avant moi.

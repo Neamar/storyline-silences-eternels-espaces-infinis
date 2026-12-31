@@ -28,7 +28,7 @@ actions:
       Il hoche la tête. Puis il cherche Petit-Louis des yeux, et ne se remet au travail qu'après l'avoir trouvé.
   "Vous veillerez sur lui vous-même. On ne meurt pas d'un pingouin.":
     text: |
-      Il me regarde, longtemps, comme s'il ne comprenait pas. Puis il rit, et le rire se change en gémissement.
+      Il me regarde comme s'il ne comprenait pas. Puis il rit, et le rire se change en gémissement.
 
       « Vous êtes dur, capitaine. »
 

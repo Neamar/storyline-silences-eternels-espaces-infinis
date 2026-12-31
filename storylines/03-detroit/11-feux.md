@@ -40,11 +40,11 @@ actions:
 
       {% else %}
 
-      Vargas distribue les arquebuses. Il épaule à son tour, vise longtemps, et tire. Je ne saurais pas dire s'il a manqué exprès.
+      Vargas distribue les arquebuses. Il épaule à son tour, prend son temps pour viser, et tire. Je ne saurais pas dire s'il a manqué exprès.
 
       {% endif %}
 
-      Les autres tirent à leur tour. L'homme debout tombe dans sa pirogue. Les autres crient, rament, se jettent à l'eau. Une pirogue chavire, et son feu s'éteint dans un sifflement.
+      Les autres tirent à leur tour. L'homme debout tombe dans sa pirogue. Ils crient, rament, se jettent à l'eau. Une pirogue chavire, et son feu s'éteint dans un sifflement.
 
       Les nôtres descendent dans le canot, et vont prendre la viande dans les pirogues abandonnées. Depuis la rive, on leur lance des harpons d'os. Deux hommes ne remontent pas : l'un a la gorge percée, l'autre tombe à l'eau, et le froid le prend avant qu'on ait pu lui tendre un aviron.
 

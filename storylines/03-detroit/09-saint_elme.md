@@ -54,7 +54,7 @@ actions:
 
       {% endif %}
 
-      Quand je ressors, les flammes bleues se sont éteintes. Sur le tillac, on parle bas. Vernier n'a rien à ajouter : les hommes s'en chargent.
+      Quand je ressors, les flammes bleues se sont éteintes. Sur le tillac, on parle bas. Pour une fois, Vernier se tait : les hommes s'en chargent.
 
       « Le capitaine a passé la nuit dans la cabine de la petite. Il paraît qu'elle était malade. »
 ---

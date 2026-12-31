@@ -38,7 +38,7 @@ actions:
 
       À côté de moi, Tanguy crie, une fois. Une vague déferle, et le fait taire.
 
-      L'aussière se tend. Là-haut, Ballu hale à pleins bras, et le canot retourné glisse vers le navire, lentement, avec nous accrochés dessous comme des moules à un rocher. Le câble de l'ancre gémit.
+      L'aussière se tend. Là-haut, Ballu hale à pleins bras, et le canot retourné glisse vers le navire, lentement, avec nous accrochés dessous comme des moules à un rocher. Le câble de l'ancre vibre comme une corde de luth.
 
       « Il ne tiendra plus ! »
 
@@ -58,7 +58,7 @@ actions:
 
       Tanguy ne remonte pas.
 
-      Le soir, frère Côme reste longtemps à l'avant, devant le bout de câble tranché, effiloché comme une plaie. Je l'entends murmurer, en latin d'abord, puis pour les hommes qui l'entourent :
+      Le soir, frère Côme reste à l'avant jusqu'à la nuit tombée, devant le bout de câble tranché, effiloché comme une plaie. Je l'entends murmurer, en latin d'abord, puis pour les hommes qui l'entourent :
 
       « _Quam sicut anchoram habemus animae tutam ac firmam._ Cette espérance, nous l'avons comme une ancre de l'âme, sûre et ferme. »
 

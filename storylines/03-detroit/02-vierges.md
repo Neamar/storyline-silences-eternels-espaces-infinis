@@ -24,7 +24,7 @@ actions:
     text: |
       Nous entrons dans le premier goulet avec la marée montante, contre le vent, en tirant des bords d'une rive à l'autre. Il faut virer toutes les dix minutes ; les hommes ont les mains en sang sur les écoutes gelées.
 
-      Au milieu du goulet, la marée tourne. Le courant nous prend par le travers, et nous jette sur un banc de galets. La quille racle, longtemps. Le navire gîte, se redresse, repart. En bas, le charpentier crie qu'on fait eau.
+      Au milieu du goulet, la marée tourne. Le courant nous prend par le travers, et nous jette sur un banc de galets. La quille racle, et n'en finit pas de racler. Le navire gîte, se redresse, repart. En bas, le charpentier crie qu'on fait eau.
 
       Nous passons le second goulet de nuit, à la sonde, en pompant. Au matin, le détroit s'ouvre devant nous, large et calme, comme si de rien n'était.
 

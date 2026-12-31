@@ -12,7 +12,7 @@ actions:
       - g.humanite += 1
       - CHARACTER "Andrés" "Survivant espagnol de Port-Famine."
     text: |
-      Ballu le porte jusqu'au canot comme un enfant. Il ne pèse rien.
+      Ballu le porte jusqu'au canot dans ses bras. Il est léger comme un fagot.
 
       À bord, Lhuillier lui fait boire du bouillon chaud, une cuillère à la fois. L'homme pleure sans bruit. Kerbrat reste près de lui jusqu'à ce qu'il s'endorme, et me rapporte ce qu'il a dit : il s'appelle Andrés, il était soldat, ils étaient quatre cents.
 
@@ -53,7 +53,7 @@ Les autres maisons sont pareilles.
 
 Dans l'église, sur l'autel, une écritoire et un paquet de lettres, cachetées, adressées au roi d'Espagne et au vice-roi du Pérou. Les dernières sont d'une main différente. Aucun navire n'est venu les prendre.
 
-Marguerite les regarde longtemps, sans y toucher. Elle a sorti son propre paquet de lettres, celui qu'elle garde noué d'un ruban, et le serre contre elle.
+Marguerite les regarde sans y toucher. Elle a sorti son propre paquet de lettres, celui qu'elle garde noué d'un ruban, et le serre contre elle.
 
 Kerbrat hésite, puis brise un cachet, le dernier. Il lit à mi-voix, en traduisant :
 

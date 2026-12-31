@@ -23,7 +23,7 @@ Je sais pourquoi. Je ne le leur ai pas dit. Il n'y avait pas le temps, et je n'y
 
 « Le canot tire sur bâbord ! Deux hommes à bâbord ! »
 
-Le câble de l'ancre gémit à l'avant. Notre galion chasse, un pied, puis un autre.
+À l'avant, le câble de l'ancre se raidit, se relâche, se raidit encore. Notre galion chasse, un pied, puis un autre.
 
 Ils atteignent enfin Le Guen. Il lâche son espar, s'agrippe au plat-bord, et tous se penchent pour le hisser, du même côté. À bâbord.
 
@@ -37,6 +37,6 @@ Kerbrat lève la hache, et le tranche d'un seul coup. L'ancre de miséricorde re
 
 On hale le canot à bord par l'aussière. Il est vide.
 
-Personne ne parle. Ballu reste longtemps à l'arrière, les mains sur le plat-bord, à regarder l'eau.
+Personne ne parle. Ballu reste à l'arrière jusqu'à la nuit, les mains sur le plat-bord, à regarder l'eau.
 
 Vernier passe derrière moi, et commence à parler. Je le fais taire d'un geste. Pas aujourd'hui.

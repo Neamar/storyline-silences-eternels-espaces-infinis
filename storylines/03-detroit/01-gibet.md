@@ -28,7 +28,7 @@ actions:
 
       Le vent emporte ma voix, mais ils ont entendu. Ballu grogne, et hoche la tête. Frère Côme referme son bréviaire.
 
-      Kerbrat me regarde longtemps, et ne dit rien.
+      Kerbrat me regarde, et ne dit rien.
 
       Vernier, lui, a l'air content.
 

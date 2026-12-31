@@ -18,7 +18,7 @@ actions:
       - sl.mari_de_jeanne_sera_prevenu = true
       - g.humanite -= 1
     text: |
-      Lhuillier me regarde longtemps, comme on regarde un malade dont on vient de comprendre le mal.
+      Lhuillier me regarde comme on regarde un malade dont on vient de comprendre le mal.
 
       « Le droit. Oui. Les maris ont tous les droits. »
 

@@ -37,7 +37,7 @@ actions:
     text: |
       On entasse les blocs dans les tonneaux vides, à fond de cale. Elle fond si lentement qu'on n'en tire que quelques pintes par jour, mais elle fond.
 
-      En attendant, les hommes en sucent des éclats pendant leur quart. Ça leur gèle les dents, et ils rient comme des enfants.
+      En attendant, les hommes en sucent des éclats pendant leur quart. Ça leur vrille le front, et ils rient en se tenant la tête.
 ---
 
 Ballu et six hommes y vont avec le canot, la hache à la main, en se tenant à distance de la pointe qui plonge. Ils reviennent à la nuit, le canot chargé à ras bord d'éclats gros comme la tête. On les monte à bord dans des paniers.
