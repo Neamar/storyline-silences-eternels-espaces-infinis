@@ -133,7 +133,7 @@ Arcs principaux, enchaînés par `g.chapitre`, qui vaut le nom de l'arc en cours
 
 - `embarquement` : choix du cuisinier, de l'artificier, des vivres, du nombre d'hommes. Commence l'histoire. Pose `g.cuisinier`, `g.artificier` ; initialise `g.chapitre`, `g.humanite`, `g.influence_vernier` et `g.secrets_decouverts` (les secrets que le capitaine a appris en entier, pour les fins).
 - `atlantique` : prise en main du navire, premières tensions, montée de Vernier. Pose `g.secret_diner`.
-- `detroit` : le passage de Magellan, temps fort dangereux pour la coque et les hommes. Ajoute `"ballu"` à `g.secrets_decouverts`.
+- `detroit` : le passage de Magellan, temps fort dangereux pour la coque et les hommes. Ajoute `"ballu"` et `"jeanne"` à `g.secrets_decouverts`.
 - `cote_espagnole` : remonter la côte en évitant la marine et les postes de garde ; le sort de Vernier s'y règle.
 - `comptoir` : arrivée, comptoir au bord de la mutinerie, révélation sur l'or, choix de le charger. Pose `g.or_charge`.
 - `retour` : le voyage de retour, avec ou sans l'or, et ses conséquences.
