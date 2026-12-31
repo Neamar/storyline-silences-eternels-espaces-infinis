@@ -54,7 +54,7 @@ Cap Froward.
 
 La terre s'arrête. C'est la pointe du continent : une falaise noire sous la neige, et derrière, plus rien que la mer et le pôle. Le détroit y tourne au nord-ouest, et devient un labyrinthe.
 
-Des chenaux partout, qui se ressemblent tous. De l'eau noire entre des falaises, des glaciers bleus au fond des vallées, des cascades qui tombent de si haut que le vent les disperse avant qu'elles touchent la mer. De l'eau douce partout, et nous n'en tirons pas une pinte : les torrents se jettent au pied de falaises où aucun canot ne peut accoster. Le brouillard monte chaque matin, et ne se lève qu'à midi, quand il se lève. On ne navigue pas de nuit : chaque soir, nous mouillons dans une anse, et les hommes dorment tout habillés, serrés les uns contre les autres.
+Des chenaux partout, qui se ressemblent tous. De l'eau noire entre des falaises, des glaciers bleus au fond des vallées, des cascades qui tombent de si haut que le vent les disperse avant qu'elles touchent la mer. De l'eau douce partout, mais nous n'en tirons pas une pinte : les torrents se jettent au pied de falaises où aucun canot ne peut accoster. Le brouillard monte chaque matin, et ne se lève qu'à midi, quand il se lève. On ne navigue pas de nuit : chaque soir, nous mouillons dans une anse, et les hommes dorment tout habillés, serrés les uns contre les autres.
 
 Kerbrat se tient à l'avant du lever au coucher du jour.
 
