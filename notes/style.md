@@ -10,7 +10,7 @@ Penser à vérifier les anachronismes historiques : vers 1590, les guerres de Re
 
 Les personnages sont présentés en une ou deux phrases : un détail physique, un geste, un trait ou un surnom.
 
-À sa première apparition, un personnage qui compte entre dans l'index par `CHARACTER "Nom" "Une phrase."`, dans l'`on_display` (ou dans l'action qui l'engage, pour le cuisinier et l'artificier). La phrase ne trahit aucun secret. Les figurants (le pilote, le commis, Tanguy) n'y entrent pas.
+À sa première apparition, un personnage qui compte entre dans l'index par `CHARACTER "Nom" "Une phrase."`, dans l'`on_display` (ou dans l'action qui l'engage, pour le cuisinier et l'artificier). La phrase ne trahit aucun secret. Les figurants (le pilote, le commis) n'y entrent pas ; un matelot qui revient souvent, comme Tanguy, y entre, et sa description suit son sort.
 
 Essayez d'annoncer les secrets en avance (le coffre de Lhuillier qui tinte, les lettres de Marguerite nouées d'un ruban, le regard de Jeanne qui se vide un instant) pour "gratifier" le lecteur perspicace.
 

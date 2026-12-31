@@ -8,7 +8,7 @@ Durées : Angers–Nantes, environ 90 km, deux à trois jours en descendant la L
 
 ## Le naufrage passé
 
-Lors du voyage précédent, sous le commandement du capitaine de la Pierre Grisse, le navire a été abandonné : le capitaine a fui dans l'unique canot avec deux couples de passagers, dont une femme enceinte, laissant l'équipage à une mort certaine.
+Lors du voyage précédent, sous le commandement du capitaine de la Pierre Grisse, le navire a été abandonné : le capitaine a fui dans l'unique canot avec deux couples de passagers, dont une femme enceinte, laissant l'équipage à une mort certaine. Recueillis en mer, ils ont ramené le canot : c'est **le même canot** qui est aujourd'hui sur le tillac. Il a un défaut que le capitaine connaît seul : **il tire sur bâbord**, et il faut ramer plus fort à bâbord pour le tenir droit (`atlantique/cauchemar`). Le lecteur doit s'en souvenir dans `detroit/rafale_canot`, sans indice.
 
 Ce voyage n'allait pas au comptoir : sa destination reste à définir.
 

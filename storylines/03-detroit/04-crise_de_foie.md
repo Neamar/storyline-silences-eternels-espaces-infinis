@@ -5,6 +5,7 @@ trigger:
   weight: 201
 on_display:
   - sl.etape = 5
+  - CHARACTER "Tanguy" "Gabier de Paimpol, la langue trop vive."
 actions:
   "Je veillerai sur lui, Ballu. Je vous le promets.":
     operations:

@@ -22,7 +22,7 @@ On met le canot à l'eau. Quelqu'un crie qu'il n'y en a qu'un. Je le savais. Je 
 
 Une femme au ventre rond s'agrippe à mon bras, je la descends dans le canot. Son mari suit, puis l'autre couple. Puis moi.
 
-Les vagues passent par-dessus le plat-bord. Le canot est si chargé que l'eau n'est qu'à deux doigts du bord ; la femme écope avec ses mains bleuies. Derrière nous, la _Sainte Bénédicte_ n'est plus qu'une ombre, et sur l'ombre, des lanternes, et des voix.
+Les vagues passent par-dessus le plat-bord. Le canot est si chargé que l'eau n'est qu'à deux doigts du bord ; la femme écope avec ses mains bleuies. Le canot tire sur bâbord, comme toujours ; je crie aux deux maris de ramer plus fort de ce côté. Derrière nous, la _Sainte Bénédicte_ n'est plus qu'une ombre, et sur l'ombre, des lanternes, et des voix.
 
 « Capitaine ! »
 

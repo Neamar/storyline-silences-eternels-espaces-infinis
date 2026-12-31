@@ -120,7 +120,7 @@ Avec Goupil, on meurt du moral (grève, puis mutinerie) ; avec Piquet, on passe 
 | Saint-Elme                | 0     | exorcisme : moral +5, humanité −1 ; Lhuillier : moral −10, humanité +1 ; la porter : moral −5, humanité +1, Vernier +1  |
 | Feux sur la rive          | 5     | troquer : cargaison −5, vivres +20, humanité +1 ; fuir : moral −5 ; razzier : vivres +30, équipage −2, humanité −3, Vernier +1 |
 | Le canot (les amants)     | 0     | soulever la bâche : — ; s'éloigner : — ; la bordée : moral +5, humanité −1, Vernier +1                                    |
-| La rafale                 | 3     | canot : risque équipage −4 et du canot, humanité ++, moral +10 ; abandonner l'homme : équipage −1, moral −15, humanité −− |
+| La rafale                 | 3     | personne : équipage −1, moral −15, humanité −2 ; trois hommes : équipage −4, coque −15, moral −15, Vernier +2, ancre perdue ; soi-même : mauvais bord coque −10, puis aviron : équipage −1, moral −5, humanité −3, ou hisser : équipage −1, coque −15, moral +10, humanité +2, ancre perdue |
 | Débouché sur le Pacifique | 2     | —                                                                                                                         |
 
 ## Côte espagnole (~45 jours)

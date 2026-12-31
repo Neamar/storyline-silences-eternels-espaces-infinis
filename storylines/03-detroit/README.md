@@ -59,6 +59,12 @@ Les scènes en plusieurs événements prennent 200 + leur poids habituel pour ne
 
 - **`13-rafale`.** Une rafale tombée des montagnes couche le navire. Un homme à la mer : Le Guen, le vieux gabier né coiffé (`atlantique/superstitions`). Si sa coiffe a été jetée (`s.atlantique.coiffe_jetee`), l'équipage y voit la cause de sa chute, et le capitaine en porte la faute ; sinon, on s'étonne que la coiffe ne l'ait pas protégé. Jamais tranché. Le récupérer impose de mettre à l'eau l'unique canot, en écho direct au naufrage passé. Risquer des hommes pour un seul ? Y aller soi-même ? Un des grands moments de l'histoire. Lhuillier regarde le capitaine devant le canot (graine de la confrontation sur son frère). On peut mentionner l'ancre de miséricorde, la grande ancre du bateau ; l'ancre est l'emblème chrétien de l'espérance, et Côme pourrait apparaître en filigrane.
 
+  Écrit en quatre événements. **`13-rafale`** (3 jours) : Lhuillier est aux poulaines (sous garde s'il est aux fers) ; Kerbrat propose l'ancre de miséricorde : la mouiller, ou « Laissez-le. » (équipage −1, moral −15, humanité −2).
+  - **`13-rafale_ancre`** (`sl.ancre_mouillee`, 203) : l'ancre tient, « Toute la coque crie et craque » ; le canot tient au navire par une aussière nouée à l'arrière. Descendre soi-même dans le canot, ou envoyer trois hommes. C'est **le canot du naufrage**, qui tire sur bâbord (`atlantique/cauchemar`, `notes/navire.md`).
+  - **`13-rafale_envoi`** (`sl.canot_envoye`, 201, sans choix) : Tanguy et deux novices, que le capitaine n'a pas prévenus ; le canot tourne, chavire en hissant Le Guen ; Kerbrat coupe le câble. Équipage −4, coque −15, moral −15, Vernier +2, `sl.ancre_perdue`.
+  - **`13-rafale_canot`** (`sl.capitaine_au_canot`, 202) : le lecteur doit se souvenir, sans indice. « Plus fort à bâbord ! » (juste) ou « Plus fort à tribord ! » (coque −10, `sl.mauvais_bord`).
+  - **`13-rafale_le_guen`** (`sl.capitaine_au_canot`, 201, après `rafale_canot`) : s'il monte, on chavire. Lever l'aviron, le geste du cauchemar (équipage −1, moral −5, humanité −3 ; Lhuillier a tout vu) ; ou le hisser : le canot se retourne, Tanguy se noie, Kerbrat coupe le câble (équipage −1, coque −15, moral +10, humanité +2, `sl.ancre_perdue`). Côme finit devant le câble tranché : « une ancre de l'âme, sûre et ferme ».
+
 ### 7. La mer du Sud (2 jours, dans `pacifique`)
 
 - **`14-pacifique`.** Le cap Pilier, puis une mer « pacifique », d'un calme ironique. Passe `g.chapitre` à `"cote_espagnole"`.
@@ -75,6 +81,8 @@ Les scènes en plusieurs événements prennent 200 + leur poids habituel pour ne
 - `sl.alambic_garde` : l'alambic distille sur le tillac (`alambic`) ; Lhuillier boit. À lire dans `saint_elme`.
 - `sl.lhuillier_a_soigne_jeanne` : le capitaine a laissé Lhuillier soigner Jeanne au Saint-Elme ; mène à `haut_mal`.
 - `sl.mari_de_jeanne_sera_prevenu` : le capitaine a dit à Lhuillier que le mari de Jeanne saurait (`haut_mal`). À lire au `comptoir`.
+- `sl.ancre_mouillee`, `sl.capitaine_au_canot`, `sl.canot_envoye`, `sl.mauvais_bord` : l'enchaînement de la rafale.
+- `sl.ancre_perdue` : l'ancre de miséricorde est restée au fond du détroit (`rafale_envoi`, `rafale_le_guen`). À lire dans les arcs suivants : plus de dernier recours dans la tempête.
 - `sl.promesse_ballu` : le capitaine a promis à Ballu de veiller sur Petit-Louis (`crise_de_foie`). Lu par `cote_espagnole` (`s.detroit.promesse_ballu`).
 
 ## Drapeaux `g.`

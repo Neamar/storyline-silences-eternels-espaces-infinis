@@ -5,6 +5,7 @@ trigger:
   weight: 201
 on_display:
   - sl.etape = 7
+  - CHARACTER "Tanguy" "Gabier de Paimpol, la langue trop vive. Ballu lui a cassé le nez."
 actions:
   "[Faire monter Ballu dans ma chambre]":
     operations:

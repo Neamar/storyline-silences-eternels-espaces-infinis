@@ -44,7 +44,7 @@ actions:
 
 La nuit, au mouillage, je ne dors pas. Je ne dors plus beaucoup depuis l'entrée du détroit.
 
-Je monte sur le tillac, et je vais m'asseoir près du canot, comme souvent. Je vérifie ses saisines, je compte ses avirons. Je sais combien d'hommes il peut porter ; je l'ai appris une nuit, il y a longtemps.
+Je monte sur le tillac, et je vais m'asseoir près du canot, comme souvent. Je vérifie ses saisines, je compte ses avirons. Je connais ses défauts. Je sais combien d'hommes il peut porter ; je l'ai appris une nuit, il y a longtemps.
 
 La bordée de quart somnole à l'avant, roulée dans les voiles. La neige tombe sans bruit.
 
