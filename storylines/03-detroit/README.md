@@ -49,7 +49,7 @@ Les scènes en plusieurs événements prennent 200 + leur poids habituel pour ne
 
 ### 5. Les feux sur la rive (5 jours, dans `feux`)
 
-- **`11-feux`.** Des feux la nuit, puis des pirogues d'écorce, un foyer allumé au milieu de chacune. Rencontre avec les habitants : troquer eau et viande, fuir, ou les razzier comme le réclame Vernier. Pèse lourd sur `g.humanite`. Si `s.atlantique.fumees_vues`, les hommes croient qu'on les suit depuis la baie du carénage.
+- **`11-feux`.** Des feux la nuit, puis des pirogues d'écorce, un foyer allumé au milieu de chacune. Rencontre avec les habitants : troquer eau et viande, fuir, ou les razzier comme le réclame Vernier. Pèse lourd sur `g.humanite`. Si `s.atlantique.fumees_vues`, les hommes croient qu'on les suit depuis la baie du carénage. Écrit : des pirogues d'écorce, un feu au milieu de chacune ; un homme tend un quartier de viande. Andrés, s'il est à bord, raconte que les soldats de Port-Famine leur ont tiré dessus. Vernier : « Ils ont de la viande, capitaine. Nous avons de la poudre. » Troquer les couteaux du comptoir (cargaison −5, vivres +20, humanité +1 ; une femme plonge pour les moules dans l'eau glacée) ; passer au large (moral −5 : les feux suivent le navire chaque nuit) ; ou les arquebuses (vivres +30, équipage −2, humanité −3, Vernier +1 ; Vernier : « Je n'aurais pas mieux décidé, capitaine. »).
 
 ### Les amants (0 jour)
 
