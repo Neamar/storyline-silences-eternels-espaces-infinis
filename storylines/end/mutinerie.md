@@ -37,7 +37,7 @@ Kerbrat est à la barre, Ballu aux fers à ses pieds. Vernier a besoin d'un pilo
 
 Vernier se tient à la coupée. Solange Ozanne est à son bras.
 
-{% if s.atlantique.liaison_devinee %}
+{% if s.atlantique.liaison_devinee OR "solange" IN g.secrets_decouverts %}
 Je ne suis pas surpris. Elle soutient mon regard.
 {% elif g.secret_diner != null %}
 Je la regarde, et je comprends enfin d'où il tenait ce que je disais à ma table.

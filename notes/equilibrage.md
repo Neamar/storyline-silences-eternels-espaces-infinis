@@ -119,6 +119,7 @@ Avec Goupil, on meurt du moral (grève, puis mutinerie) ; avec Piquet, on passe 
 | Alambic (Vargas)          | 0     | toujours : coque −10, cargaison −5 ; jeter : — ; Vargas aux fers : moral +5, Vernier +1 ; tous : moral +5, Vernier −1 ; garder : moral +10, cargaison −5 |
 | Saint-Elme                | 0     | exorcisme : moral +5, humanité −1 ; Lhuillier : moral −10, humanité +1 ; la porter : moral −5, humanité +1, Vernier +1  |
 | Feux sur la rive          | 5     | troquer : cargaison −5, vivres +20, humanité +1 ; fuir : moral −5 ; razzier : vivres +30, équipage −2, humanité −3, Vernier +1 |
+| Le canot (les amants)     | 0     | soulever la bâche : — ; s'éloigner : — ; la bordée : moral +5, humanité −1, Vernier +1                                    |
 | La rafale                 | 3     | canot : risque équipage −4 et du canot, humanité ++, moral +10 ; abandonner l'homme : équipage −1, moral −15, humanité −− |
 | Débouché sur le Pacifique | 2     | —                                                                                                                         |
 
