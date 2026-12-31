@@ -25,6 +25,7 @@ actions:
   "[Le hisser à bord]":
     operations:
       - sl.ancre_perdue = true
+      - sl.le_guen_sauve = true
       - r.equipage -= 1
       - r.coque -= 15
       - r.moral += 10

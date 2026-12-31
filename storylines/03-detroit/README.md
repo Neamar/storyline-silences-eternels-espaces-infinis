@@ -67,7 +67,7 @@ Les scènes en plusieurs événements prennent 200 + leur poids habituel pour ne
 
 ### 7. La mer du Sud (2 jours, dans `pacifique`)
 
-- **`14-pacifique`.** Le cap Pilier, puis une mer « pacifique », d'un calme ironique. Passe `g.chapitre` à `"cote_espagnole"`.
+- **`14-pacifique`.** Le cap Pilier, puis une mer « pacifique », d'un calme ironique. Passe `g.chapitre` à `"cote_espagnole"`. Écrit : une seule action, « Cap au nord. C'est là-bas que se terminera notre voyage. » Le Guen crie la mer libre (`sl.le_guen_sauve`), sinon un novice à sa place ; la place vide de l'ancre (`sl.ancre_perdue`) ; on libère les hommes aux fers, comme promis « pour le détroit » (`sl.lhuillier_aux_fers`, `sl.vargas_aux_fers`) ; Andrés regarde vers le nord (`sl.espagnol_recueilli`).
 
 ## Drapeaux `sl.`
 
@@ -83,6 +83,8 @@ Les scènes en plusieurs événements prennent 200 + leur poids habituel pour ne
 - `sl.mari_de_jeanne_sera_prevenu` : le capitaine a dit à Lhuillier que le mari de Jeanne saurait (`haut_mal`). À lire au `comptoir`.
 - `sl.ancre_mouillee`, `sl.capitaine_au_canot`, `sl.canot_envoye`, `sl.mauvais_bord` : l'enchaînement de la rafale.
 - `sl.ancre_perdue` : l'ancre de miséricorde est restée au fond du détroit (`rafale_envoi`, `rafale_le_guen`). À lire dans les arcs suivants : plus de dernier recours dans la tempête.
+- `sl.vargas_aux_fers` : Vargas seul aux fers depuis l'alambic ; libéré dans `pacifique`.
+- `sl.le_guen_sauve` : le capitaine a hissé Le Guen dans le canot (`rafale_le_guen`) ; lu dans `pacifique`.
 - `sl.promesse_ballu` : le capitaine a promis à Ballu de veiller sur Petit-Louis (`crise_de_foie`). Lu par `cote_espagnole` (`s.detroit.promesse_ballu`).
 
 ## Drapeaux `g.`

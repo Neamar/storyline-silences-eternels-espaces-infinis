@@ -22,3 +22,5 @@ Quatrième arc : remonter la côte du Pérou en évitant la marine espagnole et 
 
 - **Andrés** (`s.detroit.espagnol_recueilli`) : le survivant de Port-Famine, s'il a été recueilli. Il connaît la côte et les Espagnols ; il doit la vie au capitaine, mais ce sont ses compatriotes. À utiliser aux témoins, à la patrouille (le bluff de Kerbrat), ou au dénouement de Vernier.
 - **Le serment du gibet** (`s.detroit.serment_gibet`) et **la promesse à Ballu** (`s.detroit.promesse_ballu`) : voir le README de `detroit`.
+- **L'ancre de miséricorde** (`s.detroit.ancre_perdue`) : perdue dans `detroit/rafale`. Dans une tempête ou au mouillage forcé, plus de dernier recours.
+- **Jeanne** (`s.detroit.mari_de_jeanne_sera_prevenu`, dans `detroit/haut_mal`) : à lire au `comptoir`, quand le capitaine rencontre son mari.

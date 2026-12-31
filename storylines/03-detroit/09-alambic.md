@@ -14,6 +14,7 @@ actions:
       Vargas salue, comme un gentilhomme qui a perdu au jeu. Lhuillier regarde l'endroit où l'alambic a coulé, longtemps après qu'il n'y a plus rien à voir.
   "Monsieur Vargas, vous finirez le détroit aux fers.":
     operations:
+      - sl.vargas_aux_fers = true
       - r.moral += 5
       - g.influence_vernier += 1
     text: |
