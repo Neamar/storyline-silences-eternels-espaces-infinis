@@ -31,7 +31,7 @@ actions:
 
       « À chacun son métier, capitaine. »
 
-      Il redescend dans l'entrepont, le testament à la main, vers le hamac de {{ sl.mourant }}.
+      Il s'en va vers l'avant. Je descends moi-même porter le testament à {{ sl.mourant }}.
 ---
 
 Le mal de terre monte à bord avec le brouillard.
