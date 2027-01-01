@@ -37,7 +37,7 @@ Les trois reniements de frère Côme (voir `notes/come.md`), quatre événements
 
 ### 5. L'aiguade
 
-- **`05-aiguade`.** Lhuillier réclame des vivres frais : une aiguade près d'une mission ou d'un poste espagnol, qui arrête le scorbut.
+- **`05-aiguade`.** Une anse, un ruisseau, et derrière la pointe une mission franciscaine avec son verger (l'hiver austral : des fruits en réserve, pas sur les arbres). Prendre ce que donne l'anse (herbes, coquillages : eau +30, vivres +5, équipage −2) ; envoyer Côme troquer avec les frères (cargaison −10, eau +30, vivres +20, moral +5 : le vieux frère a tout regardé) ; ou piller la resserre de nuit, comme le suggère Vernier (eau +30, vivres +25, moral +5, humanité −2, Vernier +1 : la cloche sonne). Pose `sl.aiguade` (`"anse"`, `"mission"`, `"verger"`) : hors de l'anse, la mission sait qu'un navire étranger est passé, à lire à la patrouille.
 - **`05-andres`** (si Andrés est à bord, 201). Andrés guide le navire, mais reste attaché à sa patrie : surpris de nuit par Petit-Louis, au moment de fuir vers la côte. Il a vu la carte de Daubigny, et la croix du comptoir (`route`). Le laisser partir contre la promesse de ne pas parler d'eux, avec le risque de se tromper (pose `sl.andres_parti`, à lire à la patrouille et au `comptoir`) ; ou lui mettre un fer au pied pour qu'il reste (humanité −).
 
 ### 6. Les pêcheurs (2 jours, seulement par la côte)
@@ -91,5 +91,6 @@ Voir « Fil Petit-Louis » ci-dessous.
 - `sl.plume_reprise` : le capitaine a repris à Vernier la plume des testaments (`testaments`). Lu par `hamacs`.
 - `sl.mourant` : le nom du mourant de frère Côme (`testaments`), lu par l'extrême-onction.
 - `sl.onction` : l'étape de l'extrême-onction à laquelle le capitaine a choisi d'ouvrir (2, 3, puis 4).
+- `sl.aiguade` : `"anse"`, `"mission"` ou `"verger"` (`aiguade`). Hors de l'anse, l'alerte est donnée, à lire à la patrouille.
 - `sl.confession_entendue` : le capitaine a entendu la confession du mourant (`onction_confession`), qui a mis sa croix sur la liste de Vernier. À lire au tribunal.
 - `sl.andres_parti` : le capitaine a laissé déserter Andrés (`andres`). À lire à la patrouille et au `comptoir`.
