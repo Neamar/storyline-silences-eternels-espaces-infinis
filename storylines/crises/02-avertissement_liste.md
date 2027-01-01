@@ -34,6 +34,12 @@ Je compte les croix. Puis les noms sans croix : Kerbrat, Ballu, maître Lhuillie
 
 Il y a une croix en face de frère Côme. Une erreur, sans doute.
 
+Je cherche les noms des hommes que je croyais sûrs.{% if (s.detroit.etape == null OR s.detroit.etape < 13 OR s.detroit.le_guen_sauve) AND s.cote_espagnole.mourant != "Le Guen" %} Le Guen : une croix.{% endif %}{% if NOT s.detroit.canot_envoye AND NOT s.detroit.le_guen_sauve AND s.cote_espagnole.mourant != "Tanguy" %} Tanguy : une croix.{% endif %}{% if s.embarquement.repris_de_justice AND s.cote_espagnole.mourant != "Jacquot" %} Jacquot : une croix.{% endif %}{% if s.cote_espagnole.mourant != "Guillou" %} Guillou, qui chante au cabestan : une croix.{% endif %}
+
+{% if s.cote_espagnole.mourant != null %}
+En face du nom de {{ s.cote_espagnole.mourant }}, la croix est barrée d'un trait. Nous l'avons cousu dans son hamac il y a quelques jours. Vernier tient ses comptes à jour.
+{% endif %}
+
 Petit-Louis montre du doigt un nom, en bas de la feuille, le plus court.
 
 « Je sais pas lire, capitaine. Mais celui-là, c'est moi. J'ai pas de croix. »

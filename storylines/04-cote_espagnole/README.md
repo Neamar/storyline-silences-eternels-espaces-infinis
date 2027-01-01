@@ -24,7 +24,7 @@ Les scènes en plusieurs événements prennent 200 + leur poids habituel pour ne
 
 ### 3. L'extrême-onction (0 jour, du soir à l'aube)
 
-Les trois reniements de frère Côme (voir `notes/come.md`), trois événements en chaîne (201 et plus). Chacun n'est affiché que si le capitaine a choisi d'**ouvrir** au précédent ; **pousser** ou **accuser** clôt la scène, et le `text` de l'action raconte la mort à l'aube. Le mourant a dicté son testament à Vernier dans `testaments`, ce qui amène Vernier « à la porte » ; le flashback, encore frais, prépare l'aveu du capitaine qui ouvre Côme.
+Les trois reniements de frère Côme (voir `notes/come.md`), trois événements en chaîne (201 et plus, y compris le premier : les testaments finissent le même soir), enchaînés par `sl.onction` (2, puis 3). `onction` passe `sl.etape` à 4 dès son affichage ; ses suites passent devant `hamacs` par leur poids. Le mourant meurt à l'aube dans toutes les branches, à la cloche que pique Petit-Louis ; seule la branche des trois reniements finit au chant du coq (par la côte, un coq venu de la terre). Le viatique (la communion, que Côme ne peut pas consacrer) est gardé pour la troisième étape. Chacun n'est affiché que si le capitaine a choisi d'**ouvrir** au précédent ; **pousser** ou **accuser** clôt la scène, et le `text` de l'action raconte la mort à l'aube. Le mourant a dicté son testament à Vernier dans `testaments`, ce qui amène Vernier « à la porte » ; le flashback, encore frais, prépare l'aveu du capitaine qui ouvre Côme.
 
 - **`03-onction`** : l'huile qui a tourné.
 - **`03-onction_confession`** : la confession à un laïc.
@@ -89,4 +89,6 @@ Voir « Fil Petit-Louis » ci-dessous.
 - `sl.guide_andres` : Andrés guide le navire le long de la côte (`route`).
 - `sl.plume_reprise` : le capitaine a repris à Vernier la plume des testaments (`testaments`). Lu par `hamacs`.
 - `sl.mourant` : le nom du mourant de frère Côme (`testaments`), lu par l'extrême-onction.
+- `sl.onction` : l'étape de l'extrême-onction à laquelle le capitaine a choisi d'ouvrir (2, puis 3).
+- `sl.confession_entendue` : le capitaine a entendu la confession du mourant (`onction_confession`), qui a mis sa croix sur la liste de Vernier. À lire au tribunal.
 - `sl.andres_parti` : le capitaine a laissé déserter Andrés (`andres`). À lire à la patrouille et au `comptoir`.
