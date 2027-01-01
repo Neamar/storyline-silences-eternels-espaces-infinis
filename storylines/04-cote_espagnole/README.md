@@ -2,33 +2,69 @@
 
 Quatrième arc : remonter la côte du Pérou en évitant la marine espagnole et les postes de garde. Commence avec `g.chapitre == "cote_espagnole"`, le passe à `"comptoir"`. Le sort de Vernier s'y règle.
 
+## Structure
+
+Comme `detroit` : un fichier par événement, numéroté dans l'ordre de lecture, enchaînés par `sl.etape`. **Un numéro par scène** : les événements conditionnels et les suites directes d'une scène portent son numéro (`03-onction`, `03-onction_confession`, `03-onction_vernier`), et l'ordre alphabétique suit l'ordre de lecture.
+
+Un secret entre chaque étape de la route : Côme (scorbut), Andrés, Petit-Louis, la patrouille, Lhuillier, puis le tribunal, où tous servent.
+
+**La route décide des scènes.** Au large, pas d'aiguade, pas d'Andrés, pas de pêcheurs : moins de scènes, mais un scorbut plus meurtrier. Le saut se fait par une opération conditionnelle sur `sl.etape` (`sl.etape = 6 IF sl.route == "large"`).
+
+Les scènes en plusieurs événements prennent 200 + leur poids habituel pour ne pas être coupées par famine ou soif.
+
 ## Étapes
 
-Un secret entre chaque événement de la route : Côme (scorbut), les témoins, Petit-Louis, la patrouille, Lhuillier, puis le tribunal, où tous servent.
+### 1. La route (15 ou 30 jours, dans `route`)
 
-1. **La route** (`01-route`). Le long de la côte, 15 jours, avec le vent et le courant, mais sous les vigies espagnoles ; ou au large, 30 jours, sans personne. Pose `sl.route` (`"cote"` ou `"large"`). Si Andrés est à bord, le capitaine peut le prendre pour guide (`sl.guide_andres`). Lhuillier annonce le scorbut.
-2. **Le scorbut.** Gencives qui saignent, hommes qui tombent. Lhuillier réclame des vivres frais : aiguade risquée près d'une mission ou d'un poste espagnol. Deux scènes, dans cet ordre :
-   - **Les testaments** (un événement) : le scorbut montré par les dernières volontés que les hommes dictent à Vernier, et le flashback de la signature (voir `notes/vernier.md`). Une scène brève, en mosaïque, qui finit sur un éclair.
-   - **L'extrême-onction** : les trois reniements de frère Côme, en trois événements (voir `notes/come.md`). S'il avoue, Vernier perd son levier juste avant son tribunal.
+- **`01-route`.** Dans la chambre du capitaine, sur la carte de Daubigny : le long de la côte, 15 jours, avec le vent et le courant, mais sous les vigies espagnoles ; ou au large, 30 jours, sans personne. Pose `sl.route` (`"cote"` ou `"large"`). Si Andrés est à bord, le capitaine peut le prendre pour guide (`sl.guide_andres`). Lhuillier annonce le scorbut : « le mal de terre, parce qu'on ne le guérit qu'à terre ».
 
-   Pour le rythme : deux registres opposés (une mosaïque de voix et un éclair, puis un huis clos lent, réglé sur le souffle du mourant, du soir à l'aube) ; le mourant de Côme a dicté son testament à Vernier dans la première scène, ce qui amène Vernier « à la porte » ; et le flashback, encore frais, prépare l'aveu du capitaine qui ouvre Côme.
-3. **Les témoins** (seulement si `sl.route == "cote"`). Une barque de pêcheurs aperçoit le navire. Les laisser partir (risque d'alerte), les retenir, ou les tuer comme le suggère Vernier. Un des choix les plus durs pour `g.humanite`.
-4. **Petit-Louis** : la fouille du sac (voir « Fil Petit-Louis » ci-dessous).
-5. **La patrouille espagnole.** Se cacher dans une crique, fuir, ou bluffer sous pavillon espagnol grâce à Kerbrat, s'il a gagné la confiance du capitaine (seulement si `NOT s.atlantique.kerbrat_surveille`, voir `atlantique/kerbrat_carte` et `atlantique/releve`). Le choix de l'artificier compte en cas de combat.
-6. **La confrontation avec Lhuillier**, après le scorbut : il a jugé le capitaine, et dit son frère ou le maudit (voir `notes/lhuillier.md`). Son verdict devient son témoignage.
-7. **Le tribunal de Vernier**, en plusieurs événements : les témoins, selon les secrets obtenus, puis la sentence, jugée contre l'opinion du jury et lue à travers l'humanité du capitaine. Une sentence trop dure peut mener à la mutinerie, une fin où le capitaine est tué ou abandonné, en écho à son propre crime. Détail dans `notes/vernier.md`.
-8. **L'arrivée au comptoir**, une crique cachée. Passe `g.chapitre` à `"comptoir"`.
+### 2. Les testaments (5 jours, dans `testaments`)
 
-## Andrés
+- **`02-testaments`.** Le scorbut montré par les dernières volontés que les hommes dictent à Vernier ; le capitaine contresigne celui du mourant, reconnaît l'écriture ronde du rapport de mer, et l'éclair du cabinet de Daubigny le frappe (voir `notes/vernier.md`). Une scène brève, en mosaïque, qui finit sur un éclair. Les morts du scorbut se paient ici : équipage −5 par la côte, −8 au large. Pose `sl.mourant`, le nom du mourant de Côme, en cascade selon qui a survécu : Le Guen (`s.detroit.le_guen_sauve`), sinon Tanguy s'il vit, sinon Jacquot (avec les repris), sinon un matelot. Choix : reprendre la plume à Vernier (« Désormais, c'est moi qui recevrai les dernières volontés », Vernier −1) ou la lui laisser (Vernier +1).
 
-Andrés guide le navire s'il a été recueilli (`s.detroit.espagnol_recueilli`), mais il reste attaché à sa patrie : s'il en a l'occasion, il désertera pour rejoindre les Espagnols. Il a vu la carte de Daubigny, et la croix du comptoir (`route`).
+### 3. L'extrême-onction (0 jour, du soir à l'aube)
 
-- **La désertion** (seulement si `sl.route == "cote"` et Andrés à bord) : surpris de nuit, au moment de fuir vers la côte. Le capitaine le laisse partir contre la promesse de ne pas parler d'eux, avec le risque de se tromper (pose `sl.andres_parti`, à lire à la patrouille et au `comptoir`) ; ou lui met un fer au pied pour qu'il reste (humanité −).
-- À placer et à préciser à l'écriture.
+Les trois reniements de frère Côme (voir `notes/come.md`), trois événements en chaîne (201 et plus). Chacun n'est affiché que si le capitaine a choisi d'**ouvrir** au précédent ; **pousser** ou **accuser** clôt la scène, et le `text` de l'action raconte la mort à l'aube. Le mourant a dicté son testament à Vernier dans `testaments`, ce qui amène Vernier « à la porte » ; le flashback, encore frais, prépare l'aveu du capitaine qui ouvre Côme.
+
+- **`03-onction`** : l'huile qui a tourné.
+- **`03-onction_confession`** : la confession à un laïc.
+- **`03-onction_vernier`** : Vernier à la porte. Ouvrir, c'est avouer d'abord le canot : ajoute `"come"` à `g.secrets_decouverts`.
+
+### 4. L'aiguade (seulement par la côte)
+
+- **`04-aiguade`.** Lhuillier réclame des vivres frais : une aiguade près d'une mission ou d'un poste espagnol, qui arrête le scorbut.
+- **`04-andres`** (si Andrés est à bord, 201). Andrés guide le navire, mais reste attaché à sa patrie : surpris de nuit par Petit-Louis, au moment de fuir vers la côte. Il a vu la carte de Daubigny, et la croix du comptoir (`route`). Le laisser partir contre la promesse de ne pas parler d'eux, avec le risque de se tromper (pose `sl.andres_parti`, à lire à la patrouille et au `comptoir`) ; ou lui mettre un fer au pied pour qu'il reste (humanité −).
+
+### 5. Les pêcheurs (2 jours, seulement par la côte)
+
+- **`05-pecheurs`.** Une barque de pêcheurs aperçoit le navire. Les laisser partir (risque d'alerte), les retenir, ou les tuer comme le suggère Vernier. Un des choix les plus durs pour `g.humanite`.
+
+### 6. Petit-Louis (0 jour)
+
+Voir « Fil Petit-Louis » ci-dessous.
+
+- **`06-coffre`** : le coffre fouillé. Fouiller le sac, interroger le mousse, ou laisser passer.
+- **`06-coffre_carnet`** (seulement après la fouille, 201) : la lettre, le carnet, « Vous allez le dire à maître Ballu ? »
+
+### 7. La patrouille espagnole (5 jours, dans `patrouille`)
+
+- **`07-patrouille`.** Se cacher dans une crique, fuir, ou bluffer sous pavillon espagnol grâce à Kerbrat, s'il a gagné la confiance du capitaine (seulement si `NOT s.atlantique.kerbrat_surveille`, voir `atlantique/kerbrat_carte` et `atlantique/releve`). Lit `sl.andres_parti` (on cherche déjà un navire français) et Andrés aux fers. Le choix de l'artificier compte en cas de combat, peut-être dans sa propre scène (`07-patrouille_combat`).
+
+### 8. Lhuillier (0 jour)
+
+- **`08-lhuillier`.** La confrontation, juste avant le tribunal : il a jugé le capitaine, et dit son frère ou le maudit (voir `notes/lhuillier.md`). Son verdict devient son témoignage.
+
+### 9. Le tribunal (3 jours)
+
+- **`09-tribunal`**, et ses suites en `09-tribunal_…` : l'accusation, le retournement de Vernier (« Voici l'homme qui a signé mon faux »), les témoins selon les secrets obtenus, puis la sentence, jugée contre l'opinion du jury et lue à travers l'humanité du capitaine. Une sentence trop dure peut mener à la mutinerie, une fin où le capitaine est tué ou abandonné, en écho à son propre crime. Découpage à fixer ; détail dans `notes/vernier.md`.
+
+### 10. L'arrivée (2 jours)
+
+- **`10-arrivee`.** Une crique cachée. Passe `g.chapitre` à `"comptoir"`.
 
 ## Fil Petit-Louis
 
-Étape 4, entre les témoins et la patrouille. Le secret s'obtient par une « mauvaise » action : **fouiller le sac du mousse**, contre la promesse faite à Ballu s'il y en a une (`s.detroit.promesse_ballu`, dans `detroit/crise_de_foie`).
+Étape 6, entre les pêcheurs et la patrouille. Le secret s'obtient par une « mauvaise » action : **fouiller le sac du mousse**, contre la promesse faite à Ballu s'il y en a une (`s.detroit.promesse_ballu`, dans `detroit/crise_de_foie`).
 
 - **Le déclencheur** : le capitaine trouve son coffre fouillé (les ordres ?). Seul le mousse, qui le sert, entre dans la chambre. Fouiller le sac ; l'interroger (il ment bien, rien n'est révélé) ; ou laisser passer.
 - **Le sac** : une lettre de Daubigny, non scellée, pliée en seize, lue et relue, avec des mots soulignés d'une main d'enfant (ceux qu'il a dû apprendre pour la lire) : ce qu'il doit surveiller (« S'il parle du canot, note à qui ») et la promesse (« Tu sauras qui était ta mère »). Et **son carnet** de rapports, en orthographe phonétique : « Le capitène a regardé la mer toute la nuit. » Le capitaine lit ses propres actes vus par l'enfant (même procédé de liste que les actes vus par Lhuillier, voir `notes/lhuillier.md`). Preuve qu'il sait lire, qu'il écrit, et de ce que Daubigny craint : que le capitaine avoue le naufrage (voir `notes/vernier.md`).
@@ -41,3 +77,11 @@ Andrés guide le navire s'il a été recueilli (`s.detroit.espagnol_recueilli`),
 - **Le serment du gibet** (`s.detroit.serment_gibet`) et **la promesse à Ballu** (`s.detroit.promesse_ballu`) : voir le README de `detroit`.
 - **L'ancre de miséricorde** (`s.detroit.ancre_perdue`) : perdue dans `detroit/rafale`. Dans une tempête ou au mouillage forcé, plus de dernier recours.
 - **Jeanne** (`s.detroit.mari_de_jeanne_sera_prevenu`, dans `detroit/haut_mal`) : à lire au `comptoir`, quand le capitaine rencontre son mari.
+
+## Drapeaux `sl.`
+
+- `sl.etape` : l'étape en cours.
+- `sl.route` : `"cote"` ou `"large"` (`route`). Décide des scènes de l'arc et des morts du scorbut.
+- `sl.guide_andres` : Andrés guide le navire le long de la côte (`route`).
+- `sl.mourant` : le nom du mourant de frère Côme (`testaments`), lu par l'extrême-onction.
+- `sl.andres_parti` : le capitaine a laissé déserter Andrés (`andres`). À lire à la patrouille et au `comptoir`.
