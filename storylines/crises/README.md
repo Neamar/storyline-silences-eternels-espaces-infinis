@@ -22,6 +22,7 @@ De nuit, le capitaine est jeté à la cale ; Ballu a résisté, Kerbrat non. Pet
 
 ## Drapeaux `sl.`
 
+- `sl.liste_vue` : le capitaine a vu la liste de Vernier (`avertissement_liste`). Lu par `cote_espagnole/testaments`.
 - `sl.chat_mange` : Maître Moustache a disparu, à la première famine (`chat`). Lu par les chapitres qui mentionnent le chat (`s.crises.chat_mange`).
 - `sl.part_promise` : le capitaine a juré aux hommes une part de ce que le navire rapportera du comptoir (`greve`). À réclamer dans `comptoir`.
 

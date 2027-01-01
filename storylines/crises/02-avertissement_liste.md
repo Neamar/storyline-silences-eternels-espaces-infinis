@@ -3,6 +3,8 @@ trigger:
   # Interruption, une seule fois ; poids entre avertissement_kerbrat et avertissement_ballu, pour l'ordre si plusieurs passent ensemble
   condition: g.influence_vernier > 10
   weight: 106
+on_display:
+  - sl.liste_vue = true
 actions:
   "Où as-tu trouvé ça ?":
     text: |
