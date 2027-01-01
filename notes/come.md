@@ -15,9 +15,14 @@ Côme n'a jamais été ordonné. Il a la foi, sincère et catholique, mais pas l
 2. **Vernier en profite** (`atlantique`, puis `detroit`).
    - Dans le désordre du passage de la Ligne, Vernier met la main sur ses lettres d'ordination et reconnaît la main d'un autre faussaire (`atlantique/derapage` si la fête a lieu ; sinon la nuit de la Ligne, ce qu'il avoue dans `chantage`). Il le fait chanter plutôt que de le dénoncer (`atlantique/chantage`).
    - Au gibet de San Julián, Côme prêche dans le sens de Vernier : un châtiment pour les chefs qui trahissent (événement du gibet de `detroit`). Le lecteur ne sait pas encore pourquoi.
-3. **L'extrême-onction** (`cote_espagnole`, pendant le scorbut). Un mourant réclame les derniers sacrements. Côme vient voir le capitaine, embarrassé, tergiverse, puis : « Il faudrait… il faudrait qu'un prêtre lui donne l'extrême-onction, pour le salut de son âme. » Deux réponses :
-   - « Quelle chance alors que nous vous ayons à bord pour cet office. » : Côme se tait et donne un sacrement qui ne vaut rien. Vernier garde son levier ;
-   - « Je pense voir où vous voulez en venir. » : la porte ouverte, Côme avoue. Vernier perd son levier juste avant son dénouement.
+3. **L'extrême-onction : les trois reniements** (`cote_espagnole`, pendant le scorbut, en trois événements). Un mourant réclame les derniers sacrements. **Un homme nommé serait un vrai plus**, en cascade selon qui a survécu (avec les opérations conditionnelles) : Le Guen s'il a été sauvé (le né-coiffé qui ne se noie pas meurt à sec), sinon Tanguy, sinon Jacquot, sinon un matelot. À décider à l'écriture. Comme Pierre a renié trois fois, Côme tergiverse trois fois, et le mourant s'éteint à l'aube, comme chante le coq. Chaque prétexte cache un indice :
+   1. **L'huile** : « L'huile des malades doit être consacrée par un évêque, le Jeudi saint. La mienne a tourné. »
+   2. **La confession à un laïc** : « En nécessité, il peut se confesser à vous, capitaine. C'est permis. » Un prêtre qui se décharge sur un laïc : l'indice le plus fort. S'il accepte, le capitaine entend lui-même la confession du mourant, qui peut livrer quelque chose (la liste de Vernier ?).
+   3. **Vernier à la porte** : « Besoin d'un clerc, mon frère ? »
+
+   À chaque étape, trois sortes de réponses : **pousser** (« Prenez l'huile de la lampe, Dieu y pourvoira ») : il donne un sacrement qui ne vaut rien, Vernier garde son levier ; **accuser** (« Vous n'êtes pas prêtre. ») : l'orgueil du pharisien, il nie et se ferme ; **ouvrir** : la scène avance. À la troisième, la bonne porte est que **le capitaine avoue d'abord son propre reniement**, le canot : Côme parle à un homme aussi indigne que lui. Vernier perd alors son levier juste avant son tribunal (voir `notes/vernier.md`). Ajoute `"come"` à `g.secrets_decouverts`.
+
+   À vérifier avant d'écrire : l'huile des malades bénite par l'évêque le Jeudi saint ; la confession à un laïc en cas de nécessité, pratique médiévale sans valeur de sacrement.
 
 ## Jeanne
 

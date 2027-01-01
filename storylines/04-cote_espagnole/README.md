@@ -4,19 +4,29 @@ Quatrième arc : remonter la côte du Pérou en évitant la marine espagnole et 
 
 ## Étapes
 
+Un secret entre chaque événement de la route : Côme (scorbut), les témoins, Petit-Louis, la patrouille, Lhuillier, puis le tribunal, où tous servent.
+
 1. **La route.** Au large (l'eau et les vivres s'épuisent) ou le long de la côte (les postes de garde).
-2. **Le scorbut.** Gencives qui saignent, hommes qui tombent. Lhuillier réclame des vivres frais : aiguade risquée près d'une mission ou d'un poste espagnol. Un mourant réclame l'extrême-onction : frère Côme vient trouver le capitaine, et sa réponse décide s'il avoue n'être pas prêtre (voir `notes/come.md`). S'il avoue, Vernier perd son levier juste avant son dénouement.
+2. **Le scorbut.** Gencives qui saignent, hommes qui tombent. Lhuillier réclame des vivres frais : aiguade risquée près d'une mission ou d'un poste espagnol. Deux scènes, dans cet ordre :
+   - **Les testaments** (un événement) : le scorbut montré par les dernières volontés que les hommes dictent à Vernier, et le flashback de la signature (voir `notes/vernier.md`). Une scène brève, en mosaïque, qui finit sur un éclair.
+   - **L'extrême-onction** : les trois reniements de frère Côme, en trois événements (voir `notes/come.md`). S'il avoue, Vernier perd son levier juste avant son tribunal.
+
+   Pour le rythme : deux registres opposés (une mosaïque de voix et un éclair, puis un huis clos lent, réglé sur le souffle du mourant, du soir à l'aube) ; le mourant de Côme a dicté son testament à Vernier dans la première scène, ce qui amène Vernier « à la porte » ; et le flashback, encore frais, prépare l'aveu du capitaine qui ouvre Côme.
 3. **Les témoins.** Une barque de pêcheurs aperçoit le navire. Les laisser partir (risque d'alerte), les retenir, ou les tuer comme le suggère Vernier. Un des choix les plus durs pour `g.humanite`.
-4. **La patrouille espagnole.** Se cacher dans une crique, fuir, ou bluffer sous pavillon espagnol grâce à Kerbrat, s'il a gagné la confiance du capitaine (seulement si `NOT s.atlantique.kerbrat_surveille`, voir `atlantique/kerbrat_carte` et `atlantique/releve`). Le choix de l'artificier compte en cas de combat.
-5. **Le dénouement avec Vernier**, selon `g.influence_vernier` :
-   - faible : Vernier est démasqué, le capitaine choisit son sort (pendu, débarqué sur une côte hostile, aux fers jusqu'au comptoir) ;
-   - moyenne : tentative de mutinerie, écrasée à un prix à définir ;
-   - forte : la mutinerie réussit. **C'est une fin** : le capitaine est tué ou abandonné, en écho à son propre crime.
-6. **L'arrivée au comptoir**, une crique cachée. Passe `g.chapitre` à `"comptoir"`.
+4. **Petit-Louis** : la fouille du sac (voir « Fil Petit-Louis » ci-dessous).
+5. **La patrouille espagnole.** Se cacher dans une crique, fuir, ou bluffer sous pavillon espagnol grâce à Kerbrat, s'il a gagné la confiance du capitaine (seulement si `NOT s.atlantique.kerbrat_surveille`, voir `atlantique/kerbrat_carte` et `atlantique/releve`). Le choix de l'artificier compte en cas de combat.
+6. **La confrontation avec Lhuillier**, après le scorbut : il a jugé le capitaine, et dit son frère ou le maudit (voir `notes/lhuillier.md`). Son verdict devient son témoignage.
+7. **Le tribunal de Vernier**, en plusieurs événements : les témoins, selon les secrets obtenus, puis la sentence, jugée contre l'opinion du jury et lue à travers l'humanité du capitaine. Une sentence trop dure peut mener à la mutinerie, une fin où le capitaine est tué ou abandonné, en écho à son propre crime. Détail dans `notes/vernier.md`.
+8. **L'arrivée au comptoir**, une crique cachée. Passe `g.chapitre` à `"comptoir"`.
 
 ## Fil Petit-Louis
 
-À placer dans l'arc, avant le dénouement de Vernier (étape à fixer) : une scène où le capitaine peut **prendre Petit-Louis sous son aile**, lui apprendre à faire le point, à tenir le journal de bord, à lire (le mousse « ne sait pas lire », dit-il dans `crises/avertissement_liste`). S'il le fait, l'enfant, choyé par l'homme qu'il espionne pour Daubigny, se sent coupable et **livre son secret** (voir `notes/personnages.md`) : la promesse de Daubigny de lui rendre son nom, les fouilles de nuit, peut-être le vin de `atlantique/vol_de_vin`. Ballu, qui le protège, l'apprend à son tour. S'il ne le fait pas, le secret reste entier jusqu'au comptoir ou au retour. Si le capitaine l'a promis à Ballu (`s.detroit.promesse_ballu`, dans `detroit/crise_de_foie`), la scène le rappelle.
+Étape 4, entre les témoins et la patrouille. Le secret s'obtient par une « mauvaise » action : **fouiller le sac du mousse**, contre la promesse faite à Ballu s'il y en a une (`s.detroit.promesse_ballu`, dans `detroit/crise_de_foie`).
+
+- **Le déclencheur** : le capitaine trouve son coffre fouillé (les ordres ?). Seul le mousse, qui le sert, entre dans la chambre. Fouiller le sac ; l'interroger (il ment bien, rien n'est révélé) ; ou laisser passer.
+- **Le sac** : une lettre de Daubigny, non scellée, pliée en seize, lue et relue, avec des mots soulignés d'une main d'enfant (ceux qu'il a dû apprendre pour la lire) : ce qu'il doit surveiller (« S'il parle du canot, note à qui ») et la promesse (« Tu sauras qui était ta mère »). Et **son carnet** de rapports, en orthographe phonétique : « Le capitène a regardé la mer toute la nuit. » Le capitaine lit ses propres actes vus par l'enfant (même procédé de liste que les actes vus par Lhuillier, voir `notes/lhuillier.md`). Preuve qu'il sait lire, qu'il écrit, et de ce que Daubigny craint : que le capitaine avoue le naufrage (voir `notes/vernier.md`).
+- **La suite directe** : Petit-Louis revient et trouve le capitaine le carnet à la main. Pas de plaidoyer : « Vous allez le dire à maître Ballu ? » Ouvre le secret de Ballu s'il n'a pas encore éclaté. La promesse de Daubigny reste sans réponse (bâtard de l'armateur, ou mensonge : au lecteur d'imaginer) ; le capitaine peut seulement dire à l'enfant que Daubigny n'en sait probablement rien. Ajoute `"petit_louis"` à `g.secrets_decouverts`. Le carnet et la lettre servent au tribunal.
+- Sans fouille, le secret reste entier jusqu'au comptoir.
 
 ## À reprendre de `detroit`
 

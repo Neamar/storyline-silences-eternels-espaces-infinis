@@ -23,8 +23,8 @@ De nuit, le capitaine est jeté à la cale ; Ballu a résisté, Kerbrat non. Pet
 ## Drapeaux `sl.`
 
 - `sl.chat_mange` : Maître Moustache a disparu, à la première famine (`chat`). Lu par les chapitres qui mentionnent le chat (`s.crises.chat_mange`).
-- `sl.part_promise` : le capitaine a juré aux hommes une part de ce que le navire rapportera du comptoir (`greve`). À réclamer dans `comptoir` ou `retour`.
+- `sl.part_promise` : le capitaine a juré aux hommes une part de ce que le navire rapportera du comptoir (`greve`). À réclamer dans `comptoir`.
 
 ## Points ouverts
 
-- **La mutinerie après Vernier.** Son sort se règle à la fin de `cote_espagnole`. Si le moral tombe à 0 ensuite (`comptoir`, `retour`), `greve` et `end/mutinerie` le mettent encore en scène : à réécrire pour la suite du voyage (les mutins du comptoir ?).
+- **La mutinerie après Vernier.** Son sort se règle à la fin de `cote_espagnole`. Si le moral tombe à 0 ensuite (`comptoir`), `greve` et `end/mutinerie` le mettent encore en scène : à réécrire pour le comptoir (les mutins du comptoir ?).

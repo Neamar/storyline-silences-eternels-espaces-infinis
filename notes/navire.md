@@ -14,6 +14,8 @@ Ce voyage n'allait pas au comptoir : sa destination reste à définir.
 
 Le navire a ensuite été retrouvé dérivant au large, vide, sans un seul corps à bord ; nul ne sait ce qu'est devenu l'équipage. Remorqué au port avec une réputation de navire maudit, personne d'autre ne voulait le commander : Daubigny l'a rendu au capitaine, par cruauté ou comme ultime chance de rachat. Les marins le savent, et murmurent.
 
+Pour toucher l'assurance, Daubigny avait fait écrire un faux rapport de mer (fortune de mer, pas baraterie de patron), que le capitaine a signé ; le navire retrouvé à flot l'a démenti, et le faussaire, Vernier, a été condamné. Voir `notes/vernier.md`.
+
 ## Mâture
 
 De l'avant à l'arrière :

@@ -64,6 +64,7 @@ The scouts come back at dusk. One of them is missing.
 - Variables: `g.x` (global, shared by all storylines), `sl.x` (the current storyline), `s.other.x` (another storyline), `r.x` (resources, declared in the config).
 - Conditions: `sl.a AND (r.gold > 10 OR NOT g.b)`, `"Olrik" IN g.officers`. Comparisons: `== != > < >= <=`, `IN`, `NOT IN`. A variable on its own means `== true`.
 - Operations: `sl.a = true`, `r.gold -= 10`, `g.count ||= 0` (set only if missing), `APPEND "Olrik" TO g.officers`, `REMOVE "Olrik" FROM g.officers`.
+- Conditional operations: add `IF condition` after any operation to apply it only when the condition holds at that moment: `g.humanite -= 1 IF sl.revele`, `sl.jury += 2 IF "come" IN g.secrets_decouverts`.
 - An action's `condition` hides it; its `enabled` condition shows it greyed out, a choice the reader sees but can't make (`enabled: r.vivres >= 10`). Keep at least one visible action enabled, or the story stops with an error.
 - Shown to the reader with the resource changes: `NOTE "You hired a bodyguard"` emphasizes a big decision; `CHARACTER "Olrik" "One-eyed mercenary"` adds Olrik to the character index, or updates the description. Keep NOTE for decisions that matter, not for every action. Conditions can't read the index: set `sl.olrik_met` too if an event needs it.
 - A variable never set is "missing": `sl.a` is false, `NOT sl.a` is true, and `sl.a == null` is true. To test that a text variable was never set, write `g.chapitre == null`, not `NOT g.chapitre` (a lone variable means `== true`, so `NOT g.chapitre` stays true once it holds a string). `+=` on a missing variable crashes: initialise it with `=` or `||=` first.
@@ -95,7 +96,7 @@ La sortie dépasse la limite de l'outil : seul un aperçu s'affiche, et le reste
 - `notes/monde.md` : la magie, le voyage, le comptoir.
 - `notes/style.md` : narration, ton, voix des personnages, format des événements. **À relire avant d'écrire.**
 - `notes/equilibrage.md` : durée des étapes, variations de ressources par choix, défaites. **À suivre pour tout chiffre.**
-- `notes/come.md`, `notes/lhuillier.md` : les fils d'intrigue qui traversent les chapitres (voir plus bas).
+- `notes/come.md`, `notes/lhuillier.md`, `notes/vernier.md` : les fils d'intrigue qui traversent les chapitres (voir plus bas).
 - `storylines/<arc>/README.md` : le détail de chaque arc (étapes, personnages propres, drapeaux, points ouverts).
 
 **Tant que les sections ci-dessous et les README des arcs sont incomplets, n'écrivez aucun événement.** Interrogez d'abord l'auteur pour les remplir, une ou deux questions à la fois, en proposant des réponses quand il hésite. Notez les réponses ici ou dans `notes/`.
@@ -129,18 +130,17 @@ Variable cachée : **`g.influence_vernier`**, l'emprise de Vernier sur l'équipa
 
 Une ligne par storyline : de quoi elle parle, quand elle commence, quels drapeaux `g.` elle pose.
 
-Arcs principaux, enchaînés par `g.chapitre`, qui vaut le nom de l'arc en cours (`"embarquement"`, `"atlantique"`, `"detroit"`, `"cote_espagnole"`, `"comptoir"`, `"retour"`). Le premier événement de `embarquement` le pose à `"embarquement"` ; le dernier événement de chaque arc le passe à l'arc suivant. Les drapeaux `g.` restent réservés aux faits auxquels d'autres arcs réagissent (`g.or_charge`, `g.secret_diner`…).
+Arcs principaux, enchaînés par `g.chapitre`, qui vaut le nom de l'arc en cours (`"embarquement"`, `"atlantique"`, `"detroit"`, `"cote_espagnole"`, `"comptoir"`). Le premier événement de `embarquement` le pose à `"embarquement"` ; le dernier événement de chaque arc le passe à l'arc suivant. Les drapeaux `g.` restent réservés aux faits auxquels d'autres arcs réagissent (`g.or_charge`, `g.secret_diner`…).
 
 - `embarquement` : choix du cuisinier, de l'artificier, des vivres, du nombre d'hommes. Commence l'histoire. Pose `g.cuisinier`, `g.artificier` ; initialise `g.chapitre`, `g.humanite`, `g.influence_vernier` et `g.secrets_decouverts` (les secrets que le capitaine a appris en entier, pour les fins).
 - `atlantique` : prise en main du navire, premières tensions, montée de Vernier. Pose `g.secret_diner`.
 - `detroit` : le passage de Magellan, temps fort dangereux pour la coque et les hommes. Ajoute `"ballu"`, `"jeanne"` et `"solange"` à `g.secrets_decouverts`.
 - `cote_espagnole` : remonter la côte en évitant la marine et les postes de garde ; le sort de Vernier s'y règle.
-- `comptoir` : arrivée, comptoir au bord de la mutinerie, révélation sur l'or, choix de le charger. Pose `g.or_charge`.
-- `retour` : le voyage de retour, avec ou sans l'or, et ses conséquences.
+- `comptoir` : dernier arc. L'arrivée, la colonie devenue monstre sous un Espagnol renégat, le secret de Marguerite, l'or, et ce que le capitaine écrit en France, qui décide de l'épilogue. Pose `g.or_charge`. Pas de voyage de retour.
 - `crises` : les interruptions répétables, famine et soif, dans n'importe quel chapitre après l'embarquement. Aucun drapeau `g.`.
 - `end` : les fins.
 
-Fins prévues : l'équipage se mutine et le capitaine est tué ; le navire est détruit, équipage et capitaine meurent ; le navire dérive faute d'hommes (navire fantôme) ; l'équipage et le capitaine deviennent pirates ; le navire rentre en France sans rien, après une attaque ; le navire rentre en France, cales chargées.
+Fins prévues : avant le comptoir, les défaites (l'équipage se mutine et le capitaine est tué ; le navire est détruit, équipage et capitaine meurent ; le navire dérive faute d'hommes, navire fantôme). Au comptoir, un épilogue selon ce que le capitaine écrit et l'or : rentrer cales chargées, rentrer sans rien, devenir pirates…
 
 Fils d'intrigue : chacun suit un personnage ou un fil à travers plusieurs chapitres. **Ils n'ont pas de storyline propre** : leurs scènes s'écrivent dans les chapitres, déclenchées par l'étape (`sl.etape`), et par une condition si elles peuvent ne pas se produire (`g.artificier == "vargas"`). Leur état reste en `sl.` dans le chapitre où il naît, lu par les chapitres suivants en `s.<chapitre>.` (`s.atlantique.chantage`) ; pas besoin de `g.`. Chaque fil est décrit de bout en bout dans `notes/<fil>.md`, qui dit dans quel chapitre et à quelle étape s'écrit chaque scène. On écrit d'abord le fil principal, jouable de bout en bout ; les intrigues s'y greffent ensuite.
 
@@ -148,10 +148,6 @@ Les petits événements du quotidien (rats, tonneaux croupis, pluie, pêche, bag
 
 - `notes/come.md` : le secret de frère Côme (pas ordonné), le chantage de Vernier, l'extrême-onction.
 - `notes/lhuillier.md` : le chirurgien, Jeanne et son haut mal, son alcool, et son frère mort lors du naufrage passé, jusqu'à la confrontation.
+- `notes/vernier.md` : le faux du naufrage (la baraterie de patron), et son tribunal à la fin de `cote_espagnole`.
 
 Le naufrage passé n'est pas un fil à part : ses souvenirs et remords s'écrivent dans les chapitres, comme `atlantique/cauchemar`.
-
-Fils envisagés, pas encore détaillés :
-
-- `presages` : la magie ambiguë (sirène, feu Saint-Elme, talisman de frère Côme…).
-- `petit_louis` : le mousse, sa protection, son sacrifice éventuel.
