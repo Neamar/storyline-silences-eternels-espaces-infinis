@@ -38,7 +38,7 @@ Les trois reniements de frère Côme (voir `notes/come.md`), quatre événements
 ### 5. L'aiguade
 
 - **`05-aiguade`.** Une anse, un ruisseau, et derrière la pointe une mission franciscaine avec son verger (l'hiver austral : des fruits en réserve, pas sur les arbres). Prendre ce que donne l'anse (herbes, coquillages : eau +30, vivres +5, équipage −2) ; envoyer Côme troquer avec les frères (cargaison −10, eau +30, vivres +20, moral +5 : le vieux frère a tout regardé) ; ou piller la resserre de nuit, comme le suggère Vernier (eau +30, vivres +25, moral +5, humanité −2, Vernier +1 : la cloche sonne). Pose `sl.aiguade` (`"anse"`, `"mission"`, `"verger"`) : hors de l'anse, la mission sait qu'un navire étranger est passé, à lire à la patrouille.
-- **`05-andres`** (si Andrés est à bord, 201). Andrés guide le navire, mais reste attaché à sa patrie : surpris de nuit par Petit-Louis, au moment de fuir vers la côte. Il a vu la carte de Daubigny, et la croix du comptoir (`route`). Le laisser partir contre la promesse de ne pas parler d'eux, avec le risque de se tromper (pose `sl.andres_parti`, à lire à la patrouille et au `comptoir`) ; ou lui mettre un fer au pied pour qu'il reste (humanité −).
+- **`05-andres`** (si Andrés est à bord, 201, déclenché par `sl.aiguade` et non par l'étape : la nuit même, sur les deux routes). Petit-Louis, qui ne dormait pas, surprend Andrés à califourchon sur le bastingage, prêt à gagner la mission. Il jure sur la Vierge de ne rien dire ; il a vu la carte de Daubigny, jusqu'à la croix du comptoir (`route`). Le faire conduire à terre (`sl.andres_parti`, humanité +1, Vernier +1 : « Le capitaine a le cœur grand », écho de `port_famine`), à lire à la patrouille et au `comptoir` ; ou lui mettre un fer au pied dans la cale (`sl.andres_aux_fers`, humanité −1).
 
 ### 6. Les pêcheurs (2 jours, seulement par la côte)
 
@@ -93,4 +93,5 @@ Voir « Fil Petit-Louis » ci-dessous.
 - `sl.onction` : l'étape de l'extrême-onction à laquelle le capitaine a choisi d'ouvrir (2, 3, puis 4).
 - `sl.aiguade` : `"anse"`, `"mission"` ou `"verger"` (`aiguade`). Hors de l'anse, l'alerte est donnée, à lire à la patrouille.
 - `sl.confession_entendue` : le capitaine a entendu la confession du mourant (`onction_confession`), qui a mis sa croix sur la liste de Vernier. À lire au tribunal.
+- `sl.andres_aux_fers` : Andrés est enchaîné dans la cale (`andres`), à lire à la patrouille.
 - `sl.andres_parti` : le capitaine a laissé déserter Andrés (`andres`). À lire à la patrouille et au `comptoir`.
