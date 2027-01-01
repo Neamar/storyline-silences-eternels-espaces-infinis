@@ -24,11 +24,12 @@ Les scènes en plusieurs événements prennent 200 + leur poids habituel pour ne
 
 ### 3. L'extrême-onction (0 jour, du soir à l'aube)
 
-Les trois reniements de frère Côme (voir `notes/come.md`), trois événements en chaîne (201 et plus, y compris le premier : les testaments finissent le même soir), enchaînés par `sl.onction` (2, puis 3). `onction` passe `sl.etape` à 4 dès son affichage ; ses suites passent devant `hamacs` par leur poids. Le mourant meurt à l'aube dans toutes les branches, à la cloche que pique Petit-Louis ; seule la branche des trois reniements finit au chant du coq (par la côte, un coq venu de la terre). Le viatique (la communion, que Côme ne peut pas consacrer) est gardé pour la troisième étape. Chacun n'est affiché que si le capitaine a choisi d'**ouvrir** au précédent ; **pousser** ou **accuser** clôt la scène, et le `text` de l'action raconte la mort à l'aube. Le mourant a dicté son testament à Vernier dans `testaments`, ce qui amène Vernier « à la porte » ; le flashback, encore frais, prépare l'aveu du capitaine qui ouvre Côme.
+Les trois reniements de frère Côme (voir `notes/come.md`), quatre événements en chaîne (201 et plus, y compris le premier : les testaments finissent le même soir), enchaînés par `sl.onction` (2, 3, puis 4). Par trois fois, Côme affirme « je suis prêtre » sans agir : un murmure, un serment, un cri. `onction` passe `sl.etape` à 4 dès son affichage ; ses suites passent devant `hamacs` par leur poids. Le mourant s'éteint à l'aube dans toutes les branches. Seule la branche des trois reniements entend le coq, avant l'aube, au large comme à la côte : il n'y a plus de coq à bord, petite magie jamais expliquée (Petit-Louis pourrait le remarquer au matin, à décider). Le viatique n'est qu'évoqué, dans l'aveu de Côme (`onction_coq`). Chacun n'est affiché que si le capitaine a choisi d'**ouvrir** au précédent ; **pousser** ou **accuser** clôt la scène, et le `text` de l'action raconte la mort à l'aube. Le mourant a dicté son testament à Vernier dans `testaments`, ce qui amène Vernier « à la porte » ; le flashback, encore frais, prépare l'aveu du capitaine qui ouvre Côme.
 
 - **`03-onction`** : l'huile qui a tourné.
 - **`03-onction_confession`** : la confession à un laïc.
-- **`03-onction_vernier`** : Vernier à la porte. Ouvrir, c'est avouer d'abord le canot : ajoute `"come"` à `g.secrets_decouverts`.
+- **`03-onction_vernier`** : Vernier descend, « Besoin d'un clerc, mon frère ? ». Pousser : Vernier lit les prières des agonisants. Accuser : le capitaine le renvoie. Ouvrir : le capitaine se tait ; Côme crie « Je suis prêtre ! », Vernier remonte avec ses témoins (« Comme vous voudrez, _mon père_ »), et le coq chante.
+- **`03-onction_coq`** : Côme monte pleurer sur le tillac, contre le canot sans le savoir : « Je ne suis pas prêtre. » Le capitaine avoue le premier le canot et « fortune de mer » (humanité +1) ; Côme raconte alors l'hostie piétinée, qui tient lieu du viatique qu'il ne peut pas donner, et ajoute `"come"` à `g.secrets_decouverts` (le secret appris en entier). Ou le capitaine lui pose la main sur l'épaule sans rien dire, et n'apprend rien de plus. Dans les deux cas, Côme prie en français, en homme, sans faux sacrement ; le mourant s'éteint à l'aube.
 
 ### 4. Les hamacs (0 jour)
 
@@ -89,6 +90,6 @@ Voir « Fil Petit-Louis » ci-dessous.
 - `sl.guide_andres` : Andrés guide le navire le long de la côte (`route`).
 - `sl.plume_reprise` : le capitaine a repris à Vernier la plume des testaments (`testaments`). Lu par `hamacs`.
 - `sl.mourant` : le nom du mourant de frère Côme (`testaments`), lu par l'extrême-onction.
-- `sl.onction` : l'étape de l'extrême-onction à laquelle le capitaine a choisi d'ouvrir (2, puis 3).
+- `sl.onction` : l'étape de l'extrême-onction à laquelle le capitaine a choisi d'ouvrir (2, 3, puis 4).
 - `sl.confession_entendue` : le capitaine a entendu la confession du mourant (`onction_confession`), qui a mis sa croix sur la liste de Vernier. À lire au tribunal.
 - `sl.andres_parti` : le capitaine a laissé déserter Andrés (`andres`). À lire à la patrouille et au `comptoir`.

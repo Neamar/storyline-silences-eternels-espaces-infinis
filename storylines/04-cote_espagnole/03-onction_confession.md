@@ -57,7 +57,11 @@ actions:
     text: |
       Je l'ai dit doucement, sans reproche.
 
-      Côme ouvre la bouche. Il regarde ses mains, puis le mourant, puis moi.
+      Côme ouvre la bouche.
+
+      « Je suis prêtre, capitaine. Je le jure devant Dieu. »
+
+      Il regarde ses mains, puis le mourant, puis moi.
 
       Sur l'échelle, un pas descend.
 ---

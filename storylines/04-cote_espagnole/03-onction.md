@@ -33,10 +33,12 @@ actions:
       {{ sl.mourant }} réclame un prêtre jusqu'au bout. Les hommes, dans leurs hamacs, ne dorment pas. Ils écoutent.
 
       Il s'éteint à l'aube. Tout le navire le sait : le capitaine a chassé le prêtre du chevet d'un mourant. Vernier n'a même pas besoin de le dire.
-  "Alors nous veillerons avec lui, mon frère.":
+  "Vous êtes prêtre, mon frère. Cela suffit.":
     operations:
       - sl.onction = 2
     text: |
+      « Oui… je suis prêtre… »
+
       Côme hésite, puis s'assoit sur un tonneau, de l'autre côté du hamac. Il ouvre son bréviaire, et ne le lit pas.
 ---
 
