@@ -5,8 +5,6 @@ on_display:
   - sl.etape = 3
   - r.vivres -= 5
   - r.eau -= 5
-  - r.equipage -= 5 IF sl.route == "cote"
-  - r.equipage -= 8 IF sl.route == "large"
   # Le mourant de frère Côme, en cascade selon qui a survécu au détroit
   - sl.mourant = "Guillou"
   - sl.mourant = "Jacquot" IF s.embarquement.repris_de_justice

@@ -8,7 +8,7 @@ Comme `detroit` : un fichier par événement, numéroté dans l'ordre de lecture
 
 Un secret entre chaque étape de la route : Côme (scorbut), Andrés, Petit-Louis, la patrouille, Lhuillier, puis le tribunal, où tous servent.
 
-**La route décide des scènes.** Au large, pas d'aiguade, pas d'Andrés, pas de pêcheurs : moins de scènes, mais un scorbut plus meurtrier. Le saut se fait par une opération conditionnelle sur `sl.etape` (`sl.etape = 7 IF sl.route == "large"`, dans `hamacs`).
+**La route décide des scènes.** Le scorbut impose l'aiguade sur les deux routes : au large, il faut revenir à la côte, puis on repart au large. Au large, pas de pêcheurs : moins de scènes, mais un scorbut plus meurtrier. Le saut se fait par une opération conditionnelle sur `sl.etape` (`sl.etape = 7 IF sl.route == "large"`, dans `aiguade`).
 
 Les scènes en plusieurs événements prennent 200 + leur poids habituel pour ne pas être coupées par famine ou soif.
 
@@ -20,7 +20,7 @@ Les scènes en plusieurs événements prennent 200 + leur poids habituel pour ne
 
 ### 2. Les testaments (5 jours, dans `testaments`)
 
-- **`02-testaments`.** Le scorbut montré par les dernières volontés que les hommes dictent à Vernier ; le capitaine contresigne celui du mourant, reconnaît l'écriture ronde du rapport de mer, et l'éclair du cabinet de Daubigny le frappe (voir `notes/vernier.md`). Une scène brève, en mosaïque, qui finit sur un éclair. Les morts du scorbut se paient ici : équipage −5 par la côte, −8 au large. Pose `sl.mourant`, le nom du mourant de Côme, en cascade selon qui a survécu : Le Guen (`s.detroit.le_guen_sauve`), sinon Tanguy s'il vit, sinon Jacquot (avec les repris), sinon un matelot. Choix : reprendre la plume à Vernier (« Désormais, c'est moi qui recevrai les dernières volontés », Vernier −1, `sl.plume_reprise`) ou la lui laisser (Vernier +1). Tout se joue le cinquième soir : les jours suivants sont racontés dans `hamacs`.
+- **`02-testaments`.** Le scorbut montré par les dernières volontés que les hommes dictent à Vernier ; le capitaine contresigne celui du mourant, reconnaît l'écriture ronde du rapport de mer, et l'éclair du cabinet de Daubigny le frappe (voir `notes/vernier.md`). Une scène brève, en mosaïque, qui finit sur un éclair. Les morts du scorbut se paient dans `hamacs`. Pose `sl.mourant`, le nom du mourant de Côme, en cascade selon qui a survécu : Le Guen (`s.detroit.le_guen_sauve`), sinon Tanguy s'il vit, sinon Jacquot (avec les repris), sinon un matelot. Choix : reprendre la plume à Vernier (« Désormais, c'est moi qui recevrai les dernières volontés », Vernier −1, `sl.plume_reprise`) ou la lui laisser (Vernier +1). Tout se joue le cinquième soir : les jours suivants sont racontés dans `hamacs`.
 
 ### 3. L'extrême-onction (0 jour, du soir à l'aube)
 
@@ -33,9 +33,9 @@ Les trois reniements de frère Côme (voir `notes/come.md`), quatre événements
 
 ### 4. Les hamacs (0 jour)
 
-- **`04-hamacs`** (toujours affiché, une seule action). Les jours qui suivent l'extrême-onction, selon la plume : l'« étude de maître Vernier », où l'on vient pour mourir, puis pour vivre, et où « on lui doit » ; ou les hommes qui dictent au capitaine en regardant le plancher, et le gabier qui redescend sans rien dire. Le compte des morts, mourant compris : « nous en avons cousu six dans leur hamac » ; la perte d'équipage du scorbut passe ici de `testaments` (−5 par la côte, −8 au large), pour que le chiffre et la ressource concordent. Par la côte, Lhuillier réclame l'aiguade ; au large, saut à l'étape 7.
+- **`04-hamacs`** (toujours affiché, une seule action). Les jours qui suivent l'extrême-onction, selon la plume : l'« étude de maître Vernier » (le mot est de Ballu), où l'on vient pour mourir, puis pour vivre, et où Vernier ne fait rien payer ; ou les hommes qui dictent au capitaine en regardant le plancher, et le gabier qui redescend sans rien dire, et meurt sans testament. Le compte des morts, mourant compris : « nous en avons cousu six dans leur hamac » ; la perte d'équipage du scorbut se paie ici (−5 par la côte, −8 au large), pour que le chiffre et la ressource concordent. Lhuillier réclame l'aiguade sur les deux routes ; au large, Kerbrat montre la côte, à quatre jours à l'est.
 
-### 5. L'aiguade (seulement par la côte)
+### 5. L'aiguade
 
 - **`05-aiguade`.** Lhuillier réclame des vivres frais : une aiguade près d'une mission ou d'un poste espagnol, qui arrête le scorbut.
 - **`05-andres`** (si Andrés est à bord, 201). Andrés guide le navire, mais reste attaché à sa patrie : surpris de nuit par Petit-Louis, au moment de fuir vers la côte. Il a vu la carte de Daubigny, et la croix du comptoir (`route`). Le laisser partir contre la promesse de ne pas parler d'eux, avec le risque de se tromper (pose `sl.andres_parti`, à lire à la patrouille et au `comptoir`) ; ou lui mettre un fer au pied pour qu'il reste (humanité −).
