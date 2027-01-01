@@ -123,11 +123,11 @@ Avec Goupil, on meurt du moral (grève, puis mutinerie) ; avec Piquet, on passe 
 | La rafale                 | 3     | personne : équipage −1, moral −15, humanité −2 ; trois hommes : équipage −4, coque −15, moral −15, Vernier +2, ancre perdue ; soi-même : mauvais bord coque −10, puis aviron : équipage −1, moral −5, humanité −3, ou hisser : équipage −1, coque −15, moral +10, humanité +2, ancre perdue |
 | Débouché sur le Pacifique | 2     | —                                                                                                                         |
 
-## Côte espagnole (~45 jours)
+## Côte espagnole (~32 jours par la côte, ~45 au large)
 
 | Étape                | Durée   | Choix et effets indicatifs                                                                           |
 | -------------------- | ------- | ---------------------------------------------------------------------------------------------------- |
-| La route             | 20 / 30 | côte : risque patrouille accru ; large : +10 jours                                                   |
+| La route             | 15 / 30 | côte : mène aux témoins ; large : +15 jours                                                          |
 | Scorbut              | 5       | équipage −5 à −8 ; aiguade : équipage −2 sur les survivants, vivres frais +15, risque d'alerte       |
 | Témoins              | 2       | laisser partir : risque d'alerte ; retenir : vivres −5 ; tuer : humanité −−−, Vernier +1             |
 | Patrouille espagnole | 5       | se cacher : +5 jours ; fuir : coque −10 ; bluffer (Kerbrat) : — ; combattre : coque −25, équipage −5 |
