@@ -48,7 +48,7 @@ actions:
       - r.moral += 10
       - r.cargaison -= 5
     text: |
-      On remonte l'alambic sur le tillac, au pied du grand mât, loin de la poudre. Le soir, chaque homme reçoit sa goutte d'eau-de-vie : elle brûle la gorge, et pour la première fois depuis le cap Froward, on entend chanter dans l'entrepont.
+      On remonte l'alambic sur le tillac, au pied du grand mât, loin de la poudre. Le soir, chaque homme reçoit sa goutte d'eau-de-vie : elle brûle la gorge, et l'entrepont, muet depuis le cap Froward, se remet à chanter.
 
       Vargas tient le feu lui-même. Lhuillier ne s'éloigne jamais beaucoup.
 ---

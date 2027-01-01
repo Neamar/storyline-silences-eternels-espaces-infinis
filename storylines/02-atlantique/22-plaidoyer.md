@@ -18,7 +18,7 @@ actions:
     operations:
       - g.humanite -= 1
     text: |
-      Jeanne Rivière me regarde comme si elle me voyait pour la première fois. Puis elle redescend sans un mot.
+      Jeanne Rivière me regarde comme on regarde un inconnu. Puis elle redescend sans un mot.
 
       Lhuillier reste un moment à la lisse.
 

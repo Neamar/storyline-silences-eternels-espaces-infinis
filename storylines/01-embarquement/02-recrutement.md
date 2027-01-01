@@ -15,7 +15,7 @@ actions:
 
       « Comme il vous plaira. Vernier sera au mouillage à la nuit. »
 
-      Kerbrat referme le registre. Pour la première fois de la journée, Ballu sourit.
+      Kerbrat referme le registre. Ballu, qui n'a pas desserré les dents depuis l'aube, sourit.
   "Envoyez-moi vos quinze hommes.":
     operations:
       - r.equipage += 15

@@ -15,7 +15,7 @@ actions:
     text: |
       « C'est ce que je fais. »
 
-      Il remet son bonnet et sort. Cette nuit, pour la première fois, il accroche son hamac à côté de celui du mousse.
+      Il remet son bonnet et sort. Cette nuit, il déplace son hamac à côté de celui du mousse.
 ---
 
 Ballu entre en baissant la tête sous les barrots, son bonnet à la main. Il le tourne entre ses doigts. Je ne l'ai jamais vu tenir son bonnet à la main.
